@@ -1,0 +1,35 @@
+# Head coaches who call their own offense or defense. include=TRUE adds an OC/DC row for them.
+# Checked Dec 2026. A team missing here carries over last season's answer if the head coach is the same.
+season,team,coach,side,include,note
+2026,Arizona Cardinals,Mike LaFleur,Offense,TRUE,
+2026,Baltimore Ravens,Jesse Minter,Defense,TRUE,
+2026,Buffalo Bills,Joe Brady,Offense,TRUE,
+2026,Chicago Bears,Ben Johnson,Offense,TRUE,
+2026,Cincinnati Bengals,Zac Taylor,Offense,TRUE,
+2026,Cleveland Browns,Todd Monken,Offense,TRUE,
+2026,Dallas Cowboys,Brian Schottenheimer,Offense,TRUE,
+2026,Green Bay Packers,Matt LaFleur,Offense,TRUE,
+2026,Indianapolis Colts,Shane Steichen,Offense,TRUE,
+2026,Jacksonville Jaguars,Liam Coen,Offense,TRUE,
+2026,Las Vegas Raiders,Klint Kubiak,Offense,TRUE,
+2026,Los Angeles Rams,Sean McVay,Offense,TRUE,
+2026,Miami Dolphins,Jeff Hafley,Defense,TRUE,
+2026,Minnesota Vikings,Kevin O'Connell,Offense,TRUE,
+2026,New Orleans Saints,Kellen Moore,Offense,TRUE,
+2026,New York Jets,Aaron Glenn,Defense,TRUE,handed calls to Brian Duker in November
+2026,Pittsburgh Steelers,Mike McCarthy,Offense,TRUE,reportedly handed calls to Tom Arth in Week 16
+2026,San Francisco 49ers,Kyle Shanahan,Offense,TRUE,
+2026,Seattle Seahawks,Mike Macdonald,Defense,TRUE,
+2026,Tennessee Titans,Robert Saleh,Defense,TRUE,
+2026,Carolina Panthers,Dave Canales,Offense,FALSE,Brad Idzik calls plays in 2026
+2026,Denver Broncos,Sean Payton,Offense,FALSE,Davis Webb calls plays in 2026
+2026,Kansas City Chiefs,Andy Reid,Offense,FALSE,calls plays but the 1980-2025 history never credits him as OC; kept consistent
+2026,Tampa Bay Buccaneers,Todd Bowles,Defense,FALSE,calls plays but the 2022-2025 history never credits him as DC; kept consistent
+2026,Houston Texans,DeMeco Ryans,Defense,FALSE,one source says he calls the defense; unconfirmed
+2026,Atlanta Falcons,Kevin Stefanski,Offense,FALSE,
+2026,Detroit Lions,Dan Campbell,Offense,FALSE,
+2026,Los Angeles Chargers,Jim Harbaugh,Offense,FALSE,
+2026,New England Patriots,Mike Vrabel,Defense,FALSE,
+2026,New York Giants,John Harbaugh,Offense,FALSE,
+2026,Philadelphia Eagles,Nick Sirianni,Offense,FALSE,
+2026,Washington Commanders,Dan Quinn,Defense,FALSE,

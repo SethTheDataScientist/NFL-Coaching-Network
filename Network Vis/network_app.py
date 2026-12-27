@@ -8,11 +8,11 @@ from io import StringIO
 # Set page config
 st.set_page_config(page_title="NFL Coaching Network Analysis", layout="wide")
 
-st.title("NFL Coaching Network Analysis (1980-2025)")
 
 # Load all data files
 nodes_df = pd.read_csv("Network Vis/nodes_costaff.csv")
 edges_df = pd.read_csv("Network Vis/edges_df.csv")
+st.title(f"NFL Coaching Network Analysis ({edges_df['year'].min()}-{edges_df['year'].max()})")
 edges_df_full = edges_df.copy()  # Keep a copy of the full edges for connection tables
 centrality_df = pd.read_csv("Network Vis/centrality_measures.csv")
 community_summary_df = pd.read_csv("Network Vis/community_summary.csv")

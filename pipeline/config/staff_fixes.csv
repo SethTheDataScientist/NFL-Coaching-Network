@@ -1,0 +1,6 @@
+# Hand corrections applied after each scrape. Coaches fired mid-season drop off Wikipedia's staff box,
+# so add them here if they should count. action is add or remove; section is Offense, Defense, Special Teams or Head.
+season,team,action,role,name,section,note
+2026,Arizona Cardinals,add,Defensive coordinator,Nick Rallis,Defense,fired mid-season; Teryl Austin interim
+2026,Carolina Panthers,add,Defensive coordinator,Ejiro Evero,Defense,fired Oct 30; Todd Wash interim
+2026,Los Angeles Chargers,add,Offensive coordinator,Mike McDaniel,Offense,fired Dec 7; Shane Day interim
