@@ -1,0 +1,408 @@
+﻿review_id,team,year,role,old_name,new_name
+1,San Francisco 49ers,2025,Running backs,Robert Turner Jr,Bobby Turner
+1,San Francisco 49ers,2026,Running backs,Robert Turner Jr,Bobby Turner
+10,New York Giants,2021,Assistant defensive backs,Michael Treier,Mike Treier
+10,New York Giants,2022,Assistant defensive backs,Michael Treier,Mike Treier
+10,New York Giants,2023,Safeties,Michael Treier,Mike Treier
+10,New York Giants,2024,Safeties,Michael Treier,Mike Treier
+100,Minnesota Vikings,2006,Offensive assistant,Clay Matchett and Chad O'Shea,Clay Matchett + Chad O'Shea
+101,Dallas Cowboys,1990,Defensive Backs,Dave Campo and Dick Nolan,Dave Campo + Dick Nolan
+102,Arizona Cardinals,1989,Head coach,Gene Stallings  Hank Kuhlmann,Gene Stallings + Hank Kuhlmann
+103,Washington Commanders,1991,Offensive line,Jim Hanifan and Rennie Simmons,Jim Hanifan + Rennie Simmons
+104,Miami Dolphins,2010,Special teams coordinator,John Bonamego fired on October 5th,John Bonamego
+105,Indianapolis Colts,1986,Head coach,Rod Dowhower / Ron Meyer,Rod Dowhower + Ron Meyer
+106,Indianapolis Colts,1991,Head coach,Ron Meyer / Rick Venturi,Ron Meyer + Rick Venturi
+107,Las Vegas Raiders,1986,Offensive Line,Sam Boghosian / Art Shell,Sam Boghosian + Art Shell
+108,Pittsburgh Steelers,2010,LB Rocky Boiman [ 15 ],signed with the Detroit Lions,(row removed)
+11,Philadelphia Eagles,2019,Assistant defensive line,Nathan Ollie,Nate Ollie
+12,San Francisco 49ers,1997,Tight ends,Patrick Morris,Pat Morris
+12,San Francisco 49ers,1998,Tight ends/assistant offensive line,Patrick Morris,Pat Morris
+12,San Francisco 49ers,1999,Assistant offensive line,Patrick Morris,Pat Morris
+12,San Francisco 49ers,2000,Offensive line,Patrick Morris,Pat Morris
+12,San Francisco 49ers,2002,Offensive line,Patrick Morris,Pat Morris
+12,San Francisco 49ers,2003,Offensive line,Patrick Morris,Pat Morris
+13,Indianapolis Colts,2018,Special teams coordinator,Raymond Ventrone,Ray Ventrone
+13,Indianapolis Colts,2020,Special teams coordinator,Raymond Ventrone,Ray Ventrone
+13,Indianapolis Colts,2021,Special teams coordinator,Raymond Ventrone,Ray Ventrone
+13,Indianapolis Colts,2022,Special teams coordinator,Raymond Ventrone,Ray Ventrone
+13,Cleveland Browns,2023,Assistant head coach/special teams coordinator,Raymond Ventrone,Ray Ventrone
+14,Tampa Bay Buccaneers,2002,Special teams coordinator,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2003,Special teams coordinator,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2004,Special teams coordinator,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2005,Special teams coordinator,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2006,Special teams coordinator,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2007,Special teams coordinator,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2008,Associate head coach/special teams coordinator/running backs,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2009,Associate head coach/special teams coordinator,Richard Bisaccia,Rich Bisaccia
+14,Tampa Bay Buccaneers,2010,Associate head coach/special teams coordinator,Richard Bisaccia,Rich Bisaccia
+15,Carolina Panthers,2012,Special teams assistant,Richard Rodgers,Richard Rodgers Sr.
+15,Carolina Panthers,2013,Special teams coordinator,Richard Rodgers,Richard Rodgers Sr.
+15,Carolina Panthers,2014,Special teams coordinator,Richard Rodgers,Richard Rodgers Sr.
+15,Carolina Panthers,2016,Assistant defensive backs/safeties,Richard Rodgers,Richard Rodgers Sr.
+15,Carolina Panthers,2018,Secondary,Richard Rodgers,Richard Rodgers Sr.
+15,Carolina Panthers,2019,Safeties,Richard Rodgers,Richard Rodgers Sr.
+16,San Francisco 49ers,2014,Offensive assistant,Richmond Flowers,Richmond Flowers III
+17,Las Vegas Raiders,2024,Cornerbacks,Ricky Manning,Ricky Manning Jr.
+17,Atlanta Falcons,2026,Assistant defensive backs/nickels,Ricky Manning,Ricky Manning Jr.
+18,Minnesota Vikings,2015,Assistant defensive line,Robert Rodriguez,Rob Rodriguez
+18,Minnesota Vikings,2016,Assistant defensive line,Robert Rodriguez,Rob Rodriguez
+18,Minnesota Vikings,2017,Assistant defensive line,Robert Rodriguez,Rob Rodriguez
+18,Minnesota Vikings,2018,Assistant defensive line,Robert Rodriguez,Rob Rodriguez
+18,Minnesota Vikings,2019,Assistant defensive line,Robert Rodriguez,Rob Rodriguez
+19,Tampa Bay Buccaneers,2022,Assistant wide receivers,Thaddeus Lewis,Thad Lewis
+2,New England Patriots,2018,Assistant special teams,Cameron Achord,Cam Achord
+2,Green Bay Packers,2026,Special teams coordinator,Cameron Achord,Cam Achord
+20,Baltimore Ravens,2022,Inside linebackers,Zachary Orr,Zach Orr
+20,Baltimore Ravens,2023,Inside linebackers,Zachary Orr,Zach Orr
+20,Baltimore Ravens,2024,Defensive coordinator,Zachary Orr,Zach Orr
+20,Baltimore Ravens,2025,Defensive coordinator,Zachary Orr,Zach Orr
+21,Chicago Bears,2024,Assistant defensive line,Brian Bing,Bryan Bing
+24,New Orleans Saints,2023,Assistant to the head coach,Mike Martin,Mike Martinez
+24,New Orleans Saints,2024,Assistant to the head coach,Mike Martin,Mike Martinez
+24,New Orleans Saints,2025,Assistant to the head coach,Mike Martin,Mike Martinez
+25,Atlanta Falcons,1980,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+25,Atlanta Falcons,1981,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+25,Atlanta Falcons,1982,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+25,Tennessee Titans,1983,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+25,Tennessee Titans,1984,Offensive Line,Bill Walsh,Bill Walsh (born 1927)
+25,Tennessee Titans,1985,Offensive Line,Bill Walsh,Bill Walsh (born 1927)
+25,Tennessee Titans,1986,Offensive Line,Bill Walsh,Bill Walsh (born 1927)
+25,Philadelphia Eagles,1987,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+25,Philadelphia Eagles,1988,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+25,Philadelphia Eagles,1989,Offensive Line,Bill Walsh,Bill Walsh (born 1927)
+25,Philadelphia Eagles,1990,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+25,Philadelphia Eagles,1991,Offensive line,Bill Walsh,Bill Walsh (born 1927)
+26,Los Angeles Chargers,2009,Assistant linebackers,Gregg Williams,Greg Williams
+26,Los Angeles Chargers,2010,Assistant linebackers,Gregg Williams,Greg Williams
+26,Los Angeles Chargers,2011,Assistant linebackers,Gregg Williams,Greg Williams
+26,Los Angeles Chargers,2012,Assistant linebackers,Gregg Williams,Greg Williams
+26,Los Angeles Chargers,2013,Assistant secondary,Gregg Williams,Greg Williams
+26,Los Angeles Chargers,2014,Assistant secondary,Gregg Williams,Greg Williams
+26,Los Angeles Chargers,2015,Assistant secondary,Gregg Williams,Greg Williams
+26,Indianapolis Colts,2016,Secondary,Gregg Williams,Greg Williams
+26,Indianapolis Colts,2017,Secondary,Gregg Williams,Greg Williams
+26,Denver Broncos,2018,Defensive backs,Gregg Williams,Greg Williams
+26,Arizona Cardinals,2019,Cornerbacks,Gregg Williams,Greg Williams
+26,Arizona Cardinals,2020,Cornerbacks,Gregg Williams,Greg Williams
+26,Arizona Cardinals,2021,Cornerbacks,Gregg Williams,Greg Williams
+26,Arizona Cardinals,2022,Cornerbacks,Gregg Williams,Greg Williams
+26,Green Bay Packers,2023,Passing game coordinator,Gregg Williams,Greg Williams
+26,Los Angeles Rams,2024,Inside linebackers,Gregg Williams,Greg Williams
+26,Los Angeles Rams,2025,Inside linebackers,Gregg Williams,Greg Williams
+26,Los Angeles Rams,2026,Inside linebackers,Gregg Williams,Greg Williams
+27,Atlanta Falcons,2008,Offensive line,Paul T Boudreau,Paul Boudreau
+27,Atlanta Falcons,2009,Offensive line,Paul T Boudreau,Paul Boudreau
+27,Atlanta Falcons,2010,Offensive line,Paul T Boudreau,Paul Boudreau
+27,Los Angeles Rams,2015,Assistant special teams coordinator,Paul T Boudreau,"Paul Boudreau, Jr."
+28,New Orleans Saints,2015,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2016,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2017,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2018,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2019,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2020,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2021,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2022,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,New Orleans Saints,2023,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+28,Denver Broncos,2024,Senior offensive assistant,Pete Carmichael,"Pete Carmichael, Jr."
+28,Denver Broncos,2025,Senior offensive assistant,Pete Carmichael,"Pete Carmichael, Jr."
+28,Buffalo Bills,2026,Offensive coordinator,Pete Carmichael,"Pete Carmichael, Jr."
+29,Buffalo Bills,2008,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Buffalo Bills,2009,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,San Francisco 49ers,2010,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Carolina Panthers,2011,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Carolina Panthers,2012,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Carolina Panthers,2013,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Carolina Panthers,2014,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Carolina Panthers,2015,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Carolina Panthers,2016,Assistant offensive line,Ray Brown,Ray Brown (OL coach)
+29,Carolina Panthers,2017,Offensive line,Ray Brown,Ray Brown (OL coach)
+29,Arizona Cardinals,2018,Offensive line,Ray Brown,Ray Brown (OL coach)
+3,Indianapolis Colts,2023,Quarterbacks,Cam Turner,Cameron Turner
+30,Miami Dolphins,1996,Assistant defensive line,Andre Carter,(row removed)
+30,Miami Dolphins,1997,Assistant defensive line,Andre Carter,(row removed)
+30,Denver Broncos,2022,Defensive quality control,Andre Carter,A.C. Carter
+30,Los Angeles Rams,2023,Assistant defensive line,Andre Carter,A.C. Carter
+31,Tampa Bay Buccaneers,1980,Offensive line,Bill Johnson,Bill Johnson (born 1926)
+31,Tampa Bay Buccaneers,1981,Offensive line,Bill Johnson,Bill Johnson (born 1926)
+31,Cincinnati Bengals,1985,Tight ends,Bill Johnson,Bill Johnson (born 1926)
+31,Cincinnati Bengals,1987,Tight Ends,Bill Johnson,Bill Johnson (born 1926)
+31,Cincinnati Bengals,1989,Tight Ends,Bill Johnson,Bill Johnson (born 1926)
+31,Cincinnati Bengals,1990,Tight Ends,Bill Johnson,Bill Johnson (born 1926)
+31,Atlanta Falcons,2006,Assistant strength and conditioning,Bill Johnson,Billy Johnson
+32,Carolina Panthers,2011,Administrative assistant to the coaching staff,Bob Babich,Bobby Babich
+32,Carolina Panthers,2012,Defensive assistant,Bob Babich,Bobby Babich
+32,Cleveland Browns,2013,Assistant Secondary,Bob Babich,Bobby Babich
+32,Cleveland Browns,2015,Assistant secondary/safeties,Bob Babich,Bobby Babich
+32,Buffalo Bills,2017,Assistant defensive backs,Bob Babich,Bobby Babich
+32,Buffalo Bills,2018,Safeties,Bob Babich,Bobby Babich
+32,Buffalo Bills,2019,Safeties,Bob Babich,Bobby Babich
+32,Buffalo Bills,2020,Safeties,Bob Babich,Bobby Babich
+32,Buffalo Bills,2021,Safeties,Bob Babich,Bobby Babich
+32,Buffalo Bills,2022,Linebackers,Bob Babich,Bobby Babich
+32,Buffalo Bills,2023,Linebackers,Bob Babich,Bobby Babich
+32,Buffalo Bills,2024,Defensive coordinator,Bob Babich,Bobby Babich
+32,Buffalo Bills,2025,Defensive coordinator,Bob Babich,Bobby Babich
+32,Green Bay Packers,2026,Secondary/pass game coordinator,Bob Babich,Bobby Babich
+33,Washington Commanders,2008,Video Assistant,Bob Slowik,Bobby Slowik
+33,Washington Commanders,2009,Video Assistant,Bob Slowik,Bobby Slowik
+33,Washington Commanders,2011,Defensive assistant,Bob Slowik,Bobby Slowik
+33,Washington Commanders,2012,Defensive assistant,Bob Slowik,Bobby Slowik
+33,Washington Commanders,2013,Defensive assistant,Bob Slowik,Bobby Slowik
+33,San Francisco 49ers,2017,Defensive quality control,Bob Slowik,Bobby Slowik
+33,San Francisco 49ers,2018,Defensive quality control,Bob Slowik,Bobby Slowik
+33,San Francisco 49ers,2021,Offensive passing game specialist,Bob Slowik,Bobby Slowik
+33,San Francisco 49ers,2022,Offensive passing game coordinator,Bob Slowik,Bobby Slowik
+33,Houston Texans,2023,Offensive coordinator,Bob Slowik,Bobby Slowik
+33,Houston Texans,2024,Offensive coordinator,Bob Slowik,Bobby Slowik
+33,Miami Dolphins,2025,Senior passing game coordinator,Bob Slowik,Bobby Slowik
+33,Miami Dolphins,2026,Offensive coordinator,Bob Slowik,Bobby Slowik
+37,Houston Texans,2022,Offensive assistant/quarterbacks,Ed White,Ted White
+38,Indianapolis Colts,1982,Offensive Line,Hal Hunter,Hal Hunter Sr.
+38,Indianapolis Colts,1983,Offensive line,Hal Hunter,Hal Hunter Sr.
+38,Indianapolis Colts,1984,Offensive line,Hal Hunter,Hal Hunter Sr.
+38,Pittsburgh Steelers,1985,Offensive Line: Centers/Guards,Hal Hunter,Hal Hunter Sr.
+38,Pittsburgh Steelers,1986,Offensive line: centers/guards,Hal Hunter,Hal Hunter Sr.
+38,Pittsburgh Steelers,1987,Offensive Line: Centers/Guards,Hal Hunter,Hal Hunter Sr.
+38,Pittsburgh Steelers,1988,Offensive line: centers/guards,Hal Hunter,Hal Hunter Sr.
+38,Cleveland Browns,1989,Offensive line,Hal Hunter,Hal Hunter Sr.
+38,Cleveland Browns,1991,Offensive line,Hal Hunter,Hal Hunter Sr.
+38,Cleveland Browns,1992,Offensive line,Hal Hunter,Hal Hunter Sr.
+39,Tampa Bay Buccaneers,1986,Offensive coordinator/quarterbacks,Jimmy Raye III,Jimmy Raye
+39,Los Angeles Chargers,2000,Director of college scouting,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2001,Director of college scouting,Jimmy Raye,Jimmy Raye III
+39,Washington Commanders,2001,Offensive coordinator,Jimmy Raye III,Jimmy Raye
+39,Los Angeles Chargers,2002,Director of college scouting,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2003,Director of college scouting,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2004,Director of college scouting,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2005,Director of college scouting,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2009,Director of player personnel,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2010,Director of player personnel,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2011,Director of player personnel,Jimmy Raye,Jimmy Raye III
+39,Los Angeles Chargers,2012,Director of player personnel,Jimmy Raye,Jimmy Raye III
+4,New York Giants,2006,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2007,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2008,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2009,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2010,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2011,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2012,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2013,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2014,Secondary/safeties,David Merritt,Dave Merritt
+4,New York Giants,2015,Secondary/safeties,David Merritt,Dave Merritt
+42,New York Giants,2014,Tight ends,Kevin Gilbride,"Kevin Gilbride, Jr."
+42,New York Giants,2016,Tight ends,Kevin Gilbride,"Kevin Gilbride, Jr."
+42,New York Giants,2017,Tight ends,Kevin Gilbride,"Kevin Gilbride, Jr."
+42,Chicago Bears,2018,Tight ends,Kevin Gilbride,"Kevin Gilbride, Jr."
+42,Chicago Bears,2019,Tight ends,Kevin Gilbride,"Kevin Gilbride, Jr."
+42,Carolina Panthers,2021,Defensive analyst,Kevin Gilbride,"Kevin Gilbride, Jr."
+42,Carolina Panthers,2022,Tight ends,Kevin Gilbride,"Kevin Gilbride, Jr."
+47,New York Jets,2011,Coaching intern/outside linebackers,Mike Smith,Mike Smith (OLB coach)
+47,New York Jets,2012,Outside linebackers,Mike Smith,Mike Smith (OLB coach)
+47,Kansas City Chiefs,2016,Assistant defensive line,Mike Smith,Mike Smith (OLB coach)
+47,Kansas City Chiefs,2017,Assistant defensive line,Mike Smith,Mike Smith (OLB coach)
+47,Kansas City Chiefs,2018,Outside linebackers,Mike Smith,Mike Smith (OLB coach)
+47,Green Bay Packers,2019,Outside linebackers,Mike Smith,Mike Smith (OLB coach)
+47,Green Bay Packers,2020,Outside linebackers,Mike Smith,Mike Smith (OLB coach)
+47,Green Bay Packers,2021,Outside linebackers,Mike Smith,Mike Smith (OLB coach)
+47,Minnesota Vikings,2022,Outside linebackers/pass rush specialist,Mike Smith,Mike Smith (OLB coach)
+47,Minnesota Vikings,2023,Outside linebackers/pass rush specialist,Mike Smith,Mike Smith (OLB coach)
+47,New England Patriots,2025,Outside linebackers,Mike Smith,Mike Smith (OLB coach)
+47,New England Patriots,2026,Outside linebackers,Mike Smith,Mike Smith (OLB coach)
+48,Cleveland Browns,2001,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Cleveland Browns,2002,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Cleveland Browns,2003,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Cleveland Browns,2004,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Cleveland Browns,2007,Offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Cleveland Browns,2008,Offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Los Angeles Chargers,2009,Offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Los Angeles Chargers,2010,Offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Los Angeles Chargers,2011,Offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Los Angeles Chargers,2012,Offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Cleveland Browns,2013,Offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Tennessee Titans,2015,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Tennessee Titans,2016,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Tennessee Titans,2017,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Tennessee Titans,2018,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Tennessee Titans,2019,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Tennessee Titans,2020,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+48,Tennessee Titans,2023,Assistant offensive line,Mike Sullivan,Mike Sullivan (OL coach)
+49,Miami Dolphins,2011,Offensive quality control,Tony Sparano Jr,Tony Sparano Jr.
+49,Jacksonville Jaguars,2017,Assistant offensive line,Tony Sparano,Tony Sparano Jr.
+49,Jacksonville Jaguars,2018,Assistant offensive line,Tony Sparano,Tony Sparano Jr.
+5,Pittsburgh Steelers,2023,Assistant quarterbacks,David Corley,David Corley Jr.
+52,Kansas City Chiefs,2002,Offensive quality control,Bob Sanders,Bob Saunders
+52,Kansas City Chiefs,2003,Offensive quality control,Bob Sanders,Bob Saunders
+52,Kansas City Chiefs,2004,Offensive quality control,Bob Sanders,Bob Saunders
+52,Kansas City Chiefs,2005,Offensive quality control,Bob Sanders,Bob Saunders
+52,Cleveland Browns,2016,Offensive quality control/assistant wide receivers,Bob Sanders,Bob Saunders
+52,Cleveland Browns,2017,Offensive quality control/assistant wide receivers,Bob Sanders,Bob Saunders
+52,Cleveland Browns,2018,Offensive quality control/assistant wide receivers,Bob Sanders,Bob Saunders
+53,Chicago Bears,2001,Offensive quality control,Charlie Joiner,Charlie Coiner
+53,Chicago Bears,2002,Offensive quality control,Charlie Joiner,Charlie Coiner
+53,Chicago Bears,2003,Offensive quality control,Charlie Joiner,Charlie Coiner
+53,Chicago Bears,2005,Assistant special teams,Charlie Joiner,Charlie Coiner
+53,Buffalo Bills,2006,Tight Ends,Charlie Joiner,Charlie Coiner
+53,Buffalo Bills,2008,Tight ends,Charlie Joiner,Charlie Coiner
+53,Buffalo Bills,2009,Tight ends,Charlie Joiner,Charlie Coiner
+54,Denver Broncos,1983,Defensive Backs,Charlie Weis,Charlie West
+54,Denver Broncos,1984,Defensive Backs,Charlie Weis,Charlie West
+54,Denver Broncos,1985,Defensive backs,Charlie Weis,Charlie West
+54,Denver Broncos,1986,Defensive Backs,Charlie Weis,Charlie West
+54,Denver Broncos,1987,Defensive backs,Charlie Weis,Charlie West
+54,Denver Broncos,1988,Defensive backs,Charlie Weis,Charlie West
+54,New England Patriots,1991,Defensive backs,Charlie Weis,Charlie West
+54,New England Patriots,1992,Defensive backs,Charlie Weis,Charlie West
+55,New Orleans Saints,2025,Defensive pass game coordinator,Kerry Joseph,Terry Joseph
+56,Pittsburgh Steelers,2021,Defensive backs,Randy Brown,Grady Brown
+56,Pittsburgh Steelers,2022,Secondary,Randy Brown,Grady Brown
+56,Pittsburgh Steelers,2023,Secondary,Randy Brown,Grady Brown
+56,Pittsburgh Steelers,2024,Secondary,Randy Brown,Grady Brown
+56,New Orleans Saints,2025,Cornerbacks,Randy Brown,Grady Brown
+57,Jacksonville Jaguars,2021,Tight ends,Tyler Brown,Tyler Bowen
+58,Jacksonville Jaguars,2013,Running backs,Jerry Richardson,Terry Richardson
+58,Jacksonville Jaguars,2014,Running backs,Jerry Richardson,Terry Richardson
+59,Dallas Cowboys,1992,Head coach,Jim Johnson,Jimmy Johnson
+59,Dallas Cowboys,1993,Head coach,Jim Johnson,Jimmy Johnson
+59,Miami Dolphins,1996,Head coach,Jim Johnson,Jimmy Johnson
+59,Miami Dolphins,1996,General manager,Jim Johnson,Jimmy Johnson
+59,Miami Dolphins,1996,"Vice chairman, president and CEO",Jim Johnson,Jimmy Johnson
+59,Miami Dolphins,1997,General manager,Jim Johnson,Jimmy Johnson
+59,Miami Dolphins,1997,"Vice chairman, president and CEO",Jim Johnson,Jimmy Johnson
+59,Miami Dolphins,1997,Head coach,Jim Johnson,Jimmy Johnson
+6,Kansas City Chiefs,1999,Offensive Assistant/Quality Control,"Frank Cignetti, Jr.",Frank Cignetti Jr.
+60,Green Bay Packers,2008,Assistant offensive line,Terry Fontenot,Jerry Fontenot
+60,Green Bay Packers,2009,Assistant offensive line,Terry Fontenot,Jerry Fontenot
+60,Green Bay Packers,2010,Assistant offensive line,Terry Fontenot,Jerry Fontenot
+60,Green Bay Packers,2011,Running backs,Terry Fontenot,Jerry Fontenot
+60,Green Bay Packers,2012,Tight ends,Terry Fontenot,Jerry Fontenot
+60,Green Bay Packers,2013,Tight ends,Terry Fontenot,Jerry Fontenot
+60,Green Bay Packers,2014,Tight ends,Terry Fontenot,Jerry Fontenot
+60,Green Bay Packers,2015,Tight ends,Terry Fontenot,Jerry Fontenot
+61,Chicago Bears,2023,Defensive coordinator,Alan Williams ; resigned on September 20,Alan Williams
+62,New York Jets,2019,Offensive assistant,"Bo Hardegree , Chris Kragthorpe, and Hines Ward",Bo Hardegree + Chris Kragthorpe + Hines Ward
+63,New York Giants,2020,Offensive quality control,Bobby Blick and Nick Williams,Bobby Blick + Nick Williams
+64,Washington Commanders,2020,Assistant defensive backs,Brent Vieselmeyer and Richard Rodgers Sr.,Brent Vieselmeyer + Richard Rodgers Sr.
+64,Washington Commanders,2021,Assistant defensive backs,Brent Vieselmeyer and Richard Rodgers Sr.,Brent Vieselmeyer + Richard Rodgers Sr.
+64,Washington Commanders,2022,Assistant defensive backs,Brent Vieselmeyer and Richard Rodgers Sr.,Brent Vieselmeyer + Richard Rodgers Sr.
+65,Chicago Bears,2023,Running backs,David Walker ; fired on November 1,David Walker
+66,Carolina Panthers,2023,Assistant head coach/running backs,Duce Staley ; fired on November 27,Duce Staley
+67,Tampa Bay Buccaneers,2015,Cornerbacks,"Gill Byrd , Larry Marmie",Gill Byrd + Larry Marmie
+68,Arizona Cardinals,2021,Offensive assistant,Jerry Sullivan and Don Shumpert,Jerry Sullivan + Don Shumpert
+69,Carolina Panthers,2023,Quarterbacks,Josh McCown ; fired on November 27,Josh McCown
+7,Minnesota Vikings,2025,Assistant defensive line,Imarjaye Albury Sr.,Imarjaye Albury
+70,Seattle Seahawks,2020,Offensive assistant,Keli'i Kekuewa and Kerry Joseph,Keli'i Kekuewa + Kerry Joseph
+71,Washington Commanders,2020,Offensive quality control,Luke Del Rio and Todd Storm,Luke Del Rio + Todd Storm
+71,Washington Commanders,2021,Offensive quality control,Luke Del Rio and Todd Storm,Luke Del Rio + Todd Storm
+72,Chicago Bears,2023,Assistant Quarterbacks,Omar Young; Running backs coach from November 1,Omar Young
+73,New York Jets,2019,Defensive assistant,"Robby Brown, Blake Williams, and Eric Sanders",Robby Brown + Blake Williams + Eric Sanders
+74,Green Bay Packers,2010,Secondary,Safeties – Darren Perry,Darren Perry
+74,Green Bay Packers,2011,Secondary,Safeties – Darren Perry,Darren Perry
+75,Washington Commanders,2025,Offensive quality control,"Shane Toub , Jesse Madden",Shane Toub + Jesse Madden
+76,Carolina Panthers,2012,General manager,Vacant,(row removed)
+76,Tampa Bay Buccaneers,2015,Senior defensive assistant,Vacant,(row removed)
+76,Las Vegas Raiders,2018,Head strength and conditioning,Vacant,(row removed)
+76,Indianapolis Colts,2019,Vice president of player personnel,Vacant,(row removed)
+76,Indianapolis Colts,2020,Vice president of player personnel,Vacant,(row removed)
+76,New England Patriots,2020,Director of pro personnel,Vacant,(row removed)
+76,Detroit Lions,2021,Vice president of player personnel,Vacant,(row removed)
+76,Atlanta Falcons,2022,Director of pro personnel,Vacant,(row removed)
+76,Houston Texans,2022,Executive vice president of football operations,Vacant,(row removed)
+76,New York Jets,2022,Wide receivers,Vacant,(row removed)
+76,Jacksonville Jaguars,2024,Running backs,Vacant,(row removed)
+77,Baltimore Ravens,2018,Staff assistant,performance – Brian Ellis,Brian Ellis
+78,Denver Broncos,2022,Defense,special projects – Mayur Chaudhari,Mayur Chaudhari
+79,Cleveland Browns,2005,Defensive assistant,Bobby Trott,Bob Trott
+79,Cleveland Browns,2006,Defensive assistant,Bobby Trott,Bob Trott
+8,Chicago Bears,2025,Quarterbacks,JT Barrett,J. T. Barrett
+80,Miami Dolphins,1983,Receivers,David Shula,Dave Shula
+80,Miami Dolphins,1984,Receivers,David Shula,Dave Shula
+80,Miami Dolphins,1985,Wide receivers,David Shula,Dave Shula
+80,Miami Dolphins,1985,Quarterbacks,David Shula,Dave Shula
+80,Miami Dolphins,1986,Quarterbacks/receivers,David Shula,Dave Shula
+80,Miami Dolphins,1986,Assistant head coach,David Shula,Dave Shula
+80,Miami Dolphins,1987,Quarterbacks/Receivers,David Shula,Dave Shula
+80,Miami Dolphins,1987,Assistant head coach,David Shula,Dave Shula
+80,Miami Dolphins,1988,Quarterbacks/pass game,David Shula,Dave Shula
+80,Miami Dolphins,1988,Assistant head coach,David Shula,Dave Shula
+81,Detroit Lions,1997,Secondary,Richard Selcer,Dick Selcer
+81,Detroit Lions,1998,Defensive backs,Richard Selcer,Dick Selcer
+81,Detroit Lions,1999,Defensive backs,Richard Selcer,Dick Selcer
+81,Detroit Lions,2000,Defensive backs,Richard Selcer,Dick Selcer
+81,Detroit Lions,2001,Defensive backs,Richard Selcer,Dick Selcer
+81,Detroit Lions,2002,Defensive nickel package,Richard Selcer,Dick Selcer
+82,New England Patriots,1985,Defensive line,Eddie Khayat,Ed Khayat
+82,New England Patriots,1986,Defensive line,Eddie Khayat,Ed Khayat
+82,New England Patriots,1987,Defensive line,Eddie Khayat,Ed Khayat
+82,New England Patriots,1988,Defensive Line,Eddie Khayat,Ed Khayat
+82,New England Patriots,1989,Defensive line,Eddie Khayat,Ed Khayat
+82,Tampa Bay Buccaneers,1992,Defensive line,Eddie Khayat,Ed Khayat
+82,Tampa Bay Buccaneers,1993,Defensive line,Eddie Khayat,Ed Khayat
+83,Kansas City Chiefs,1984,Offensive quality control,JD Helm,J. D. Helm
+83,Kansas City Chiefs,1985,Offensive assistant,JD Helm,J. D. Helm
+83,Kansas City Chiefs,1986,Offensive assistant,JD Helm,J. D. Helm
+83,Kansas City Chiefs,1987,Offensive quality control/tight ends,JD Helm,J. D. Helm
+83,Kansas City Chiefs,1988,Tight ends,JD Helm,J. D. Helm
+84,New England Patriots,1985,Defensive backfield,Jim Carr,Jimmy Carr
+84,New England Patriots,1986,Defensive backfield,Jim Carr,Jimmy Carr
+84,New England Patriots,1987,Defensive backfield,Jim Carr,Jimmy Carr
+84,New England Patriots,1988,Defensive Backfield,Jim Carr,Jimmy Carr
+85,Kansas City Chiefs,2008,Defensive assistant/assistant linebackers,Michael Ketchum,Mike Ketchum
+87,Seattle Seahawks,1980,Defensive line,Jim L. Mora,Jim Mora
+87,Seattle Seahawks,1981,Defensive line,Jim L. Mora,Jim Mora
+87,Los Angeles Chargers,1987,Defensive assistant / secondary,Jim Mora,Jim L. Mora
+87,New Orleans Saints,1992,Head coach,Jim L. Mora,Jim Mora
+87,New Orleans Saints,1993,Head coach,Jim L. Mora,Jim Mora
+87,New Orleans Saints,1994,Vice President/Head Coach,Jim L. Mora,Jim Mora
+87,New Orleans Saints,1995,Vice–president/head coach,Jim L. Mora,Jim Mora
+87,New Orleans Saints,1996,Head coach,Jim L. Mora,Jim Mora
+87,San Francisco 49ers,1997,Defensive backs,Jim Mora,Jim L. Mora
+87,Indianapolis Colts,1998,Head coach,Jim L. Mora,Jim Mora
+87,San Francisco 49ers,1998,Defensive backs,Jim Mora,Jim L. Mora
+87,Indianapolis Colts,1999,Head coach,Jim L. Mora,Jim Mora
+87,San Francisco 49ers,1999,Defensive coordinator,Jim Mora,Jim L. Mora
+87,Indianapolis Colts,2000,Head coach,Jim L. Mora,Jim Mora
+87,San Francisco 49ers,2000,Defensive coordinator,Jim Mora,Jim L. Mora
+87,Indianapolis Colts,2001,Head coach,Jim L. Mora,Jim Mora
+87,San Francisco 49ers,2001,Defensive coordinator,Jim Mora Jr,Jim L. Mora
+87,San Francisco 49ers,2002,Defensive coordinator,Jim Mora,Jim L. Mora
+87,San Francisco 49ers,2003,Defensive coordinator,Jim Mora,Jim L. Mora
+87,Atlanta Falcons,2006,Head coach,Jim Mora Jr,Jim L. Mora
+87,Seattle Seahawks,2009,Head coach,Jim Mora,Jim L. Mora
+9,Las Vegas Raiders,2017,Defensive coordinator,"Ken Norton, Jr.",Ken Norton Jr.
+91,Jacksonville Jaguars,1995,Linebackers,Steve Sabo,Steve Szabo
+91,Jacksonville Jaguars,1996,Linebackers,Steve Sabo,Steve Szabo
+91,Jacksonville Jaguars,1997,Linebackers,Steve Sabo,Steve Szabo
+91,Jacksonville Jaguars,1998,Linebackers,Steve Sabo,Steve Szabo
+91,Jacksonville Jaguars,1999,Linebackers,Steve Sabo,Steve Szabo
+91,Jacksonville Jaguars,2000,Linebackers,Steve Sabo,Steve Szabo
+91,Jacksonville Jaguars,2001,Linebackers,Steve Sabo,Steve Szabo
+91,Jacksonville Jaguars,2002,Linebackers,Steve Sabo,Steve Szabo
+91,Buffalo Bills,2005,Defensive backs,Steve Sabo,Steve Szabo
+92,New England Patriots,1989,Quarterbacks,Richard Wood,Dick Wood
+92,New England Patriots,1990,Receivers,Richard Wood,Dick Wood
+94,Pittsburgh Steelers,1984,Outside linebackers,Ed Hughes,Jed Hughes
+94,Pittsburgh Steelers,1985,Outside linebackers,Ed Hughes,Jed Hughes
+94,Pittsburgh Steelers,1986,Outside linebackers,Ed Hughes,Jed Hughes
+94,Pittsburgh Steelers,1987,Linebackers,Ed Hughes,Jed Hughes
+94,Pittsburgh Steelers,1988,Linebackers,Ed Hughes,Jed Hughes
+94,Cleveland Browns,1989,Secondary,Ed Hughes,Jed Hughes
+95,Denver Broncos,1980,Defensive Coordinator,Joel Collier,Joe Collier
+95,Denver Broncos,1981,Defensive Coordinator,Joel Collier,Joe Collier
+95,Denver Broncos,1982,Assistant Head Coach/Defense,Joel Collier,Joe Collier
+95,Denver Broncos,1983,Assistant Head Coach/Defense,Joel Collier,Joe Collier
+95,Denver Broncos,1984,Assistant Head Coach/Defense,Joel Collier,Joe Collier
+95,Denver Broncos,1985,Assistant head coach/defense,Joel Collier,Joe Collier
+95,Denver Broncos,1986,Assistant head coach/defense,Joel Collier,Joe Collier
+95,Denver Broncos,1987,Assistant head coach/defense,Joel Collier,Joe Collier
+95,Denver Broncos,1988,Assistant head coach/defense,Joel Collier,Joe Collier
+95,New England Patriots,1991,Defensive coordinator,Joel Collier,Joe Collier
+95,New England Patriots,1992,Defensive coordinator,Joel Collier,Joe Collier
+96,Los Angeles Rams,1983,Head coach,Jon Robinson,John Robinson
+96,Los Angeles Rams,1985,Head Coach,Jon Robinson,John Robinson
+96,Los Angeles Rams,1987,Head coach,Jon Robinson,John Robinson
+96,Los Angeles Rams,1988,Head coach,Jon Robinson,John Robinson
+96,Los Angeles Rams,1989,Head coach,Jon Robinson,John Robinson
+96,Los Angeles Rams,1990,Head Coach,Jon Robinson,John Robinson
+96,Los Angeles Rams,1991,Head coach,Jon Robinson,John Robinson
+98,New York Jets,2000,Offensive line,Bill Muir & Ray Lavigne,Bill Muir + Ray Lavigne
+99,Las Vegas Raiders,1986,Defensive Backs,Chet Franklin / Willie Brown,Chet Franklin + Willie Brown

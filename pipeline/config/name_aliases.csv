@@ -1,9 +1,24 @@
 # Wikipedia spelling -> name already used in the network (keeps one node per coach).
+# Also separates people who share a name: the 2026 coach on the left is not the older coach of that name.
 wikipedia_name,network_name
-Bobby Babich,Bob Babich
-Bobby Slowik,Bob Slowik
 Tommy Donatell,Tom Donatell
 Clinton McMillan,Clint McMillan
 Pat Reilly,Patrick Reilly
-Greg Williams,Gregg Williams
 Brandon Jordan,BT Jordan
+Robert Turner Jr.,Bobby Turner
+Robert Turner,Bobby Turner
+Cameron Achord,Cam Achord
+Cam Turner,Cameron Turner
+David Merritt,Dave Merritt
+Michael Treier,Mike Treier
+Nathan Ollie,Nate Ollie
+Raymond Ventrone,Ray Ventrone
+Richard Bisaccia,Rich Bisaccia
+Robert Rodriguez,Rob Rodriguez
+Thaddeus Lewis,Thad Lewis
+Zachary Orr,Zach Orr
+Pete Carmichael,"Pete Carmichael, Jr."
+Kevin Gilbride,"Kevin Gilbride, Jr."
+Tony Sparano,Tony Sparano Jr.
+Mike Smith,Mike Smith (OLB coach)
+Brian Bing,Bryan Bing

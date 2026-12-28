@@ -62,7 +62,7 @@ Atlanta Falcons,2026,Defensive line,Nate Ollie,defensive line,False,Position Coa
 Atlanta Falcons,2026,Outside linebackers,John Timu,outside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Outside,Defense,Outside linebackers
 Atlanta Falcons,2026,Inside linebackers,Barrett Ruud,inside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Inside,Defense,Inside linebackers
 Atlanta Falcons,2026,Secondary,Justin Hood,secondary,False,Position Coach - Defense,Defensive Backs Coach,DB,,Defense,Secondary
-Atlanta Falcons,2026,Assistant defensive backs/nickels,Ricky Manning,assistant defensive backs/nickels,False,Position Coach - Defense,Defensive Backs Coach,DB,Nickelbacks,Defense,Assistant defensive backs/nickels
+Atlanta Falcons,2026,Assistant defensive backs/nickels,Ricky Manning Jr.,assistant defensive backs/nickels,False,Position Coach - Defense,Defensive Backs Coach,DB,Nickelbacks,Defense,Assistant defensive backs/nickels
 Atlanta Falcons,2026,Senior defensive assistant,Dave Huxtable,senior defensive assistant,False,Specialist Coach,Defensive Assistant,,,Defense,Senior defensive assistant
 Atlanta Falcons,2026,Defensive quality control,Troy Kruchten,defensive quality control,False,Specialist Coach,Quality Control - Defense,,,Defense,Defensive quality control
 Atlanta Falcons,2026,Special teams coordinator,Craig Aukerman,special teams coordinator,False,Coordinator,Special Teams Coordinator,,,Special Teams,Special teams coordinator
@@ -146,7 +146,7 @@ Buffalo Bills,2026,Vice president of football research,Dennis Lock,vice presiden
 Buffalo Bills,2026,Director of administration,Matt Worswick,director of administration,False,Uncategorized,Uncategorized,,,N/A,Director of administration
 Buffalo Bills,2026,Head coach,Joe Brady,head coach,False,Head Coach,Head Coach,,,Both,Head coach
 Buffalo Bills,2026,Senior assistant,John Fox,senior assistant,False,Administrative & Operations,Advisor/Consultant,,,N/A,Senior assistant
-Buffalo Bills,2026,Offensive coordinator,Pete Carmichael,offensive coordinator,False,Coordinator,Offensive Coordinator,,,Offense,Offensive coordinator
+Buffalo Bills,2026,Offensive coordinator,"Pete Carmichael, Jr.",offensive coordinator,False,Coordinator,Offensive Coordinator,,,Offense,Offensive coordinator
 Buffalo Bills,2026,Quarterbacks,Bo Hardegree,quarterbacks,False,Position Coach - Offense,Quarterbacks Coach,QB,,Offense,Quarterbacks
 Buffalo Bills,2026,Assistant quarterbacks,Kyle Shurmur,assistant quarterbacks,False,Position Coach - Offense,Quarterbacks Coach,QB,,Offense,Assistant quarterbacks
 Buffalo Bills,2026,Running backs,Kelly Skipper,running backs,False,Position Coach - Offense,Running Backs Coach,RB,,Offense,Running backs
@@ -529,12 +529,12 @@ Green Bay Packers,2026,Offensive quality control,T. C. McCartney,offensive quali
 Green Bay Packers,2026,Defensive coordinator,Jonathan Gannon,defensive coordinator,False,Coordinator,Defensive Coordinator,,,Defense,Defensive coordinator
 Green Bay Packers,2026,Defensive line,Vince Oghobaase,defensive line,False,Position Coach - Defense,Defensive Line Coach,DL,,Defense,Defensive line
 Green Bay Packers,2026,Linebackers,Sam Siefkes,linebackers,False,Position Coach - Defense,Linebackers Coach,LB,,Defense,Linebackers
-Green Bay Packers,2026,Secondary/pass game coordinator,Bob Babich,secondary/pass game coordinator,False,Coordinator,Defensive Passing Game Coordinator,,,Defense,Secondary/pass game coordinator
+Green Bay Packers,2026,Secondary/pass game coordinator,Bobby Babich,secondary/pass game coordinator,False,Coordinator,Defensive Passing Game Coordinator,,,Defense,Secondary/pass game coordinator
 Green Bay Packers,2026,Cornerbacks,Daniel Bullocks,cornerbacks,False,Position Coach - Defense,Defensive Backs Coach,DB,Cornerbacks,Defense,Cornerbacks
 Green Bay Packers,2026,Defensive analyst,Scott Fuchs,defensive analyst,False,Analytics & Research,Analytics/Research,,,N/A,Defensive analyst
 Green Bay Packers,2026,Defensive quality control,Jamael Lett,defensive quality control,False,Specialist Coach,Quality Control - Defense,,,Defense,Defensive quality control
 Green Bay Packers,2026,Defensive quality control,Will Smart,defensive quality control,False,Specialist Coach,Quality Control - Defense,,,Defense,Defensive quality control
-Green Bay Packers,2026,Special teams coordinator,Cameron Achord,special teams coordinator,False,Coordinator,Special Teams Coordinator,,,Special Teams,Special teams coordinator
+Green Bay Packers,2026,Special teams coordinator,Cam Achord,special teams coordinator,False,Coordinator,Special Teams Coordinator,,,Special Teams,Special teams coordinator
 Green Bay Packers,2026,Assistant special teams,Cory Harkey,assistant special teams,False,Position Coach - Special Teams,Special Teams Coach,ST,,Special Teams,Assistant special teams
 Green Bay Packers,2026,Assistant special teams,Jeff Koonz,assistant special teams,False,Position Coach - Special Teams,Special Teams Coach,ST,,Special Teams,Assistant special teams
 Green Bay Packers,2026,Strength and conditioning coordinator,Aaron Hill,strength and conditioning coordinator,False,Strength & Conditioning,Strength/Conditioning Coordinator,,,N/A,Strength and conditioning coordinator
@@ -844,7 +844,7 @@ Los Angeles Rams,2026,Senior offensive assistant/wide receivers,Eric Yarber,seni
 Los Angeles Rams,2026,Defensive coordinator,Chris Shula,defensive coordinator,False,Coordinator,Defensive Coordinator,,,Defense,Defensive coordinator
 Los Angeles Rams,2026,Defensive line/run game coordinator,Giff Smith,defensive line/run game coordinator,False,Coordinator,Defensive Run Game Coordinator,,,Defense,Defensive line/run game coordinator
 Los Angeles Rams,2026,Outside linebackers,Joe Coniglio,outside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Outside,Defense,Outside linebackers
-Los Angeles Rams,2026,Inside linebackers,Gregg Williams,inside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Inside,Defense,Inside linebackers
+Los Angeles Rams,2026,Inside linebackers,Greg Williams,inside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Inside,Defense,Inside linebackers
 Los Angeles Rams,2026,Defensive backs/pass game coordinator,Jimmy Lake,defensive backs/pass game coordinator,False,Coordinator,Defensive Passing Game Coordinator,,,Defense,Defensive backs/pass game coordinator
 Los Angeles Rams,2026,Safeties,Chris Beake,safeties,False,Position Coach - Defense,Defensive Backs Coach,DB,Safeties,Defense,Safeties
 Los Angeles Rams,2026,Assistant defensive backs,Michael Hunter,assistant defensive backs,False,Position Coach - Defense,Defensive Backs Coach,DB,,Defense,Assistant defensive backs
@@ -874,7 +874,7 @@ Miami Dolphins,2026,"Manager, football administration",John Glaser,"manager, foo
 Miami Dolphins,2026,Senior national scout,Ron Brockington,senior national scout,False,Scouting & Personnel,National Scout,,,Both,Senior national scout
 Miami Dolphins,2026,"Special advisor to the vice chairman, president and CEO",Dan Marino,"special advisor to the vice chairman, president and ceo",False,Ownership/Executive,Owner/Chairman,,,N/A,"Special advisor to the vice chairman, president and CEO"
 Miami Dolphins,2026,Head coach,Jeff Hafley,head coach,False,Head Coach,Head Coach,,,Both,Head coach
-Miami Dolphins,2026,Offensive coordinator,Bob Slowik,offensive coordinator,False,Coordinator,Offensive Coordinator,,,Offense,Offensive coordinator
+Miami Dolphins,2026,Offensive coordinator,Bobby Slowik,offensive coordinator,False,Coordinator,Offensive Coordinator,,,Offense,Offensive coordinator
 Miami Dolphins,2026,Passing game coordinator,Kevin Patullo,passing game coordinator,False,Coordinator,Offensive Passing Game Coordinator,,,Offense,Passing game coordinator
 Miami Dolphins,2026,Quarterbacks,Bush Hamdan,quarterbacks,False,Position Coach - Offense,Quarterbacks Coach,QB,,Offense,Quarterbacks
 Miami Dolphins,2026,Running backs,Ladell Betts,running backs,False,Position Coach - Offense,Running Backs Coach,RB,,Offense,Running backs
@@ -983,7 +983,7 @@ New England Patriots,2026,Offensive assistant,Chuckie Keeton,offensive assistant
 New England Patriots,2026,Offensive assistant,Riley Larkin,offensive assistant,False,Specialist Coach,Offensive Assistant,,,Offense,Offensive assistant
 New England Patriots,2026,Defensive coordinator,Zak Kuhr,defensive coordinator,False,Coordinator,Defensive Coordinator,,,Defense,Defensive coordinator
 New England Patriots,2026,Defensive line,Clint McMillan,defensive line,False,Position Coach - Defense,Defensive Line Coach,DL,,Defense,Defensive line
-New England Patriots,2026,Outside linebackers,Mike Smith,outside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Outside,Defense,Outside linebackers
+New England Patriots,2026,Outside linebackers,Mike Smith (OLB coach),outside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Outside,Defense,Outside linebackers
 New England Patriots,2026,Inside linebackers,Vinny DePalma,inside linebackers,False,Position Coach - Defense,Linebackers Coach,LB,Inside,Defense,Inside linebackers
 New England Patriots,2026,Cornerbacks,Justin Hamilton,cornerbacks,False,Position Coach - Defense,Defensive Backs Coach,DB,Cornerbacks,Defense,Cornerbacks
 New England Patriots,2026,Secondary,Scott Booker,secondary,False,Position Coach - Defense,Defensive Backs Coach,DB,,Defense,Secondary
@@ -1247,7 +1247,7 @@ San Francisco 49ers,2026,Assistant head coach/defense,Matt Eberflus,assistant he
 San Francisco 49ers,2026,Offensive coordinator,Klay Kubiak,offensive coordinator,False,Coordinator,Offensive Coordinator,,,Offense,Offensive coordinator
 San Francisco 49ers,2026,Run game coordinator,Joe Graves,run game coordinator,False,Coordinator,Offensive Run Game Coordinator,,,Offense,Run game coordinator
 San Francisco 49ers,2026,Quarterbacks,Mick Lombardi,quarterbacks,False,Position Coach - Offense,Quarterbacks Coach,QB,,Offense,Quarterbacks
-San Francisco 49ers,2026,Running backs,Robert Turner Jr,running backs,False,Position Coach - Offense,Running Backs Coach,RB,,Offense,Running backs
+San Francisco 49ers,2026,Running backs,Bobby Turner,running backs,False,Position Coach - Offense,Running Backs Coach,RB,,Offense,Running backs
 San Francisco 49ers,2026,Passing game coordinator/wide receivers,Leonard Hankerson,passing game coordinator/wide receivers,False,Coordinator,Offensive Passing Game Coordinator,,,Offense,Passing game coordinator/wide receivers
 San Francisco 49ers,2026,Tight ends,Cameron Clemmons,tight ends,False,Position Coach - Offense,Tight Ends Coach,TE,,Offense,Tight ends
 San Francisco 49ers,2026,Assistant offensive line,Roman Sapolu,assistant offensive line,False,Position Coach - Offense,Offensive Line Coach,OL,,Offense,Assistant offensive line

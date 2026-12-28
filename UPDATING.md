@@ -13,7 +13,7 @@ The season is the newest one in the head coach data; pass `--season 2026` to cho
 
 1. Downloads playoff results from nflverse (this replaces typing them into `PlayoffResults.xlsm`).
    If the download fails it uses the last copy, and says so.
-2. Reads all 32 staffs from Wikipedia into `Python Scrapers/staff_by_season/`. `nfl_staff_updated_OC.csv` (1980-2025) is never changed.
+2. Reads all 32 staffs from Wikipedia into `Python Scrapers/staff_by_season/`. The script never changes `nfl_staff_updated_OC.csv` (1980-2025).
 3. Rebuilds the network, coach values and candidate scores.
 4. Saves everything at the end, so a failed run leaves the old results alone (apart from the staff file).
 
@@ -38,6 +38,7 @@ Commit and push `Network Vis/` to update the online app.
 - `play_calling_head_coaches.csv`: head coaches who call plays also count as a coordinator. Update every season.
 - `staff_fixes.csv`: coordinators fired mid-season disappear from Wikipedia; add them back here.
 - `name_aliases.csv`: Wikipedia spellings that differ from the name already in the network.
+  It also separates current coaches from older ones with the same name (e.g. `Mike Smith (OLB coach)`).
 - `head_coach_candidates.csv`: extra people to build staffs for, besides the top 40 candidates.
 - `Python Scrapers/staff_by_season/review_<season>.csv`: new job titles and possible name matches from the last scrape.
 
@@ -51,3 +52,8 @@ which reads whatever Wikipedia shows that day; editing the saved `nfl_staff_<sea
   file was not saved, so the scores differ from it (rank correlation about 0.9).
 
 `pipeline/tests/check_against_2025.R` compares the pipeline with the January 2026 outputs.
+
+## Name corrections (December 2026)
+
+`Python Scrapers/name_changes.csv` lists every staff row whose name was corrected, with the old name.
+`Python Scrapers/name_review.csv` holds the evidence and the names still to decide.

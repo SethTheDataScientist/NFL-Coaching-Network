@@ -22,7 +22,7 @@ pos <- build_position_group_oe(war)
 p0 <- readRDS(old(paste0(data_dir, "position_group_oe.rds"))) %>% ungroup() %>% inner_join(pos, by = c("season", "team_name", "pos_group"), suffix = c("", ".new"))
 for (m in c("WAR", "WAR_oe", "Ratio", "TeamValue")) report(paste("position", m), p0[[m]], p0[[paste0(m, ".new")]])
 
-staff <- read_csv("Python Scrapers/nfl_staff_updated_OC.csv", guess_max = Inf) %>% filter(Year <= 2025)
+staff <- read_csv(old("Python Scrapers/nfl_staff_updated_OC.csv"), guess_max = Inf) %>% filter(Year <= 2025)
 net <- build_network(staff)
 c0 <- read_csv(old("Python Scrapers/costaff_df_v3.csv"), guess_max = Inf); e0 <- read_csv(old("Python Scrapers/edges_df_v3.csv")); n0 <- read_csv(old("Python Scrapers/nodes_v3.csv"))
 cat("nodes identical:", identical(n0$coach, net$nodes$coach), "\n")
