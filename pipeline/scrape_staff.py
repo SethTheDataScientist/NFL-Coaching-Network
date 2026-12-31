@@ -152,7 +152,7 @@ def classify(role, section, lookup):
         for pat, s, grp, sub in POSITIONS:
             if re.search(pat, base):
                 return f"Position Coach - {s}", sub, grp, "", s, "rule"
-    if base.startswith("head coach") and not re.search(r"assistant|manager|operations", base):
+    if base.startswith("head coach") and not re.search(r"assistant|manager|operations|research|administ", base):
         return "Head Coach", "Head Coach", "", "", "Both", "rule"
     if side and not re.search(r"operations|administ|director of team", base):
         word = "Offensive" if side == "Offense" else "Defensive"

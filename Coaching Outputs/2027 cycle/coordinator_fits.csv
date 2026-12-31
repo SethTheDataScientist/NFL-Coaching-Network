@@ -53,7 +53,7 @@ BAL,Jesse Minter,FALSE,Defensive Coordinator,3,Tyler Santucci,BAL,2026,LB coach,
 BAL,Jesse Minter,FALSE,Defensive Coordinator,4,Matt O'Donnell,BAL,2026,LB coach,1,TRUE,0.032,20,12,27
 BAL,Jesse Minter,FALSE,Defensive Coordinator,5,P. J. Volker,BAL,2026,DB coach,1,TRUE,0.024,20,12,27
 BAL,Jesse Minter,FALSE,Defensive Coordinator,5,Miles Taylor,BAL,2026,DB coach,1,TRUE,0.024,20,12,27
-BAL,Jesse Minter,FALSE,Defensive Coordinator,7,Joe Cullen,KC,2026,Line coach,3,FALSE,0.021,20,12,27
+BAL,Jesse Minter,FALSE,Defensive Coordinator,7,Joe Cullen,KC,2026,Line coach,3,FALSE,0.02,20,12,27
 BAL,Jesse Minter,FALSE,Defensive Coordinator,8,Chris Hewitt,IND,2026,Pass game coordinator,3,FALSE,0.018,20,12,27
 BAL,Jesse Minter,FALSE,Defensive Coordinator,9,Chris O'Leary,LAC,2026,DC,1,FALSE,0.018,20,12,27
 BAL,Jesse Minter,FALSE,Defensive Coordinator,10,Lou Esposito,BAL,2026,Line coach,1,TRUE,0.017,20,12,27
@@ -131,7 +131,7 @@ CHI,Ben Johnson,FALSE,Defensive Coordinator,9,Kacy Rodgers,DET,2026,Run game coo
 CHI,Ben Johnson,FALSE,Defensive Coordinator,10,Jeremy Garrett,CHI,2026,Line coach,2,TRUE,0.021,12,6,20
 CHI,Ben Johnson,FALSE,Defensive Coordinator,11,Cory Undlin,HOU,2026,Pass game coordinator,1,FALSE,0.02,12,6,20
 CHI,Ben Johnson,FALSE,Defensive Coordinator,12,Aaron Glenn,NYJ,2026,Head coach,4,FALSE,0.013,12,6,20
-CHI,Ben Johnson,FALSE,Offensive Coordinator,1,J. T. Barrett,CHI,2026,QB coach,5,TRUE,0.16,15,8,23
+CHI,Ben Johnson,FALSE,Offensive Coordinator,1,J. T. Barrett,CHI,2026,QB coach,5,TRUE,0.161,15,8,23
 CHI,Ben Johnson,FALSE,Offensive Coordinator,2,Robbie Picazo,CHI,2026,QB coach,2,TRUE,0.102,15,8,23
 CHI,Ben Johnson,FALSE,Offensive Coordinator,3,Antwaan Randle El,CHI,2026,WR coach,6,TRUE,0.034,15,8,23
 CHI,Ben Johnson,FALSE,Offensive Coordinator,4,Tanner Engstrand,ATL,2026,Pass game coordinator,4,FALSE,0.032,15,8,23
@@ -158,7 +158,7 @@ CIN,Zac Taylor,FALSE,Defensive Coordinator,12,Mike Moon,CIN,2026,Line coach,2,TR
 CIN,Zac Taylor,FALSE,Offensive Coordinator,1,Justin Rascati,CIN,2026,Pass game coordinator,3,TRUE,0.151,8,3,15
 CIN,Zac Taylor,FALSE,Offensive Coordinator,2,Brad Kragthorpe,CIN,2026,QB coach,8,TRUE,0.147,8,3,15
 CIN,Zac Taylor,FALSE,Offensive Coordinator,3,Jordan Salkin,CIN,2026,QB coach,3,TRUE,0.116,8,3,15
-CIN,Zac Taylor,FALSE,Offensive Coordinator,4,James Casey,CIN,2026,Run game coordinator,8,TRUE,0.06,8,3,15
+CIN,Zac Taylor,FALSE,Offensive Coordinator,4,James Casey,CIN,2026,Run game coordinator,8,TRUE,0.061,8,3,15
 CIN,Zac Taylor,FALSE,Offensive Coordinator,5,Brian Callahan,NYG,2026,Pass game coordinator,5,FALSE,0.031,8,3,15
 CIN,Zac Taylor,FALSE,Offensive Coordinator,6,Troy Walters,CIN,2026,WR coach,7,TRUE,0.03,8,3,15
 CIN,Zac Taylor,FALSE,Offensive Coordinator,7,Shane Waldron,JAX,2026,Pass game coordinator,2,FALSE,0.024,8,3,15
@@ -227,7 +227,7 @@ DEN,Sean Payton,FALSE,Defensive Coordinator,9,Aaron Glenn,NYJ,2026,Head coach,5,
 DEN,Sean Payton,FALSE,Defensive Coordinator,10,Brian Niedermeyer,DEN,2026,Other assistant,2,TRUE,0.013,16,9,23
 DEN,Sean Payton,FALSE,Defensive Coordinator,11,Tony Oden,TEN,2026,Pass game coordinator,6,FALSE,0.013,16,9,23
 DEN,Sean Payton,FALSE,Defensive Coordinator,12,Kacy Rodgers,DET,2026,Run game coordinator,1,FALSE,0.012,16,9,23
-DEN,Sean Payton,FALSE,Offensive Coordinator,1,John Morton,DEN,2026,Pass game coordinator,6,TRUE,0.28,18,10,25
+DEN,Sean Payton,FALSE,Offensive Coordinator,1,John Morton,DEN,2026,Pass game coordinator,6,TRUE,0.281,18,10,25
 DEN,Sean Payton,FALSE,Offensive Coordinator,2,Logan Kilgore,DEN,2026,QB coach,2,TRUE,0.08,18,10,25
 DEN,Sean Payton,FALSE,Offensive Coordinator,3,Evan Rothstein,DEN,2026,QB coach,2,TRUE,0.066,18,10,25
 DEN,Sean Payton,FALSE,Offensive Coordinator,4,Zach Strief,DEN,2026,Run game coordinator,5,TRUE,0.038,18,10,25
@@ -245,8 +245,8 @@ DET,Dan Campbell,FALSE,Defensive Coordinator,3,Ryan Nielsen,MIN,2026,Run game co
 DET,Dan Campbell,FALSE,Defensive Coordinator,4,Deshea Townsend,DET,2026,Pass game coordinator,3,TRUE,0.064,17,9,24
 DET,Dan Campbell,FALSE,Defensive Coordinator,5,Shaun Dion Hamilton,DET,2026,LB coach,4,TRUE,0.049,17,9,24
 DET,Dan Campbell,FALSE,Defensive Coordinator,6,Jim O'Neil,DET,2026,DB coach,3,TRUE,0.041,17,9,24
-DET,Dan Campbell,FALSE,Defensive Coordinator,7,George Edwards,TB,2026,Pass game coordinator,2,FALSE,0.019,17,9,24
-DET,Dan Campbell,FALSE,Defensive Coordinator,8,Aaron Glenn,NYJ,2026,Head coach,9,FALSE,0.019,17,9,24
+DET,Dan Campbell,FALSE,Defensive Coordinator,7,Aaron Glenn,NYJ,2026,Head coach,9,FALSE,0.019,17,9,24
+DET,Dan Campbell,FALSE,Defensive Coordinator,8,George Edwards,TB,2026,Pass game coordinator,2,FALSE,0.019,17,9,24
 DET,Dan Campbell,FALSE,Defensive Coordinator,9,Lou Anarumo,IND,2026,DC,3,FALSE,0.014,17,9,24
 DET,Dan Campbell,FALSE,Defensive Coordinator,10,Terrell Williams,NE,2025,DC,2,FALSE,0.014,17,9,24
 DET,Dan Campbell,FALSE,Defensive Coordinator,11,Charlie Bullen,NYG,2026,Run game coordinator,4,FALSE,0.013,17,9,24
@@ -303,7 +303,7 @@ HOU,DeMeco Ryans,FALSE,Offensive Coordinator,1,Ben McDaniels,HOU,2026,Pass game 
 HOU,DeMeco Ryans,FALSE,Offensive Coordinator,2,Jerry Schuplinski,HOU,2026,QB coach,2,TRUE,0.088,15,8,22
 HOU,DeMeco Ryans,FALSE,Offensive Coordinator,3,Cole Popovich,HOU,2026,Run game coordinator,3,TRUE,0.042,15,8,22
 HOU,DeMeco Ryans,FALSE,Offensive Coordinator,4,Bill Lazor,HOU,2026,Other assistant,4,TRUE,0.027,15,8,22
-HOU,DeMeco Ryans,FALSE,Offensive Coordinator,5,Bobby Slowik,MIA,2026,OC,5,FALSE,0.023,15,8,22
+HOU,DeMeco Ryans,FALSE,Offensive Coordinator,5,Bobby Slowik,MIA,2026,OC,5,FALSE,0.024,15,8,22
 HOU,DeMeco Ryans,FALSE,Offensive Coordinator,6,James Ferentz,HOU,2026,TE coach,1,TRUE,0.021,15,8,22
 HOU,DeMeco Ryans,FALSE,Offensive Coordinator,7,Leonard Hankerson,SF,2026,Pass game coordinator,2,FALSE,0.018,15,8,22
 HOU,DeMeco Ryans,FALSE,Offensive Coordinator,8,Mike McDaniel,LAC,2026,OC,4,FALSE,0.018,15,8,22
@@ -469,7 +469,7 @@ MIA,Jeff Hafley,FALSE,Defensive Coordinator,9,Chuka Ndulue,MIA,2026,Line coach,1
 MIA,Jeff Hafley,FALSE,Defensive Coordinator,10,DeMarcus Covington,GB,2026,Run game coordinator,1,FALSE,0.016,24,16,29
 MIA,Jeff Hafley,FALSE,Defensive Coordinator,11,Austin Clark,MIA,2026,Line coach,1,TRUE,0.015,24,16,29
 MIA,Jeff Hafley,FALSE,Defensive Coordinator,12,Robert Saleh,TEN,2026,Head coach,2,FALSE,0.015,24,16,29
-MIA,Jeff Hafley,FALSE,Offensive Coordinator,1,Kevin Patullo,MIA,2026,Pass game coordinator,1,TRUE,0.218,27,21,31
+MIA,Jeff Hafley,FALSE,Offensive Coordinator,1,Kevin Patullo,MIA,2026,Pass game coordinator,1,TRUE,0.217,27,21,31
 MIA,Jeff Hafley,FALSE,Offensive Coordinator,2,Bush Hamdan,MIA,2026,QB coach,1,TRUE,0.069,27,21,31
 MIA,Jeff Hafley,FALSE,Offensive Coordinator,3,Mike Sullivan,LV,2026,QB coach,2,FALSE,0.022,27,21,31
 MIA,Jeff Hafley,FALSE,Offensive Coordinator,4,Mick Lombardi,SF,2026,QB coach,1,FALSE,0.02,27,21,31
@@ -520,7 +520,7 @@ NE,Mike Vrabel,FALSE,Defensive Coordinator,12,Teryl Austin,ARI,2026,DC,0,FALSE,0
 NE,Mike Vrabel,FALSE,Offensive Coordinator,1,Thomas Brown,NE,2026,Pass game coordinator,2,TRUE,0.292,19,12,26
 NE,Mike Vrabel,FALSE,Offensive Coordinator,2,Ashton Grant,NE,2026,QB coach,2,TRUE,0.087,19,12,26
 NE,Mike Vrabel,FALSE,Offensive Coordinator,3,Todd Downing,NE,2026,WR coach,6,TRUE,0.051,19,12,26
-NE,Mike Vrabel,FALSE,Offensive Coordinator,4,Doug Marrone,NE,2026,Line coach,2,TRUE,0.018,19,12,26
+NE,Mike Vrabel,FALSE,Offensive Coordinator,4,Doug Marrone,NE,2026,Line coach,2,TRUE,0.019,19,12,26
 NE,Mike Vrabel,FALSE,Offensive Coordinator,5,Tony Dews,NE,2026,RB coach,8,TRUE,0.018,19,12,26
 NE,Mike Vrabel,FALSE,Offensive Coordinator,6,Arthur Smith,PIT,2025,OC,3,FALSE,0.013,19,12,26
 NE,Mike Vrabel,FALSE,Offensive Coordinator,7,Jason Houghtaling,NE,2026,Line coach,4,TRUE,0.009,19,12,26
@@ -565,7 +565,7 @@ NYG,John Harbaugh,FALSE,Defensive Coordinator,9,Dennis Johnson,NYG,2026,Line coa
 NYG,John Harbaugh,FALSE,Defensive Coordinator,10,Vic Fangio,PHI,2026,DC,2,FALSE,0.023,20,12,27
 NYG,John Harbaugh,FALSE,Defensive Coordinator,11,Jesse Minter,BAL,2026,Head coach,3,FALSE,0.022,20,12,27
 NYG,John Harbaugh,FALSE,Defensive Coordinator,12,Don Martindale,NYG,2023,DC,10,FALSE,0.022,20,12,27
-NYG,John Harbaugh,FALSE,Offensive Coordinator,1,Brian Callahan,NYG,2026,Pass game coordinator,1,TRUE,0.254,20,12,26
+NYG,John Harbaugh,FALSE,Offensive Coordinator,1,Brian Callahan,NYG,2026,Pass game coordinator,1,TRUE,0.255,20,12,26
 NYG,John Harbaugh,FALSE,Offensive Coordinator,2,Tim Kelly,NYG,2026,TE coach,1,TRUE,0.043,20,12,26
 NYG,John Harbaugh,FALSE,Offensive Coordinator,3,Greg Roman,NYG,2026,Other assistant,6,TRUE,0.029,20,12,26
 NYG,John Harbaugh,FALSE,Offensive Coordinator,4,Willie Taggart,NYG,2026,RB coach,4,TRUE,0.019,20,12,26
@@ -889,7 +889,7 @@ WAS,Dan Quinn,FALSE,Offensive Coordinator,12,Will Harriger,CAR,2026,QB coach,2,F
 ,Dan Pitcher,TRUE,Offensive Coordinator,10,Justin Hill,CIN,2026,RB coach,6,FALSE,0.011,,,
 ,Dan Pitcher,TRUE,Offensive Coordinator,11,Davis Koetter,CIN,2026,WR coach,1,FALSE,0.01,,,
 ,Dan Pitcher,TRUE,Offensive Coordinator,12,Bobby Slowik,MIA,2026,OC,0,FALSE,0.008,,,
-,Dennis Allen,TRUE,Defensive Coordinator,1,Ryan Nielsen,MIN,2026,Run game coordinator,6,FALSE,0.141,,,
+,Dennis Allen,TRUE,Defensive Coordinator,1,Ryan Nielsen,MIN,2026,Run game coordinator,6,FALSE,0.142,,,
 ,Dennis Allen,TRUE,Defensive Coordinator,2,Jason Tarver,CLE,2026,Run game coordinator,3,FALSE,0.054,,,
 ,Dennis Allen,TRUE,Defensive Coordinator,3,Terrell Williams,NE,2025,DC,3,FALSE,0.031,,,
 ,Dennis Allen,TRUE,Defensive Coordinator,4,Richard Smith,CHI,2026,LB coach,3,FALSE,0.03,,,
@@ -979,8 +979,8 @@ WAS,Dan Quinn,FALSE,Offensive Coordinator,12,Will Harriger,CAR,2026,QB coach,2,F
 ,Klay Kubiak,TRUE,Offensive Coordinator,4,Bobby Slowik,MIA,2026,OC,2,FALSE,0.033,,,
 ,Klay Kubiak,TRUE,Offensive Coordinator,5,Joe Graves,SF,2026,Run game coordinator,3,FALSE,0.026,,,
 ,Klay Kubiak,TRUE,Offensive Coordinator,6,Mike McDaniel,LAC,2026,OC,1,FALSE,0.022,,,
-,Klay Kubiak,TRUE,Offensive Coordinator,7,Deuce Schwartz,SF,2026,TE coach,4,FALSE,0.019,,,
-,Klay Kubiak,TRUE,Offensive Coordinator,8,Kyle Shanahan,SF,2026,Head coach,6,FALSE,0.019,,,
+,Klay Kubiak,TRUE,Offensive Coordinator,7,Kyle Shanahan,SF,2026,Head coach,6,FALSE,0.019,,,
+,Klay Kubiak,TRUE,Offensive Coordinator,8,Deuce Schwartz,SF,2026,TE coach,4,FALSE,0.019,,,
 ,Klay Kubiak,TRUE,Offensive Coordinator,9,Chris Foerster,SF,2026,Line coach,6,FALSE,0.018,,,
 ,Klay Kubiak,TRUE,Offensive Coordinator,10,Cameron Clemmons,SF,2026,TE coach,3,FALSE,0.016,,,
 ,Klay Kubiak,TRUE,Offensive Coordinator,11,Brian Fleury,SEA,2026,OC,4,FALSE,0.015,,,
@@ -1114,7 +1114,7 @@ WAS,Dan Quinn,FALSE,Offensive Coordinator,12,Will Harriger,CAR,2026,QB coach,2,F
 ,Steve Spagnuolo,TRUE,Defensive Coordinator,7,Terry Bradden,KC,2026,Line coach,6,FALSE,0.029,,,
 ,Steve Spagnuolo,TRUE,Defensive Coordinator,8,Teryl Austin,ARI,2026,DC,1,FALSE,0.027,,,
 ,Steve Spagnuolo,TRUE,Defensive Coordinator,9,Donald D'Alesio,NYG,2026,Pass game coordinator,4,FALSE,0.025,,,
-,Steve Spagnuolo,TRUE,Defensive Coordinator,10,Rob Leonard,LV,2026,DC,3,FALSE,0.023,,,
+,Steve Spagnuolo,TRUE,Defensive Coordinator,10,Rob Leonard,LV,2026,DC,3,FALSE,0.024,,,
 ,Steve Spagnuolo,TRUE,Defensive Coordinator,11,Ron Rivera,WAS,2023,Head coach,5,FALSE,0.02,,,
 ,Steve Spagnuolo,TRUE,Defensive Coordinator,12,Leslie Frazier,BUF,2022,DC,4,FALSE,0.02,,,
 ,Steve Spagnuolo,TRUE,Offensive Coordinator,1,Mike Kafka,DET,2026,Pass game coordinator,3,FALSE,0.093,,,

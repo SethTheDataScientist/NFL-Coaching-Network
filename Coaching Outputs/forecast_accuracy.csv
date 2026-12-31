@@ -1,20 +1,20 @@
 test,measure,n,correlation,low,high
-Next season's score: All coaches,composite,3725,0.046,0.007,0.081
+Next season's score: All coaches,composite,3725,0.045,0.007,0.081
 Next season's score: All coaches,forecast,3725,0.135,0.093,0.179
-Next season's score: Head coaches and coordinators,composite,854,0.198,0.129,0.263
+Next season's score: Head coaches and coordinators,composite,854,0.198,0.128,0.262
 Next season's score: Head coaches and coordinators,forecast,854,0.262,0.187,0.327
-Next season's unit performance: head coaches and coordinators,composite,943,0.258,0.198,0.314
+Next season's unit performance: head coaches and coordinators,composite,943,0.257,0.197,0.313
 Next season's unit performance: head coaches and coordinators,record,943,0.223,0.154,0.286
 Next season's unit performance: head coaches and coordinators,forecast,943,0.447,0.388,0.503
-New coordinators: first-season score,composite,304,0.165,0.044,0.285
+New coordinators: first-season score,composite,304,0.166,0.044,0.286
 New coordinators: first-season score,best,304,0.164,0.04,0.285
-New coordinators: first-season score,network,304,0.066,-0.053,0.183
+New coordinators: first-season score,network,304,0.068,-0.051,0.186
 New coordinators: first-season score,record,304,0.161,0.043,0.28
-"New head coaches, first 3 seasons: win rate",composite,81,0.251,0.057,0.433
+"New head coaches, first 3 seasons: win rate",composite,81,0.248,0.055,0.429
 "New head coaches, first 3 seasons: win rate",best,81,0.253,0.069,0.421
-"New head coaches, first 3 seasons: win rate",network,81,0.033,-0.143,0.253
+"New head coaches, first 3 seasons: win rate",network,81,0.022,-0.158,0.244
 "New head coaches, first 3 seasons: win rate",record,81,0.285,0.068,0.486
-"New head coaches, first 3 seasons: point margin vs team before",composite,81,0.18,-0.008,0.365
+"New head coaches, first 3 seasons: point margin vs team before",composite,81,0.176,-0.013,0.358
 "New head coaches, first 3 seasons: point margin vs team before",best,81,0.177,-0.028,0.367
-"New head coaches, first 3 seasons: point margin vs team before",network,81,0.014,-0.175,0.236
+"New head coaches, first 3 seasons: point margin vs team before",network,81,-0,-0.18,0.235
 "New head coaches, first 3 seasons: point margin vs team before",record,81,0.232,0.027,0.419

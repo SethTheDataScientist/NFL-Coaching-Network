@@ -1,5 +1,5 @@
 position_key,coach_id,candidate_name,current_role,current_side,target_position,target_side,degree,years_together,coach_value,connection_score
-Defensive Coordinator_Defense,2205,Tim Atkins,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,5,0.7370990237099023,1.8427475592747558
+Defensive Coordinator_Defense,2202,Tim Atkins,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,5,0.7370990237099023,1.8427475592747558
 Defensive Coordinator_Defense,901,Kevin Ross,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,5,0.5527661552766155,1.381915388191539
 Defensive Coordinator_Defense,903,Nick Rapone,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,5,0.5527661552766155,1.381915388191539
 Defensive Coordinator_Defense,1301,Renaldo Hill,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,2,0.8842398884239888,1.3263598326359833
@@ -19,10 +19,10 @@ Position Coach - Offense_Offense,1304,Will Harriger,Position Coach - Offense,Off
 Position Coach - Offense_Offense,797,Pat McPherson,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,3,0.8124128312412832,1.6248256624825663
 Position Coach - Offense_Offense,1364,Antwaan Randle El,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,2,0.9172477917247792,1.3758716875871688
 Position Coach - Offense_Offense,533,Alfredo Roberts,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,1,0.8751743375174338,0.8751743375174338
-Specialist Coach_Defense,2295,Lori Locust,Specialist Coach,Defense,Specialist Coach,Defense,1,4,NA,0.75
+Specialist Coach_Defense,2293,Lori Locust,Specialist Coach,Defense,Specialist Coach,Defense,1,4,NA,0.75
 Specialist Coach_Defense,9,Dom Capers,Specialist Coach,Defense,Specialist Coach,Defense,1,2,NA,0.44999999999999996
 Specialist Coach_Defense,1297,Kevin Peterson,Specialist Coach,Defense,Specialist Coach,Defense,1,2,NA,0.44999999999999996
-Specialist Coach_Defense,2290,Joey Fitzgerald,Specialist Coach,Defense,Specialist Coach,Defense,1,2,NA,0.44999999999999996
+Specialist Coach_Defense,2288,Joey Fitzgerald,Specialist Coach,Defense,Specialist Coach,Defense,1,2,NA,0.44999999999999996
 Specialist Coach_Defense,583,Chuck Pagano,Specialist Coach,Defense,Specialist Coach,Defense,1,1,NA,0.3
 Specialist Coach_Offense,60,Tom Moore,Specialist Coach,Offense,Specialist Coach,Offense,1,3,NA,0.6
 Specialist Coach_Offense,1292,Dean Petzing,Specialist Coach,Offense,Specialist Coach,Offense,1,3,NA,0.6

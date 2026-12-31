@@ -95,3 +95,6 @@ which reads whatever Wikipedia shows that day; editing the saved `nfl_staff_<sea
 
 `Python Scrapers/name_changes.csv` lists every staff row whose name was corrected, with the old name.
 `Python Scrapers/name_review.csv` holds the evidence and the names still to decide.
+
+Eleven rows for five staff aides listed as head coaches were also relabelled: Berj Najarian (2016-21, 2023), Bret Bielema (2018),
+Andre Johnson (2019), Dan Shamash (2013) and Ryan Paganetti (2025).
