@@ -1,944 +1,944 @@
 season,Name,team,job,rank_at_job,chance_above_average,shortlist,performance
-2016,Ron Rivera,Carolina Panthers,Head Coach,1,0.835,TRUE,0.356
-2016,Bruce Arians,Arizona Cardinals,Head Coach,2,0.815,TRUE,0.741
-2016,Bill Belichick,New England Patriots,Head Coach,3,0.811,TRUE,0.986
-2016,Gary Kubiak,Denver Broncos,Head Coach,4,0.727,TRUE,0.662
-2016,Pete Carroll,Seattle Seahawks,Head Coach,5,0.726,TRUE,0.763
-2016,Mike Tomlin,Pittsburgh Steelers,Head Coach,6,0.7,FALSE,0.796
-2016,Marvin Lewis,Cincinnati Bengals,Head Coach,7,0.67,TRUE,0.548
-2016,Andy Reid,Kansas City Chiefs,Head Coach,8,0.669,FALSE,0.815
-2016,Mike McCarthy,Green Bay Packers,Head Coach,9,0.661,TRUE,0.695
-2016,Mike Zimmer,Minnesota Vikings,Head Coach,10,0.648,TRUE,0.593
-2016,Jay Gruden,Washington Commanders,Head Coach,11,0.551,FALSE,0.562
-2016,Todd Bowles,New York Jets,Head Coach,12,0.522,FALSE,0.064
-2016,Mike McCoy,Los Angeles Chargers,Head Coach,13,0.49,FALSE,0.444
-2016,Doug Pederson,Philadelphia Eagles,Head Coach,14,0.485,FALSE,0.662
-2016,Ben McAdoo,New York Giants,Head Coach,15,0.453,FALSE,0.62
-2016,Bill O'Brien,Houston Texans,Head Coach,16,0.446,FALSE,0.291
-2016,Dan Quinn,Atlanta Falcons,Head Coach,17,0.44,FALSE,0.938
-2016,Jack Del Rio,Las Vegas Raiders,Head Coach,18,0.433,FALSE,0.641
-2016,John Fox,Chicago Bears,Head Coach,19,0.422,FALSE,0.087
-2016,Adam Gase,Miami Dolphins,Head Coach,20,0.38,FALSE,0.426
-2016,Jeff Fisher,Los Angeles Rams,Head Coach,21,0.368,FALSE,0.027
-2016,Chuck Pagano,Indianapolis Colts,Head Coach,22,0.355,FALSE,0.589
-2016,Jason Garrett,Dallas Cowboys,Head Coach,23,0.341,FALSE,0.906
-2016,Dirk Koetter,Tampa Bay Buccaneers,Head Coach,24,0.341,FALSE,0.435
-2016,John Harbaugh,Baltimore Ravens,Head Coach,25,0.326,FALSE,0.602
-2016,Jim Caldwell,Detroit Lions,Head Coach,26,0.324,FALSE,0.449
-2016,Sean Payton,New Orleans Saints,Head Coach,27,0.314,FALSE,0.571
-2016,Mike Mularkey,Tennessee Titans,Head Coach,28,0.303,FALSE,0.517
-2016,Chip Kelly,San Francisco 49ers,Head Coach,29,0.293,FALSE,0.026
-2016,Gus Bradley,Jacksonville Jaguars,Head Coach,30,0.27,FALSE,0.177
-2016,Hue Jackson,Cleveland Browns,Head Coach,31,0.258,FALSE,0.016
-2016,Josh McDaniels,New England Patriots,Offensive Coordinator,1,0.766,TRUE,0.796
-2016,Harold Goodwin,Arizona Cardinals,Offensive Coordinator,2,0.765,TRUE,0.603
-2016,Todd Haley,Pittsburgh Steelers,Offensive Coordinator,3,0.714,FALSE,0.733
-2016,Darrell Bevell,Seattle Seahawks,Offensive Coordinator,4,0.682,TRUE,0.692
-2016,Mike Shula,Carolina Panthers,Offensive Coordinator,5,0.66,FALSE,0.133
-2016,Kyle Shanahan,Atlanta Falcons,Offensive Coordinator,6,0.654,FALSE,0.971
-2016,Ken Zampese,Cincinnati Bengals,Offensive Coordinator,7,0.653,FALSE,0.756
-2016,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,8,0.599,TRUE,0.897
-2016,Edgar Bennett,Green Bay Packers,Offensive Coordinator,9,0.594,TRUE,0.878
-2016,Dowell Loggains,Chicago Bears,Offensive Coordinator,10,0.55,FALSE,0.25
-2016,Bill Musgrave,Las Vegas Raiders,Offensive Coordinator,11,0.548,FALSE,0.556
-2016,Ken Whisenhunt,Los Angeles Chargers,Offensive Coordinator,12,0.525,FALSE,0.657
-2016,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,13,0.524,FALSE,0.471
-2016,Mike Sullivan,New York Giants,Offensive Coordinator,14,0.507,FALSE,0.234
-2016,Pat Shurmur,Minnesota Vikings,Offensive Coordinator,15,0.489,FALSE,0.202
-2016,Norv Turner,Minnesota Vikings,Offensive Coordinator,16,0.477,FALSE,0.202
-2016,Sean McVay,Washington Commanders,Offensive Coordinator,17,0.475,FALSE,0.971
-2016,Chan Gailey,New York Jets,Offensive Coordinator,18,0.456,FALSE,0.239
-2016,Jim Bob Cooter,Detroit Lions,Offensive Coordinator,19,0.454,FALSE,0.815
-2016,Frank Reich,Philadelphia Eagles,Offensive Coordinator,20,0.453,FALSE,0.367
-2016,Rick Dennison,Denver Broncos,Offensive Coordinator,21,0.443,FALSE,0.251
-2016,Marc Trestman,Baltimore Ravens,Offensive Coordinator,22,0.382,FALSE,0.271
-2016,Scott Linehan,Dallas Cowboys,Offensive Coordinator,23,0.376,FALSE,0.912
-2016,Greg Olson,Jacksonville Jaguars,Offensive Coordinator,24,0.358,FALSE,0.17
-2016,Rob Chudzinski,Indianapolis Colts,Offensive Coordinator,25,0.35,FALSE,0.729
-2016,Clyde Christensen,Miami Dolphins,Offensive Coordinator,26,0.339,FALSE,0.378
-2016,George Godsey,Houston Texans,Offensive Coordinator,27,0.294,FALSE,0.161
-2016,Terry Robiskie,Tennessee Titans,Offensive Coordinator,28,0.29,FALSE,0.469
-2016,Rob Boras,Los Angeles Rams,Offensive Coordinator,29,0.271,FALSE,0.02
-2016,Curtis Modkins,San Francisco 49ers,Offensive Coordinator,30,0.267,FALSE,0.058
-2016,Sean McDermott,Carolina Panthers,Defensive Coordinator,1,0.774,TRUE,0.882
-2016,Bob Sutton,Kansas City Chiefs,Defensive Coordinator,2,0.673,FALSE,0.627
-2016,Wade Phillips,Denver Broncos,Defensive Coordinator,3,0.647,TRUE,0.964
-2016,Kris Richard,Seattle Seahawks,Defensive Coordinator,4,0.646,TRUE,0.676
-2016,James Bettcher,Arizona Cardinals,Defensive Coordinator,5,0.64,TRUE,0.87
-2016,Kacy Rodgers,New York Jets,Defensive Coordinator,6,0.635,TRUE,0.51
-2016,Romeo Crennel,Houston Texans,Defensive Coordinator,7,0.627,TRUE,0.911
-2016,Matt Patricia,New England Patriots,Defensive Coordinator,8,0.616,FALSE,0.832
-2016,Dom Capers,Green Bay Packers,Defensive Coordinator,9,0.606,FALSE,0.424
-2016,George Edwards,Minnesota Vikings,Defensive Coordinator,10,0.6,TRUE,0.892
-2016,Paul Guenther,Cincinnati Bengals,Defensive Coordinator,11,0.598,FALSE,0.416
-2016,Joe Barry,Washington Commanders,Defensive Coordinator,12,0.554,FALSE,0.051
-2016,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,13,0.538,FALSE,0.678
-2016,Gregg Williams,Los Angeles Rams,Defensive Coordinator,14,0.504,FALSE,0.553
-2016,Dennis Thurman,Buffalo Bills,Defensive Coordinator,15,0.489,FALSE,0.156
-2016,John Pagano,Los Angeles Chargers,Defensive Coordinator,16,0.446,FALSE,0.235
-2016,Ken Norton Jr.,Las Vegas Raiders,Defensive Coordinator,17,0.437,FALSE,0.244
-2016,Teryl Austin,Detroit Lions,Defensive Coordinator,18,0.434,FALSE,0.024
-2016,Ted Monachino,Indianapolis Colts,Defensive Coordinator,19,0.433,FALSE,0.137
-2016,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,20,0.393,FALSE,0.272
-2016,Richard Smith,Atlanta Falcons,Defensive Coordinator,21,0.391,FALSE,0.553
-2016,Jim O'Neil,San Francisco 49ers,Defensive Coordinator,22,0.386,FALSE,0.441
-2016,Ray Horton,Cleveland Browns,Defensive Coordinator,23,0.376,FALSE,0.169
-2016,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,24,0.373,FALSE,0.581
-2016,Vic Fangio,Chicago Bears,Defensive Coordinator,25,0.37,FALSE,0.259
-2016,Dean Pees,Baltimore Ravens,Defensive Coordinator,26,0.362,FALSE,0.65
-2016,Steve Spagnuolo,New York Giants,Defensive Coordinator,27,0.354,FALSE,0.94
-2016,Dennis Allen,New Orleans Saints,Defensive Coordinator,28,0.293,FALSE,0.074
-2017,Bill Belichick,New England Patriots,Head Coach,1,0.85,TRUE,0.957
-2017,Dan Quinn,Atlanta Falcons,Head Coach,2,0.822,TRUE,0.671
-2017,Mike McCarthy,Green Bay Packers,Head Coach,3,0.74,TRUE,0.271
-2017,Pete Carroll,Seattle Seahawks,Head Coach,4,0.718,TRUE,0.656
-2017,Andy Reid,Kansas City Chiefs,Head Coach,5,0.653,TRUE,0.798
-2017,Mike Tomlin,Pittsburgh Steelers,Head Coach,6,0.636,FALSE,0.856
-2017,Jason Garrett,Dallas Cowboys,Head Coach,7,0.636,FALSE,0.609
-2017,Doug Pederson,Philadelphia Eagles,Head Coach,8,0.608,TRUE,0.957
-2017,Jack Del Rio,Las Vegas Raiders,Head Coach,9,0.591,FALSE,0.244
-2017,Ben McAdoo,New York Giants,Head Coach,10,0.579,TRUE,0.078
-2017,Chuck Pagano,Indianapolis Colts,Head Coach,11,0.512,FALSE,0.08
-2017,Sean McDermott,Buffalo Bills,Head Coach,12,0.509,FALSE,0.295
-2017,Mike Zimmer,Minnesota Vikings,Head Coach,13,0.491,FALSE,0.918
-2017,Adam Gase,Miami Dolphins,Head Coach,14,0.478,FALSE,0.134
-2017,Ron Rivera,Carolina Panthers,Head Coach,15,0.474,FALSE,0.663
-2017,Bruce Arians,Arizona Cardinals,Head Coach,16,0.47,FALSE,0.264
-2017,Anthony Lynn,Los Angeles Chargers,Head Coach,17,0.464,FALSE,0.817
-2017,Jim Caldwell,Detroit Lions,Head Coach,18,0.464,FALSE,0.656
-2017,Bill O'Brien,Houston Texans,Head Coach,19,0.455,FALSE,0.168
-2017,Marvin Lewis,Cincinnati Bengals,Head Coach,20,0.452,FALSE,0.288
-2017,Dirk Koetter,Tampa Bay Buccaneers,Head Coach,21,0.449,FALSE,0.332
-2017,Mike Mularkey,Tennessee Titans,Head Coach,22,0.43,FALSE,0.43
-2017,Sean Payton,New Orleans Saints,Head Coach,23,0.428,FALSE,0.905
-2017,John Harbaugh,Baltimore Ravens,Head Coach,24,0.416,FALSE,0.841
-2017,Vance Joseph,Denver Broncos,Head Coach,25,0.412,FALSE,0.181
-2017,Jay Gruden,Washington Commanders,Head Coach,26,0.398,FALSE,0.335
-2017,John Fox,Chicago Bears,Head Coach,27,0.323,FALSE,0.299
-2017,Todd Bowles,New York Jets,Head Coach,28,0.313,FALSE,0.207
-2017,Kyle Shanahan,San Francisco 49ers,Head Coach,29,0.273,FALSE,0.313
-2017,Sean McVay,Los Angeles Rams,Head Coach,30,0.254,FALSE,0.944
-2017,Hue Jackson,Cleveland Browns,Head Coach,31,0.243,FALSE,0.039
-2017,Edgar Bennett,Green Bay Packers,Offensive Coordinator,1,0.767,TRUE,0.636
-2017,Josh McDaniels,New England Patriots,Offensive Coordinator,2,0.753,TRUE,0.988
-2017,Matt Cavanaugh,Washington Commanders,Offensive Coordinator,3,0.75,FALSE,0.443
-2017,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,4,0.711,TRUE,0.822
-2017,Scott Linehan,Dallas Cowboys,Offensive Coordinator,5,0.709,FALSE,0.739
-2017,Darrell Bevell,Seattle Seahawks,Offensive Coordinator,6,0.661,TRUE,0.484
-2017,Rob Chudzinski,Indianapolis Colts,Offensive Coordinator,7,0.66,TRUE,0.332
-2017,Jim Bob Cooter,Detroit Lions,Offensive Coordinator,8,0.634,FALSE,0.558
-2017,Todd Downing,Las Vegas Raiders,Offensive Coordinator,9,0.619,TRUE,0.228
-2017,Todd Haley,Pittsburgh Steelers,Offensive Coordinator,10,0.601,FALSE,0.923
-2017,Ken Zampese,Cincinnati Bengals,Offensive Coordinator,11,0.562,FALSE,0.371
-2017,Harold Goodwin,Arizona Cardinals,Offensive Coordinator,12,0.557,FALSE,0.184
-2017,Ken Whisenhunt,Los Angeles Chargers,Offensive Coordinator,13,0.552,FALSE,0.87
-2017,Todd Monken,Tampa Bay Buccaneers,Offensive Coordinator,14,0.527,FALSE,0.624
-2017,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,15,0.507,FALSE,0.928
-2017,Rick Dennison,Buffalo Bills,Offensive Coordinator,16,0.48,FALSE,0.245
-2017,Frank Reich,Philadelphia Eagles,Offensive Coordinator,17,0.439,FALSE,0.888
-2017,Terry Robiskie,Tennessee Titans,Offensive Coordinator,18,0.434,FALSE,0.598
-2017,Clyde Christensen,Miami Dolphins,Offensive Coordinator,19,0.431,FALSE,0.052
-2017,Pat Shurmur,Minnesota Vikings,Offensive Coordinator,20,0.428,FALSE,0.686
-2017,Marty Mornhinweg,Baltimore Ravens,Offensive Coordinator,21,0.399,FALSE,0.228
-2017,Mike Sullivan,New York Giants,Offensive Coordinator,22,0.382,FALSE,0.317
-2017,Dowell Loggains,Chicago Bears,Offensive Coordinator,23,0.367,FALSE,0.05
-2017,Mike McCoy,Denver Broncos,Offensive Coordinator,24,0.331,FALSE,0.023
-2017,Mike Shula,Carolina Panthers,Offensive Coordinator,25,0.316,FALSE,0.497
-2017,John Morton,New York Jets,Offensive Coordinator,26,0.294,FALSE,0.186
-2017,Nathaniel Hackett,Jacksonville Jaguars,Offensive Coordinator,27,0.25,FALSE,0.412
-2017,Matt LaFleur,Los Angeles Rams,Offensive Coordinator,28,0.171,FALSE,0.624
-2017,Joe Woods,Denver Broncos,Defensive Coordinator,1,0.708,FALSE,0.959
-2017,Matt Patricia,New England Patriots,Defensive Coordinator,2,0.666,FALSE,0.138
-2017,Steve Spagnuolo,New York Giants,Defensive Coordinator,3,0.665,TRUE,0.432
-2017,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,4,0.636,TRUE,0.839
-2017,George Edwards,Minnesota Vikings,Defensive Coordinator,5,0.62,TRUE,0.979
-2017,James Bettcher,Arizona Cardinals,Defensive Coordinator,6,0.619,TRUE,0.891
-2017,Steve Wilks,Carolina Panthers,Defensive Coordinator,7,0.599,TRUE,0.715
-2017,Bob Sutton,Kansas City Chiefs,Defensive Coordinator,8,0.595,FALSE,0.063
-2017,Mike Vrabel,Houston Texans,Defensive Coordinator,9,0.592,FALSE,0.187
-2017,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,10,0.576,FALSE,0.386
-2017,Kris Richard,Seattle Seahawks,Defensive Coordinator,11,0.571,FALSE,0.677
-2017,Dick LeBeau,Tennessee Titans,Defensive Coordinator,12,0.522,FALSE,0.259
-2017,Dom Capers,Green Bay Packers,Defensive Coordinator,13,0.496,FALSE,0.091
-2017,Paul Guenther,Cincinnati Bengals,Defensive Coordinator,14,0.494,FALSE,0.273
-2017,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,15,0.493,FALSE,0.371
-2017,Dean Pees,Baltimore Ravens,Defensive Coordinator,16,0.488,FALSE,0.774
-2017,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,17,0.471,FALSE,0.982
-2017,Wade Phillips,Los Angeles Rams,Defensive Coordinator,18,0.436,FALSE,0.828
-2017,Kacy Rodgers,New York Jets,Defensive Coordinator,19,0.435,FALSE,0.307
-2017,Mike Smith,Tampa Bay Buccaneers,Defensive Coordinator,20,0.432,FALSE,0.107
-2017,Robert Saleh,San Francisco 49ers,Defensive Coordinator,21,0.423,FALSE,0.232
-2017,Ken Norton Jr.,Las Vegas Raiders,Defensive Coordinator,22,0.418,FALSE,0.295
-2017,Leslie Frazier,Buffalo Bills,Defensive Coordinator,23,0.417,FALSE,0.566
-2017,Matt Burke,Miami Dolphins,Defensive Coordinator,24,0.409,FALSE,0.459
-2017,Ted Monachino,Indianapolis Colts,Defensive Coordinator,25,0.38,FALSE,0.126
-2017,Vic Fangio,Chicago Bears,Defensive Coordinator,26,0.373,FALSE,0.689
-2017,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,27,0.365,FALSE,0.656
-2017,Dennis Allen,New Orleans Saints,Defensive Coordinator,28,0.326,FALSE,0.7
-2017,Gregg Williams,Cleveland Browns,Defensive Coordinator,29,0.314,FALSE,0.135
-2017,Teryl Austin,Detroit Lions,Defensive Coordinator,30,0.255,FALSE,0.442
-2018,Doug Pederson,Philadelphia Eagles,Head Coach,1,0.845,TRUE,0.557
-2018,Bill Belichick,New England Patriots,Head Coach,2,0.842,TRUE,0.873
-2018,Mike Zimmer,Minnesota Vikings,Head Coach,3,0.771,TRUE,0.557
+2016,Ron Rivera,Carolina Panthers,Head Coach,1,0.851,TRUE,0.356
+2016,Bruce Arians,Arizona Cardinals,Head Coach,2,0.847,TRUE,0.741
+2016,Bill Belichick,New England Patriots,Head Coach,3,0.825,TRUE,0.986
+2016,Pete Carroll,Seattle Seahawks,Head Coach,4,0.78,TRUE,0.763
+2016,Gary Kubiak,Denver Broncos,Head Coach,5,0.744,TRUE,0.662
+2016,Andy Reid,Kansas City Chiefs,Head Coach,6,0.694,FALSE,0.815
+2016,Mike McCarthy,Green Bay Packers,Head Coach,7,0.683,TRUE,0.695
+2016,Marvin Lewis,Cincinnati Bengals,Head Coach,8,0.681,TRUE,0.548
+2016,Mike Tomlin,Pittsburgh Steelers,Head Coach,9,0.676,FALSE,0.796
+2016,Mike Zimmer,Minnesota Vikings,Head Coach,10,0.603,TRUE,0.593
+2016,Todd Bowles,New York Jets,Head Coach,11,0.548,FALSE,0.064
+2016,Jay Gruden,Washington Commanders,Head Coach,12,0.542,FALSE,0.562
+2016,Doug Pederson,Philadelphia Eagles,Head Coach,13,0.539,FALSE,0.662
+2016,Mike McCoy,Los Angeles Chargers,Head Coach,14,0.509,FALSE,0.444
+2016,Dan Quinn,Atlanta Falcons,Head Coach,15,0.449,FALSE,0.938
+2016,Jack Del Rio,Las Vegas Raiders,Head Coach,16,0.445,FALSE,0.641
+2016,Bill O'Brien,Houston Texans,Head Coach,17,0.444,FALSE,0.291
+2016,Ben McAdoo,New York Giants,Head Coach,18,0.44,FALSE,0.62
+2016,John Fox,Chicago Bears,Head Coach,19,0.423,FALSE,0.087
+2016,Adam Gase,Miami Dolphins,Head Coach,20,0.379,FALSE,0.426
+2016,Chuck Pagano,Indianapolis Colts,Head Coach,21,0.367,FALSE,0.589
+2016,John Harbaugh,Baltimore Ravens,Head Coach,22,0.333,FALSE,0.602
+2016,Jason Garrett,Dallas Cowboys,Head Coach,23,0.333,FALSE,0.906
+2016,Jeff Fisher,Los Angeles Rams,Head Coach,24,0.332,FALSE,0.027
+2016,Jim Caldwell,Detroit Lions,Head Coach,25,0.324,FALSE,0.449
+2016,Mike Mularkey,Tennessee Titans,Head Coach,26,0.317,FALSE,0.517
+2016,Dirk Koetter,Tampa Bay Buccaneers,Head Coach,27,0.317,FALSE,0.435
+2016,Sean Payton,New Orleans Saints,Head Coach,28,0.282,FALSE,0.571
+2016,Hue Jackson,Cleveland Browns,Head Coach,29,0.28,FALSE,0.016
+2016,Gus Bradley,Jacksonville Jaguars,Head Coach,30,0.272,FALSE,0.177
+2016,Chip Kelly,San Francisco 49ers,Head Coach,31,0.252,FALSE,0.026
+2016,Harold Goodwin,Arizona Cardinals,Offensive Coordinator,1,0.803,TRUE,0.617
+2016,Josh McDaniels,New England Patriots,Offensive Coordinator,2,0.801,TRUE,0.9
+2016,Darrell Bevell,Seattle Seahawks,Offensive Coordinator,3,0.749,TRUE,0.548
+2016,Todd Haley,Pittsburgh Steelers,Offensive Coordinator,4,0.719,FALSE,0.802
+2016,Mike Shula,Carolina Panthers,Offensive Coordinator,5,0.706,TRUE,0.231
+2016,Ken Zampese,Cincinnati Bengals,Offensive Coordinator,6,0.646,FALSE,0.748
+2016,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,7,0.618,FALSE,0.903
+2016,Edgar Bennett,Green Bay Packers,Offensive Coordinator,8,0.609,TRUE,0.911
+2016,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,9,0.58,FALSE,0.523
+2016,Kyle Shanahan,Atlanta Falcons,Offensive Coordinator,10,0.578,FALSE,0.984
+2016,Ken Whisenhunt,Los Angeles Chargers,Offensive Coordinator,11,0.569,FALSE,0.511
+2016,Bill Musgrave,Las Vegas Raiders,Offensive Coordinator,12,0.516,FALSE,0.442
+2016,Sean McVay,Washington Commanders,Offensive Coordinator,13,0.512,FALSE,0.904
+2016,Dowell Loggains,Chicago Bears,Offensive Coordinator,14,0.497,FALSE,0.337
+2016,Jim Bob Cooter,Detroit Lions,Offensive Coordinator,15,0.493,FALSE,0.581
+2016,Frank Reich,Philadelphia Eagles,Offensive Coordinator,16,0.473,FALSE,0.398
+2016,Pat Shurmur,Minnesota Vikings,Offensive Coordinator,17,0.454,FALSE,0.311
+2016,Chan Gailey,New York Jets,Offensive Coordinator,18,0.448,FALSE,0.213
+2016,Norv Turner,Minnesota Vikings,Offensive Coordinator,19,0.438,FALSE,0.311
+2016,Mike Sullivan,New York Giants,Offensive Coordinator,20,0.425,FALSE,0.091
+2016,Clyde Christensen,Miami Dolphins,Offensive Coordinator,21,0.353,FALSE,0.377
+2016,Greg Olson,Jacksonville Jaguars,Offensive Coordinator,22,0.345,FALSE,0.191
+2016,Rick Dennison,Denver Broncos,Offensive Coordinator,23,0.343,FALSE,0.25
+2016,Rob Chudzinski,Indianapolis Colts,Offensive Coordinator,24,0.334,FALSE,0.785
+2016,Terry Robiskie,Tennessee Titans,Offensive Coordinator,25,0.33,FALSE,0.658
+2016,Marc Trestman,Baltimore Ravens,Offensive Coordinator,26,0.302,FALSE,0.205
+2016,Scott Linehan,Dallas Cowboys,Offensive Coordinator,27,0.3,FALSE,0.89
+2016,George Godsey,Houston Texans,Offensive Coordinator,28,0.28,FALSE,0.142
+2016,Curtis Modkins,San Francisco 49ers,Offensive Coordinator,29,0.263,FALSE,0.107
+2016,Rob Boras,Los Angeles Rams,Offensive Coordinator,30,0.23,FALSE,0.009
+2016,Sean McDermott,Carolina Panthers,Defensive Coordinator,1,0.794,TRUE,0.76
+2016,Wade Phillips,Denver Broncos,Defensive Coordinator,2,0.774,TRUE,0.966
+2016,Kacy Rodgers,New York Jets,Defensive Coordinator,3,0.708,TRUE,0.485
+2016,Kris Richard,Seattle Seahawks,Defensive Coordinator,4,0.701,TRUE,0.735
+2016,James Bettcher,Arizona Cardinals,Defensive Coordinator,5,0.672,TRUE,0.878
+2016,Dom Capers,Green Bay Packers,Defensive Coordinator,6,0.671,FALSE,0.285
+2016,Bob Sutton,Kansas City Chiefs,Defensive Coordinator,7,0.662,FALSE,0.471
+2016,Romeo Crennel,Houston Texans,Defensive Coordinator,8,0.651,TRUE,0.952
+2016,Matt Patricia,New England Patriots,Defensive Coordinator,9,0.602,FALSE,0.667
+2016,Paul Guenther,Cincinnati Bengals,Defensive Coordinator,10,0.564,FALSE,0.464
+2016,George Edwards,Minnesota Vikings,Defensive Coordinator,11,0.525,FALSE,0.84
+2016,Gregg Williams,Los Angeles Rams,Defensive Coordinator,12,0.515,FALSE,0.689
+2016,Ted Monachino,Indianapolis Colts,Defensive Coordinator,13,0.498,FALSE,0.086
+2016,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,14,0.493,FALSE,0.569
+2016,Dennis Thurman,Buffalo Bills,Defensive Coordinator,15,0.491,FALSE,0.235
+2016,Joe Barry,Washington Commanders,Defensive Coordinator,16,0.488,FALSE,0.112
+2016,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,17,0.483,FALSE,0.239
+2016,Ken Norton Jr.,Las Vegas Raiders,Defensive Coordinator,18,0.463,FALSE,0.378
+2016,Dean Pees,Baltimore Ravens,Defensive Coordinator,19,0.458,FALSE,0.746
+2016,John Pagano,Los Angeles Chargers,Defensive Coordinator,20,0.452,FALSE,0.33
+2016,Vic Fangio,Chicago Bears,Defensive Coordinator,21,0.418,FALSE,0.24
+2016,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,22,0.396,FALSE,0.704
+2016,Richard Smith,Atlanta Falcons,Defensive Coordinator,23,0.382,FALSE,0.269
+2016,Ray Horton,Cleveland Browns,Defensive Coordinator,24,0.378,FALSE,0.173
+2016,Teryl Austin,Detroit Lions,Defensive Coordinator,25,0.354,FALSE,0.063
+2016,Steve Spagnuolo,New York Giants,Defensive Coordinator,26,0.337,FALSE,0.985
+2016,Jim O'Neil,San Francisco 49ers,Defensive Coordinator,27,0.329,FALSE,0.253
+2016,Dennis Allen,New Orleans Saints,Defensive Coordinator,28,0.186,FALSE,0.07
+2017,Bill Belichick,New England Patriots,Head Coach,1,0.848,TRUE,0.957
+2017,Dan Quinn,Atlanta Falcons,Head Coach,2,0.801,TRUE,0.671
+2017,Pete Carroll,Seattle Seahawks,Head Coach,3,0.737,TRUE,0.656
+2017,Mike McCarthy,Green Bay Packers,Head Coach,4,0.732,TRUE,0.271
+2017,Doug Pederson,Philadelphia Eagles,Head Coach,5,0.653,TRUE,0.957
+2017,Andy Reid,Kansas City Chiefs,Head Coach,6,0.628,TRUE,0.798
+2017,Jason Garrett,Dallas Cowboys,Head Coach,7,0.623,FALSE,0.609
+2017,Mike Tomlin,Pittsburgh Steelers,Head Coach,8,0.61,FALSE,0.856
+2017,Ben McAdoo,New York Giants,Head Coach,9,0.601,TRUE,0.078
+2017,Jack Del Rio,Las Vegas Raiders,Head Coach,10,0.601,FALSE,0.244
+2017,Sean McDermott,Buffalo Bills,Head Coach,11,0.569,FALSE,0.295
+2017,Bruce Arians,Arizona Cardinals,Head Coach,12,0.524,FALSE,0.264
+2017,Chuck Pagano,Indianapolis Colts,Head Coach,13,0.521,FALSE,0.08
+2017,Mike Zimmer,Minnesota Vikings,Head Coach,14,0.508,FALSE,0.918
+2017,Adam Gase,Miami Dolphins,Head Coach,15,0.486,FALSE,0.134
+2017,Bill O'Brien,Houston Texans,Head Coach,16,0.484,FALSE,0.168
+2017,Marvin Lewis,Cincinnati Bengals,Head Coach,17,0.477,FALSE,0.288
+2017,Ron Rivera,Carolina Panthers,Head Coach,18,0.457,FALSE,0.663
+2017,Dirk Koetter,Tampa Bay Buccaneers,Head Coach,19,0.455,FALSE,0.332
+2017,Anthony Lynn,Los Angeles Chargers,Head Coach,20,0.454,FALSE,0.817
+2017,Jim Caldwell,Detroit Lions,Head Coach,21,0.438,FALSE,0.656
+2017,Mike Mularkey,Tennessee Titans,Head Coach,22,0.424,FALSE,0.43
+2017,John Harbaugh,Baltimore Ravens,Head Coach,23,0.412,FALSE,0.841
+2017,Sean Payton,New Orleans Saints,Head Coach,24,0.411,FALSE,0.905
+2017,Jay Gruden,Washington Commanders,Head Coach,25,0.41,FALSE,0.335
+2017,Vance Joseph,Denver Broncos,Head Coach,26,0.405,FALSE,0.181
+2017,John Fox,Chicago Bears,Head Coach,27,0.345,FALSE,0.299
+2017,Todd Bowles,New York Jets,Head Coach,28,0.297,FALSE,0.207
+2017,Kyle Shanahan,San Francisco 49ers,Head Coach,29,0.263,FALSE,0.313
+2017,Hue Jackson,Cleveland Browns,Head Coach,30,0.255,FALSE,0.039
+2017,Sean McVay,Los Angeles Rams,Head Coach,31,0.251,FALSE,0.944
+2017,Josh McDaniels,New England Patriots,Offensive Coordinator,1,0.805,TRUE,0.993
+2017,Edgar Bennett,Green Bay Packers,Offensive Coordinator,2,0.792,TRUE,0.683
+2017,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,3,0.737,FALSE,0.912
+2017,Rob Chudzinski,Indianapolis Colts,Offensive Coordinator,4,0.715,TRUE,0.264
+2017,Scott Linehan,Dallas Cowboys,Offensive Coordinator,5,0.698,FALSE,0.8
+2017,Matt Cavanaugh,Washington Commanders,Offensive Coordinator,6,0.674,FALSE,0.355
+2017,Darrell Bevell,Seattle Seahawks,Offensive Coordinator,7,0.639,TRUE,0.301
+2017,Todd Haley,Pittsburgh Steelers,Offensive Coordinator,8,0.605,FALSE,0.91
+2017,Harold Goodwin,Arizona Cardinals,Offensive Coordinator,9,0.604,TRUE,0.183
+2017,Todd Downing,Las Vegas Raiders,Offensive Coordinator,10,0.596,TRUE,0.263
+2017,Ken Zampese,Cincinnati Bengals,Offensive Coordinator,11,0.554,FALSE,0.258
+2017,Jim Bob Cooter,Detroit Lions,Offensive Coordinator,12,0.544,FALSE,0.447
+2017,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,13,0.508,FALSE,0.871
+2017,Ken Whisenhunt,Los Angeles Chargers,Offensive Coordinator,14,0.508,FALSE,0.844
+2017,Pat Shurmur,Minnesota Vikings,Offensive Coordinator,15,0.5,FALSE,0.781
+2017,Terry Robiskie,Tennessee Titans,Offensive Coordinator,16,0.498,FALSE,0.506
+2017,Todd Monken,Tampa Bay Buccaneers,Offensive Coordinator,17,0.493,FALSE,0.64
+2017,Rick Dennison,Buffalo Bills,Offensive Coordinator,18,0.467,FALSE,0.207
+2017,Frank Reich,Philadelphia Eagles,Offensive Coordinator,19,0.437,FALSE,0.85
+2017,Dowell Loggains,Chicago Bears,Offensive Coordinator,20,0.424,FALSE,0.077
+2017,Clyde Christensen,Miami Dolphins,Offensive Coordinator,21,0.421,FALSE,0.088
+2017,Marty Mornhinweg,Baltimore Ravens,Offensive Coordinator,22,0.375,FALSE,0.385
+2017,Mike Shula,Carolina Panthers,Offensive Coordinator,23,0.349,FALSE,0.473
+2017,Mike McCoy,Denver Broncos,Offensive Coordinator,24,0.305,FALSE,0.064
+2017,Mike Sullivan,New York Giants,Offensive Coordinator,25,0.293,FALSE,0.209
+2017,John Morton,New York Jets,Offensive Coordinator,26,0.282,FALSE,0.091
+2017,Nathaniel Hackett,Jacksonville Jaguars,Offensive Coordinator,27,0.263,FALSE,0.493
+2017,Matt LaFleur,Los Angeles Rams,Offensive Coordinator,28,0.153,FALSE,0.754
+2017,Steve Spagnuolo,New York Giants,Defensive Coordinator,1,0.798,TRUE,0.686
+2017,Joe Woods,Denver Broncos,Defensive Coordinator,2,0.78,TRUE,0.884
+2017,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,3,0.716,FALSE,0.859
+2017,Mike Vrabel,Houston Texans,Defensive Coordinator,4,0.682,FALSE,0.201
+2017,James Bettcher,Arizona Cardinals,Defensive Coordinator,5,0.68,TRUE,0.89
+2017,Kris Richard,Seattle Seahawks,Defensive Coordinator,6,0.626,TRUE,0.869
+2017,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,7,0.58,TRUE,0.962
+2017,George Edwards,Minnesota Vikings,Defensive Coordinator,8,0.566,TRUE,0.952
+2017,Wade Phillips,Los Angeles Rams,Defensive Coordinator,9,0.554,TRUE,0.883
+2017,Matt Patricia,New England Patriots,Defensive Coordinator,10,0.547,FALSE,0.035
+2017,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,11,0.534,FALSE,0.475
+2017,Leslie Frazier,Buffalo Bills,Defensive Coordinator,12,0.514,FALSE,0.455
+2017,Paul Guenther,Cincinnati Bengals,Defensive Coordinator,13,0.513,FALSE,0.363
+2017,Bob Sutton,Kansas City Chiefs,Defensive Coordinator,14,0.511,FALSE,0.061
+2017,Dean Pees,Baltimore Ravens,Defensive Coordinator,15,0.5,FALSE,0.748
+2017,Steve Wilks,Carolina Panthers,Defensive Coordinator,16,0.494,FALSE,0.704
+2017,Ken Norton Jr.,Las Vegas Raiders,Defensive Coordinator,17,0.485,FALSE,0.245
+2017,Mike Smith,Tampa Bay Buccaneers,Defensive Coordinator,18,0.437,FALSE,0.098
+2017,Dick LeBeau,Tennessee Titans,Defensive Coordinator,19,0.434,FALSE,0.316
+2017,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,20,0.427,FALSE,0.216
+2017,Kacy Rodgers,New York Jets,Defensive Coordinator,21,0.427,FALSE,0.48
+2017,Robert Saleh,San Francisco 49ers,Defensive Coordinator,22,0.407,FALSE,0.166
+2017,Matt Burke,Miami Dolphins,Defensive Coordinator,23,0.389,FALSE,0.427
+2017,Dom Capers,Green Bay Packers,Defensive Coordinator,24,0.386,FALSE,0.117
+2017,Vic Fangio,Chicago Bears,Defensive Coordinator,25,0.379,FALSE,0.811
+2017,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,26,0.377,FALSE,0.637
+2017,Gregg Williams,Cleveland Browns,Defensive Coordinator,27,0.362,FALSE,0.133
+2017,Ted Monachino,Indianapolis Colts,Defensive Coordinator,28,0.28,FALSE,0.134
+2017,Teryl Austin,Detroit Lions,Defensive Coordinator,29,0.268,FALSE,0.534
+2017,Dennis Allen,New Orleans Saints,Defensive Coordinator,30,0.251,FALSE,0.63
+2018,Doug Pederson,Philadelphia Eagles,Head Coach,1,0.854,TRUE,0.557
+2018,Bill Belichick,New England Patriots,Head Coach,2,0.85,TRUE,0.873
+2018,Mike Zimmer,Minnesota Vikings,Head Coach,3,0.775,TRUE,0.557
 2018,Dan Quinn,Atlanta Falcons,Head Coach,4,0.74,TRUE,0.437
-2018,Mike Tomlin,Pittsburgh Steelers,Head Coach,5,0.7,FALSE,0.75
-2018,Sean Payton,New Orleans Saints,Head Coach,6,0.694,FALSE,0.942
-2018,Doug Marrone,Jacksonville Jaguars,Head Coach,7,0.689,TRUE,0.203
-2018,Sean McVay,Los Angeles Rams,Head Coach,8,0.688,TRUE,0.932
-2018,Andy Reid,Kansas City Chiefs,Head Coach,9,0.626,FALSE,0.933
-2018,Pete Carroll,Seattle Seahawks,Head Coach,10,0.59,TRUE,0.793
-2018,Ron Rivera,Carolina Panthers,Head Coach,11,0.581,FALSE,0.449
-2018,Sean McDermott,Buffalo Bills,Head Coach,12,0.522,FALSE,0.115
-2018,Mike Vrabel,Tennessee Titans,Head Coach,13,0.491,FALSE,0.506
-2018,Jason Garrett,Dallas Cowboys,Head Coach,14,0.485,FALSE,0.54
-2018,John Harbaugh,Baltimore Ravens,Head Coach,15,0.475,FALSE,0.852
-2018,Anthony Lynn,Los Angeles Chargers,Head Coach,16,0.458,FALSE,0.844
-2018,Matt Patricia,Detroit Lions,Head Coach,17,0.414,FALSE,0.325
-2018,Marvin Lewis,Cincinnati Bengals,Head Coach,18,0.413,FALSE,0.157
-2018,Todd Bowles,New York Jets,Head Coach,19,0.412,FALSE,0.109
-2018,Kyle Shanahan,San Francisco 49ers,Head Coach,20,0.41,FALSE,0.142
-2018,Matt Nagy,Chicago Bears,Head Coach,21,0.399,FALSE,0.924
-2018,Dirk Koetter,Tampa Bay Buccaneers,Head Coach,22,0.383,FALSE,0.212
-2018,Steve Wilks,Arizona Cardinals,Head Coach,23,0.372,FALSE,0.013
-2018,Frank Reich,Indianapolis Colts,Head Coach,24,0.358,FALSE,0.817
-2018,Pat Shurmur,New York Giants,Head Coach,25,0.356,FALSE,0.299
-2018,Jay Gruden,Washington Commanders,Head Coach,26,0.354,FALSE,0.182
-2018,Bill O'Brien,Houston Texans,Head Coach,27,0.324,FALSE,0.808
-2018,Mike McCarthy,Green Bay Packers,Head Coach,28,0.313,FALSE,0.374
-2018,Adam Gase,Miami Dolphins,Head Coach,29,0.283,FALSE,0.097
-2018,Vance Joseph,Denver Broncos,Head Coach,30,0.274,FALSE,0.39
-2018,Hue Jackson,Cleveland Browns,Head Coach,31,0.196,FALSE,0.337
-2018,Josh McDaniels,New England Patriots,Offensive Coordinator,1,0.909,TRUE,0.904
-2018,Randy Fichtner,Pittsburgh Steelers,Offensive Coordinator,2,0.768,TRUE,0.905
-2018,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,3,0.755,TRUE,0.83
-2018,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,4,0.727,TRUE,0.949
-2018,Steve Sarkisian,Atlanta Falcons,Offensive Coordinator,5,0.726,FALSE,0.731
-2018,Ken Whisenhunt,Los Angeles Chargers,Offensive Coordinator,6,0.719,TRUE,0.494
-2018,Mike Groh,Philadelphia Eagles,Offensive Coordinator,7,0.71,FALSE,0.857
-2018,Matt LaFleur,Tennessee Titans,Offensive Coordinator,8,0.563,TRUE,0.543
-2018,Jim Bob Cooter,Detroit Lions,Offensive Coordinator,9,0.538,FALSE,0.455
-2018,Brian Schottenheimer,Seattle Seahawks,Offensive Coordinator,10,0.537,FALSE,0.709
-2018,Scott Linehan,Dallas Cowboys,Offensive Coordinator,11,0.523,FALSE,0.655
-2018,Todd Monken,Tampa Bay Buccaneers,Offensive Coordinator,12,0.516,FALSE,0.487
-2018,Nathaniel Hackett,Jacksonville Jaguars,Offensive Coordinator,13,0.507,FALSE,0.051
-2018,Bill Lazor,Cincinnati Bengals,Offensive Coordinator,14,0.452,FALSE,0.29
-2018,Matt Cavanaugh,Washington Commanders,Offensive Coordinator,15,0.447,FALSE,0.143
-2018,Marty Mornhinweg,Baltimore Ravens,Offensive Coordinator,16,0.404,FALSE,0.455
-2018,Mike Shula,New York Giants,Offensive Coordinator,17,0.365,FALSE,0.351
-2018,Jeremy Bates,New York Jets,Offensive Coordinator,18,0.36,FALSE,0.094
-2018,Greg Olson,Las Vegas Raiders,Offensive Coordinator,19,0.355,FALSE,0.344
-2018,Nick Sirianni,Indianapolis Colts,Offensive Coordinator,20,0.351,FALSE,0.786
-2018,Joe Philbin,Green Bay Packers,Offensive Coordinator,21,0.348,FALSE,0.72
-2018,Mike McCoy,Arizona Cardinals,Offensive Coordinator,22,0.273,FALSE,0.003
-2018,Todd Haley,Cleveland Browns,Offensive Coordinator,23,0.188,FALSE,0.431
-2018,Dowell Loggains,Miami Dolphins,Offensive Coordinator,24,0.179,FALSE,0.288
-2018,Bill Musgrave,Denver Broncos,Offensive Coordinator,25,0.178,FALSE,0.409
-2018,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,1,0.776,TRUE,0.876
-2018,George Edwards,Minnesota Vikings,Defensive Coordinator,2,0.763,TRUE,0.913
-2018,Wade Phillips,Los Angeles Rams,Defensive Coordinator,3,0.671,TRUE,0.624
-2018,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,4,0.651,TRUE,0.446
-2018,Joe Woods,Denver Broncos,Defensive Coordinator,5,0.6,FALSE,0.192
-2018,Al Holcomb,Arizona Cardinals,Defensive Coordinator,6,0.593,TRUE,0.541
-2018,Greg Manusky,Washington Commanders,Defensive Coordinator,7,0.591,TRUE,0.371
-2018,Don Martindale,Baltimore Ravens,Defensive Coordinator,8,0.588,FALSE,0.967
-2018,Dennis Allen,New Orleans Saints,Defensive Coordinator,9,0.563,FALSE,0.626
-2018,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,10,0.561,FALSE,0.784
-2018,Eric Washington,Carolina Panthers,Defensive Coordinator,11,0.556,FALSE,0.565
-2018,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,12,0.526,FALSE,0.109
-2018,Vic Fangio,Chicago Bears,Defensive Coordinator,13,0.516,FALSE,0.981
-2018,Leslie Frazier,Buffalo Bills,Defensive Coordinator,14,0.499,FALSE,0.877
-2018,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,15,0.498,FALSE,0.383
-2018,Marquand Manuel,Atlanta Falcons,Defensive Coordinator,16,0.49,FALSE,0.041
-2018,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,17,0.465,FALSE,0.589
-2018,James Bettcher,New York Giants,Defensive Coordinator,18,0.46,FALSE,0.392
-2018,Dean Pees,Tennessee Titans,Defensive Coordinator,19,0.431,FALSE,0.32
-2018,Kacy Rodgers,New York Jets,Defensive Coordinator,20,0.42,FALSE,0.259
-2018,Matt Burke,Miami Dolphins,Defensive Coordinator,21,0.398,FALSE,0.017
-2018,Paul Guenther,Las Vegas Raiders,Defensive Coordinator,22,0.398,FALSE,0.183
-2018,Robert Saleh,San Francisco 49ers,Defensive Coordinator,23,0.383,FALSE,0.457
-2018,Bob Sutton,Kansas City Chiefs,Defensive Coordinator,24,0.372,FALSE,0.426
-2018,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,25,0.331,FALSE,0.326
-2018,Gregg Williams,Cleveland Browns,Defensive Coordinator,26,0.313,FALSE,0.607
-2019,Andy Reid,Kansas City Chiefs,Head Coach,1,0.837,TRUE,0.893
-2019,Bill Belichick,New England Patriots,Head Coach,2,0.822,TRUE,0.956
-2019,Sean McVay,Los Angeles Rams,Head Coach,3,0.748,TRUE,0.59
-2019,Sean Payton,New Orleans Saints,Head Coach,4,0.735,FALSE,0.843
-2019,Frank Reich,Indianapolis Colts,Head Coach,5,0.686,FALSE,0.441
-2019,Doug Pederson,Philadelphia Eagles,Head Coach,6,0.666,TRUE,0.594
-2019,Anthony Lynn,Los Angeles Chargers,Head Coach,7,0.609,FALSE,0.455
-2019,John Harbaugh,Baltimore Ravens,Head Coach,8,0.604,FALSE,0.986
-2019,Pete Carroll,Seattle Seahawks,Head Coach,9,0.601,TRUE,0.509
-2019,Bill O'Brien,Houston Texans,Head Coach,10,0.599,FALSE,0.459
-2019,Matt Nagy,Chicago Bears,Head Coach,11,0.584,FALSE,0.42
-2019,Jason Garrett,Dallas Cowboys,Head Coach,12,0.566,FALSE,0.834
-2019,Mike Tomlin,Pittsburgh Steelers,Head Coach,13,0.564,FALSE,0.434
-2019,Ron Rivera,Carolina Panthers,Head Coach,14,0.534,FALSE,0.114
-2019,Matt LaFleur,Green Bay Packers,Head Coach,15,0.497,FALSE,0.7
-2019,Mike Zimmer,Minnesota Vikings,Head Coach,16,0.459,FALSE,0.814
-2019,Dan Quinn,Atlanta Falcons,Head Coach,17,0.446,FALSE,0.42
-2019,Doug Marrone,Jacksonville Jaguars,Head Coach,18,0.399,FALSE,0.182
-2019,Zac Taylor,Cincinnati Bengals,Head Coach,19,0.395,FALSE,0.096
-2019,Vic Fangio,Denver Broncos,Head Coach,20,0.393,FALSE,0.365
-2019,Mike Vrabel,Tennessee Titans,Head Coach,21,0.386,FALSE,0.724
-2019,Matt Patricia,Detroit Lions,Head Coach,22,0.378,FALSE,0.219
-2019,Pat Shurmur,New York Giants,Head Coach,23,0.366,FALSE,0.153
-2019,Kyle Shanahan,San Francisco 49ers,Head Coach,24,0.353,FALSE,0.93
-2019,Sean McDermott,Buffalo Bills,Head Coach,25,0.334,FALSE,0.675
-2019,Adam Gase,New York Jets,Head Coach,26,0.314,FALSE,0.217
-2019,Jay Gruden,Washington Commanders,Head Coach,27,0.312,FALSE,0.06
-2019,Jon Gruden,Las Vegas Raiders,Head Coach,28,0.308,FALSE,0.161
-2019,Brian Flores,Miami Dolphins,Head Coach,29,0.256,FALSE,0.042
-2019,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.848,TRUE,0.994
-2019,Josh McDaniels,New England Patriots,Offensive Coordinator,2,0.813,TRUE,0.404
-2019,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,3,0.759,TRUE,0.904
-2019,Nick Sirianni,Indianapolis Colts,Offensive Coordinator,4,0.747,TRUE,0.699
-2019,Randy Fichtner,Pittsburgh Steelers,Offensive Coordinator,5,0.694,TRUE,0.136
-2019,Brian Schottenheimer,Seattle Seahawks,Offensive Coordinator,6,0.626,TRUE,0.873
-2019,Shane Steichen,Los Angeles Chargers,Offensive Coordinator,7,0.614,FALSE,0.708
-2019,Mike Groh,Philadelphia Eagles,Offensive Coordinator,8,0.611,FALSE,0.693
-2019,Nathaniel Hackett,Green Bay Packers,Offensive Coordinator,9,0.599,FALSE,0.549
-2019,Dirk Koetter,Atlanta Falcons,Offensive Coordinator,10,0.567,FALSE,0.488
-2019,Tim Kelly,Houston Texans,Offensive Coordinator,11,0.557,FALSE,0.757
-2019,Mark Helfrich,Chicago Bears,Offensive Coordinator,12,0.541,FALSE,0.25
-2019,Kellen Moore,Dallas Cowboys,Offensive Coordinator,13,0.532,FALSE,0.858
-2019,Kevin Stefanski,Minnesota Vikings,Offensive Coordinator,14,0.504,FALSE,0.339
-2019,Norv Turner,Carolina Panthers,Offensive Coordinator,15,0.498,FALSE,0.132
-2019,Todd Monken,Cleveland Browns,Offensive Coordinator,16,0.47,FALSE,0.352
-2019,Arthur Smith,Tennessee Titans,Offensive Coordinator,17,0.465,FALSE,0.899
-2019,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,18,0.447,FALSE,0.374
-2019,Rich Scangarello,Denver Broncos,Offensive Coordinator,19,0.431,FALSE,0.134
-2019,Mike Shula,New York Giants,Offensive Coordinator,20,0.37,FALSE,0.243
-2019,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,21,0.35,FALSE,0.153
-2019,Greg Olson,Las Vegas Raiders,Offensive Coordinator,22,0.324,FALSE,0.675
-2019,Kevin O'Connell,Washington Commanders,Offensive Coordinator,23,0.284,FALSE,0.054
-2019,Dowell Loggains,New York Jets,Offensive Coordinator,24,0.233,FALSE,0.054
-2019,Chad O'Shea,Miami Dolphins,Offensive Coordinator,25,0.23,FALSE,0.485
-2019,Brian Daboll,Buffalo Bills,Offensive Coordinator,26,0.189,FALSE,0.579
-2019,Don Martindale,Baltimore Ravens,Defensive Coordinator,1,0.75,TRUE,0.898
-2019,George Edwards,Minnesota Vikings,Defensive Coordinator,2,0.668,TRUE,0.736
-2019,Wade Phillips,Los Angeles Rams,Defensive Coordinator,3,0.625,TRUE,0.909
-2019,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,4,0.615,TRUE,0.287
-2019,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,5,0.612,FALSE,0.228
-2019,Leslie Frazier,Buffalo Bills,Defensive Coordinator,6,0.607,TRUE,0.626
-2019,Romeo Crennel,Houston Texans,Defensive Coordinator,7,0.584,TRUE,0.326
-2019,Dennis Allen,New Orleans Saints,Defensive Coordinator,8,0.562,FALSE,0.925
-2019,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,9,0.541,FALSE,0.588
-2019,Steve Wilks,Cleveland Browns,Defensive Coordinator,10,0.537,TRUE,0.26
-2019,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,11,0.51,FALSE,0.504
-2019,James Bettcher,New York Giants,Defensive Coordinator,12,0.504,FALSE,0.074
-2019,Eric Washington,Carolina Panthers,Defensive Coordinator,13,0.494,FALSE,0.498
-2019,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,14,0.49,FALSE,0.466
-2019,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,15,0.484,FALSE,0.787
-2019,Dean Pees,Tennessee Titans,Defensive Coordinator,16,0.467,FALSE,0.502
-2019,Robert Saleh,San Francisco 49ers,Defensive Coordinator,17,0.455,FALSE,0.921
-2019,Greg Manusky,Washington Commanders,Defensive Coordinator,18,0.445,FALSE,0.223
-2019,Gregg Williams,New York Jets,Defensive Coordinator,19,0.42,FALSE,0.874
-2019,Ed Donatell,Denver Broncos,Defensive Coordinator,20,0.414,FALSE,0.886
-2019,Todd Bowles,Tampa Bay Buccaneers,Defensive Coordinator,21,0.407,FALSE,0.865
-2019,Paul Pasqualoni,Detroit Lions,Defensive Coordinator,22,0.406,FALSE,0.057
-2019,Vance Joseph,Arizona Cardinals,Defensive Coordinator,23,0.402,FALSE,0.061
-2019,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,24,0.376,FALSE,0.211
-2019,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,25,0.358,FALSE,0.18
-2019,Paul Guenther,Las Vegas Raiders,Defensive Coordinator,26,0.306,FALSE,0.111
-2019,Mike Pettine,Green Bay Packers,Defensive Coordinator,27,0.282,FALSE,0.846
-2019,Patrick Graham,Miami Dolphins,Defensive Coordinator,28,0.236,FALSE,0.127
-2020,Andy Reid,Kansas City Chiefs,Head Coach,1,0.848,TRUE,0.841
-2020,Kyle Shanahan,San Francisco 49ers,Head Coach,2,0.765,TRUE,0.42
-2020,Matt LaFleur,Green Bay Packers,Head Coach,3,0.751,TRUE,0.899
-2020,John Harbaugh,Baltimore Ravens,Head Coach,4,0.747,FALSE,0.935
-2020,Bill Belichick,New England Patriots,Head Coach,5,0.734,TRUE,0.372
-2020,Sean Payton,New Orleans Saints,Head Coach,6,0.726,FALSE,0.907
-2020,Pete Carroll,Seattle Seahawks,Head Coach,7,0.714,TRUE,0.781
-2020,Mike Zimmer,Minnesota Vikings,Head Coach,8,0.664,FALSE,0.308
-2020,Mike Vrabel,Tennessee Titans,Head Coach,9,0.649,FALSE,0.667
-2020,Doug Pederson,Philadelphia Eagles,Head Coach,10,0.631,TRUE,0.191
-2020,Bill O'Brien,Houston Texans,Head Coach,11,0.608,FALSE,0.201
-2020,Sean McVay,Los Angeles Rams,Head Coach,12,0.577,FALSE,0.746
-2020,Sean McDermott,Buffalo Bills,Head Coach,13,0.536,FALSE,0.873
-2020,Matt Nagy,Chicago Bears,Head Coach,14,0.477,FALSE,0.48
-2020,Bruce Arians,Tampa Bay Buccaneers,Head Coach,15,0.448,FALSE,0.894
-2020,Dan Quinn,Atlanta Falcons,Head Coach,16,0.446,FALSE,0.405
-2020,Anthony Lynn,Los Angeles Chargers,Head Coach,17,0.429,FALSE,0.318
-2020,Kevin Stefanski,Cleveland Browns,Head Coach,18,0.41,FALSE,0.431
-2020,Jon Gruden,Las Vegas Raiders,Head Coach,19,0.389,FALSE,0.312
-2020,Vic Fangio,Denver Broncos,Head Coach,20,0.388,FALSE,0.106
-2020,Frank Reich,Indianapolis Colts,Head Coach,21,0.351,FALSE,0.784
-2020,Adam Gase,New York Jets,Head Coach,22,0.348,FALSE,0.017
-2020,Matt Patricia,Detroit Lions,Head Coach,23,0.331,FALSE,0.076
-2020,Doug Marrone,Jacksonville Jaguars,Head Coach,24,0.326,FALSE,0.032
-2020,Kliff Kingsbury,Arizona Cardinals,Head Coach,25,0.321,FALSE,0.635
-2020,Zac Taylor,Cincinnati Bengals,Head Coach,26,0.31,FALSE,0.124
-2020,Brian Flores,Miami Dolphins,Head Coach,27,0.299,FALSE,0.714
-2020,Mike Tomlin,Pittsburgh Steelers,Head Coach,28,0.29,FALSE,0.824
-2020,Ron Rivera,Washington Commanders,Head Coach,29,0.224,FALSE,0.496
-2020,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.879,TRUE,0.972
-2020,Greg Roman,Baltimore Ravens,Offensive Coordinator,2,0.774,TRUE,0.353
-2020,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,3,0.761,TRUE,0.588
-2020,Brian Schottenheimer,Seattle Seahawks,Offensive Coordinator,4,0.747,TRUE,0.784
-2020,Arthur Smith,Tennessee Titans,Offensive Coordinator,5,0.701,TRUE,0.759
-2020,Kellen Moore,Dallas Cowboys,Offensive Coordinator,6,0.687,TRUE,0.418
-2020,Josh McDaniels,New England Patriots,Offensive Coordinator,7,0.621,TRUE,0.481
-2020,Nathaniel Hackett,Green Bay Packers,Offensive Coordinator,8,0.61,FALSE,0.962
-2020,Tim Kelly,Houston Texans,Offensive Coordinator,9,0.601,TRUE,0.675
-2020,Shane Steichen,Los Angeles Chargers,Offensive Coordinator,10,0.547,FALSE,0.488
-2020,Greg Olson,Las Vegas Raiders,Offensive Coordinator,11,0.524,FALSE,0.895
-2020,Dirk Koetter,Atlanta Falcons,Offensive Coordinator,12,0.486,FALSE,0.384
-2020,Kevin O'Connell,Los Angeles Rams,Offensive Coordinator,13,0.477,FALSE,0.413
-2020,Brian Daboll,Buffalo Bills,Offensive Coordinator,14,0.443,FALSE,0.902
-2020,Darrell Bevell,Detroit Lions,Offensive Coordinator,15,0.424,FALSE,0.307
-2020,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,16,0.416,FALSE,0.695
-2020,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,17,0.395,FALSE,0.763
-2020,Nick Sirianni,Indianapolis Colts,Offensive Coordinator,18,0.374,FALSE,0.613
-2020,Jason Garrett,New York Giants,Offensive Coordinator,19,0.333,FALSE,0.232
-2020,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,20,0.276,FALSE,0.275
-2020,Jay Gruden,Jacksonville Jaguars,Offensive Coordinator,21,0.258,FALSE,0.053
-2020,Pat Shurmur,Denver Broncos,Offensive Coordinator,22,0.256,FALSE,0.04
-2020,Dowell Loggains,New York Jets,Offensive Coordinator,23,0.232,FALSE,0.055
-2020,Randy Fichtner,Pittsburgh Steelers,Offensive Coordinator,24,0.224,FALSE,0.256
-2020,Scott Turner,Washington Commanders,Offensive Coordinator,25,0.195,FALSE,0.102
-2020,Robert Saleh,San Francisco 49ers,Defensive Coordinator,1,0.736,TRUE,0.768
-2020,Don Martindale,Baltimore Ravens,Defensive Coordinator,2,0.72,TRUE,0.942
-2020,Dennis Allen,New Orleans Saints,Defensive Coordinator,3,0.645,FALSE,0.885
-2020,Brandon Staley,Los Angeles Rams,Defensive Coordinator,4,0.637,TRUE,0.975
-2020,Mike Pettine,Green Bay Packers,Defensive Coordinator,5,0.61,FALSE,0.696
-2020,Todd Bowles,Tampa Bay Buccaneers,Defensive Coordinator,6,0.598,TRUE,0.881
-2020,Chuck Pagano,Chicago Bears,Defensive Coordinator,7,0.598,FALSE,0.736
-2020,Ed Donatell,Denver Broncos,Defensive Coordinator,8,0.581,TRUE,0.768
-2020,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,9,0.58,FALSE,0.388
-2020,Andre Patterson,Minnesota Vikings,Defensive Coordinator,10,0.579,FALSE,0.197
-2020,Adam Zimmer,Minnesota Vikings,Defensive Coordinator,11,0.571,FALSE,0.197
-2020,Leslie Frazier,Buffalo Bills,Defensive Coordinator,12,0.565,FALSE,0.669
-2020,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,13,0.547,FALSE,0.952
-2020,Raheem Morris,Atlanta Falcons,Defensive Coordinator,14,0.525,FALSE,0.473
-2020,Mike Nolan,Dallas Cowboys,Defensive Coordinator,15,0.524,FALSE,0.133
-2020,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,16,0.491,FALSE,0.383
-2020,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,17,0.459,FALSE,0.445
-2020,Joe Woods,Cleveland Browns,Defensive Coordinator,18,0.421,FALSE,0.435
-2020,Anthony Weaver,Houston Texans,Defensive Coordinator,19,0.419,FALSE,0.04
-2020,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,20,0.411,FALSE,0.416
-2020,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,21,0.399,FALSE,0.082
-2020,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,22,0.377,FALSE,0.536
-2020,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,23,0.303,FALSE,0.191
-2020,Cory Undlin,Detroit Lions,Defensive Coordinator,24,0.3,FALSE,0.047
-2020,Josh Boyer,Miami Dolphins,Defensive Coordinator,25,0.295,FALSE,0.524
-2020,Vance Joseph,Arizona Cardinals,Defensive Coordinator,26,0.267,FALSE,0.312
-2020,Patrick Graham,New York Giants,Defensive Coordinator,27,0.231,FALSE,0.269
-2021,Bruce Arians,Tampa Bay Buccaneers,Head Coach,1,0.845,TRUE,0.914
-2021,Andy Reid,Kansas City Chiefs,Head Coach,2,0.834,TRUE,0.837
-2021,Matt LaFleur,Green Bay Packers,Head Coach,3,0.833,TRUE,0.74
-2021,Sean McDermott,Buffalo Bills,Head Coach,4,0.816,TRUE,0.955
-2021,Pete Carroll,Seattle Seahawks,Head Coach,5,0.675,FALSE,0.573
-2021,Sean McVay,Los Angeles Rams,Head Coach,6,0.656,TRUE,0.766
-2021,John Harbaugh,Baltimore Ravens,Head Coach,7,0.643,FALSE,0.449
-2021,Sean Payton,New Orleans Saints,Head Coach,8,0.622,FALSE,0.573
-2021,Kevin Stefanski,Cleveland Browns,Head Coach,9,0.621,FALSE,0.388
-2021,Mike Tomlin,Pittsburgh Steelers,Head Coach,10,0.601,FALSE,0.279
-2021,Frank Reich,Indianapolis Colts,Head Coach,11,0.583,FALSE,0.76
-2021,Mike Vrabel,Tennessee Titans,Head Coach,12,0.571,FALSE,0.696
-2021,Brandon Staley,Los Angeles Chargers,Head Coach,13,0.55,FALSE,0.522
-2021,Arthur Smith,Atlanta Falcons,Head Coach,14,0.531,FALSE,0.078
-2021,Kliff Kingsbury,Arizona Cardinals,Head Coach,15,0.465,FALSE,0.751
-2021,David Culley,Houston Texans,Head Coach,16,0.449,FALSE,0.048
-2021,Brian Flores,Miami Dolphins,Head Coach,17,0.433,FALSE,0.354
-2021,Matt Nagy,Chicago Bears,Head Coach,18,0.43,FALSE,0.168
-2021,Mike Zimmer,Minnesota Vikings,Head Coach,19,0.41,FALSE,0.464
-2021,Matt Rhule,Carolina Panthers,Head Coach,20,0.401,FALSE,0.159
-2021,Kyle Shanahan,San Francisco 49ers,Head Coach,21,0.398,FALSE,0.687
-2021,Bill Belichick,New England Patriots,Head Coach,22,0.373,FALSE,0.916
-2021,Ron Rivera,Washington Commanders,Head Coach,23,0.371,FALSE,0.161
-2021,Zac Taylor,Cincinnati Bengals,Head Coach,24,0.343,FALSE,0.754
-2021,Mike McCarthy,Dallas Cowboys,Head Coach,25,0.328,FALSE,0.933
-2021,Joe Judge,New York Giants,Head Coach,26,0.307,FALSE,0.063
-2021,Nick Sirianni,Philadelphia Eagles,Head Coach,27,0.303,FALSE,0.677
-2021,Vic Fangio,Denver Broncos,Head Coach,28,0.297,FALSE,0.515
-2021,Dan Campbell,Detroit Lions,Head Coach,29,0.263,FALSE,0.083
-2021,Robert Saleh,New York Jets,Head Coach,30,0.237,FALSE,0.031
-2021,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.886,TRUE,0.993
-2021,Nathaniel Hackett,Green Bay Packers,Offensive Coordinator,2,0.854,TRUE,0.953
-2021,Brian Daboll,Buffalo Bills,Offensive Coordinator,3,0.804,TRUE,0.834
-2021,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,4,0.772,FALSE,0.934
-2021,Shane Waldron,Seattle Seahawks,Offensive Coordinator,5,0.684,FALSE,0.733
-2021,Greg Olson,Las Vegas Raiders,Offensive Coordinator,6,0.673,FALSE,0.64
-2021,Todd Downing,Tennessee Titans,Offensive Coordinator,7,0.67,TRUE,0.591
-2021,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,8,0.627,FALSE,0.445
-2021,Tim Kelly,Houston Texans,Offensive Coordinator,9,0.613,FALSE,0.057
-2021,Klint Kubiak,Minnesota Vikings,Offensive Coordinator,10,0.594,TRUE,0.597
-2021,Marcus Brady,Indianapolis Colts,Offensive Coordinator,11,0.593,FALSE,0.555
-2021,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,12,0.555,FALSE,0.137
-2021,Greg Roman,Baltimore Ravens,Offensive Coordinator,13,0.532,FALSE,0.657
-2021,Joe Lombardi,Los Angeles Chargers,Offensive Coordinator,14,0.482,FALSE,0.88
-2021,Dave Ragone,Atlanta Falcons,Offensive Coordinator,15,0.474,FALSE,0.396
-2021,Eric Studesville,Miami Dolphins,Offensive Coordinator,16,0.453,FALSE,0.407
-2021,Josh McDaniels,New England Patriots,Offensive Coordinator,17,0.435,FALSE,0.678
-2021,George Godsey,Miami Dolphins,Offensive Coordinator,18,0.429,FALSE,0.407
-2021,Kellen Moore,Dallas Cowboys,Offensive Coordinator,19,0.426,FALSE,0.765
-2021,Kevin O'Connell,Los Angeles Rams,Offensive Coordinator,20,0.424,FALSE,0.771
-2021,Joe Brady,Carolina Panthers,Offensive Coordinator,21,0.422,FALSE,0.094
-2021,Matt Canada,Pittsburgh Steelers,Offensive Coordinator,22,0.405,FALSE,0.064
-2021,Mike McDaniel,San Francisco 49ers,Offensive Coordinator,23,0.355,FALSE,0.702
-2021,Anthony Lynn,Detroit Lions,Offensive Coordinator,24,0.354,FALSE,0.164
-2021,Jason Garrett,New York Giants,Offensive Coordinator,25,0.342,FALSE,0.059
-2021,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,26,0.305,FALSE,0.609
-2021,Shane Steichen,Philadelphia Eagles,Offensive Coordinator,27,0.274,FALSE,0.51
-2021,Bill Lazor,Chicago Bears,Offensive Coordinator,28,0.242,FALSE,0.109
-2021,Scott Turner,Washington Commanders,Offensive Coordinator,29,0.23,FALSE,0.6
-2021,Darrell Bevell,Jacksonville Jaguars,Offensive Coordinator,30,0.196,FALSE,0.172
-2021,Pat Shurmur,Denver Broncos,Offensive Coordinator,31,0.165,FALSE,0.246
-2021,Mike LaFleur,New York Jets,Offensive Coordinator,32,0.157,FALSE,0.165
-2021,Raheem Morris,Los Angeles Rams,Defensive Coordinator,1,0.767,FALSE,0.969
-2021,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,2,0.766,TRUE,0.834
-2021,Don Martindale,Baltimore Ravens,Defensive Coordinator,3,0.764,TRUE,0.101
-2021,Todd Bowles,Tampa Bay Buccaneers,Defensive Coordinator,4,0.722,TRUE,0.43
-2021,Dennis Allen,New Orleans Saints,Defensive Coordinator,5,0.713,TRUE,0.957
-2021,Leslie Frazier,Buffalo Bills,Defensive Coordinator,6,0.65,TRUE,0.968
-2021,Joe Barry,Green Bay Packers,Defensive Coordinator,7,0.648,FALSE,0.371
-2021,DeMeco Ryans,San Francisco 49ers,Defensive Coordinator,8,0.614,TRUE,0.766
-2021,Ed Donatell,Denver Broncos,Defensive Coordinator,9,0.579,TRUE,0.545
-2021,Josh Boyer,Miami Dolphins,Defensive Coordinator,10,0.557,TRUE,0.682
-2021,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,11,0.536,FALSE,0.427
-2021,Sean Desai,Chicago Bears,Defensive Coordinator,12,0.533,FALSE,0.513
-2021,Jack Del Rio,Washington Commanders,Defensive Coordinator,13,0.533,FALSE,0.134
-2021,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,14,0.529,FALSE,0.275
-2021,Joe Woods,Cleveland Browns,Defensive Coordinator,15,0.52,FALSE,0.767
-2021,Renaldo Hill,Los Angeles Chargers,Defensive Coordinator,16,0.515,FALSE,0.088
-2021,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,17,0.506,FALSE,0.139
-2021,Phil Snow,Carolina Panthers,Defensive Coordinator,18,0.422,FALSE,0.748
-2021,Shane Bowen,Tennessee Titans,Defensive Coordinator,19,0.416,FALSE,0.653
-2021,Vance Joseph,Arizona Cardinals,Defensive Coordinator,20,0.413,FALSE,0.802
-2021,Jonathan Gannon,Philadelphia Eagles,Defensive Coordinator,21,0.412,FALSE,0.11
-2021,Andre Patterson,Minnesota Vikings,Defensive Coordinator,22,0.37,FALSE,0.36
-2021,Adam Zimmer,Minnesota Vikings,Defensive Coordinator,23,0.366,FALSE,0.36
-2021,Patrick Graham,New York Giants,Defensive Coordinator,24,0.328,FALSE,0.17
-2021,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,25,0.312,FALSE,0.558
-2021,Dan Quinn,Dallas Cowboys,Defensive Coordinator,26,0.311,FALSE,0.917
-2021,Gus Bradley,Las Vegas Raiders,Defensive Coordinator,27,0.297,FALSE,0.396
-2021,Joe Cullen,Jacksonville Jaguars,Defensive Coordinator,28,0.225,FALSE,0.082
-2021,Aaron Glenn,Detroit Lions,Defensive Coordinator,29,0.218,FALSE,0.105
-2022,Sean McDermott,Buffalo Bills,Head Coach,1,0.808,TRUE,0.983
-2022,Sean McVay,Los Angeles Rams,Head Coach,2,0.804,TRUE,0.163
-2022,Andy Reid,Kansas City Chiefs,Head Coach,3,0.775,TRUE,0.93
-2022,Zac Taylor,Cincinnati Bengals,Head Coach,4,0.749,TRUE,0.881
-2022,Todd Bowles,Tampa Bay Buccaneers,Head Coach,5,0.73,FALSE,0.276
-2022,Matt LaFleur,Green Bay Packers,Head Coach,6,0.721,TRUE,0.474
-2022,Kyle Shanahan,San Francisco 49ers,Head Coach,7,0.706,TRUE,0.979
-2022,Mike McCarthy,Dallas Cowboys,Head Coach,8,0.698,FALSE,0.927
-2022,Kliff Kingsbury,Arizona Cardinals,Head Coach,9,0.643,FALSE,0.086
-2022,Bill Belichick,New England Patriots,Head Coach,10,0.637,FALSE,0.56
-2022,Mike Vrabel,Tennessee Titans,Head Coach,11,0.632,FALSE,0.215
-2022,Brandon Staley,Los Angeles Chargers,Head Coach,12,0.559,FALSE,0.513
-2022,Josh McDaniels,Las Vegas Raiders,Head Coach,13,0.555,FALSE,0.37
-2022,Kevin Stefanski,Cleveland Browns,Head Coach,14,0.532,FALSE,0.384
-2022,Kevin O'Connell,Minnesota Vikings,Head Coach,15,0.486,FALSE,0.464
-2022,Nathaniel Hackett,Denver Broncos,Head Coach,16,0.476,FALSE,0.178
-2022,Mike McDaniel,Miami Dolphins,Head Coach,17,0.474,FALSE,0.469
-2022,Dennis Allen,New Orleans Saints,Head Coach,18,0.466,FALSE,0.407
-2022,Nick Sirianni,Philadelphia Eagles,Head Coach,19,0.462,FALSE,0.94
-2022,John Harbaugh,Baltimore Ravens,Head Coach,20,0.44,FALSE,0.644
-2022,Pete Carroll,Seattle Seahawks,Head Coach,21,0.386,FALSE,0.508
-2022,Mike Tomlin,Pittsburgh Steelers,Head Coach,22,0.368,FALSE,0.304
+2018,Sean McVay,Los Angeles Rams,Head Coach,5,0.729,TRUE,0.932
+2018,Mike Tomlin,Pittsburgh Steelers,Head Coach,6,0.72,FALSE,0.75
+2018,Sean Payton,New Orleans Saints,Head Coach,7,0.694,FALSE,0.942
+2018,Doug Marrone,Jacksonville Jaguars,Head Coach,8,0.692,TRUE,0.203
+2018,Pete Carroll,Seattle Seahawks,Head Coach,9,0.625,TRUE,0.793
+2018,Andy Reid,Kansas City Chiefs,Head Coach,10,0.615,FALSE,0.933
+2018,Ron Rivera,Carolina Panthers,Head Coach,11,0.575,FALSE,0.449
+2018,Sean McDermott,Buffalo Bills,Head Coach,12,0.51,FALSE,0.115
+2018,John Harbaugh,Baltimore Ravens,Head Coach,13,0.484,FALSE,0.852
+2018,Jason Garrett,Dallas Cowboys,Head Coach,14,0.464,FALSE,0.54
+2018,Anthony Lynn,Los Angeles Chargers,Head Coach,15,0.451,FALSE,0.844
+2018,Matt Nagy,Chicago Bears,Head Coach,16,0.436,FALSE,0.924
+2018,Mike Vrabel,Tennessee Titans,Head Coach,17,0.434,FALSE,0.506
+2018,Todd Bowles,New York Jets,Head Coach,18,0.414,FALSE,0.109
+2018,Marvin Lewis,Cincinnati Bengals,Head Coach,19,0.41,FALSE,0.157
+2018,Kyle Shanahan,San Francisco 49ers,Head Coach,20,0.398,FALSE,0.142
+2018,Matt Patricia,Detroit Lions,Head Coach,21,0.395,FALSE,0.325
+2018,Dirk Koetter,Tampa Bay Buccaneers,Head Coach,22,0.384,FALSE,0.212
+2018,Steve Wilks,Arizona Cardinals,Head Coach,23,0.384,FALSE,0.013
+2018,Pat Shurmur,New York Giants,Head Coach,24,0.378,FALSE,0.299
+2018,Jay Gruden,Washington Commanders,Head Coach,25,0.36,FALSE,0.182
+2018,Frank Reich,Indianapolis Colts,Head Coach,26,0.337,FALSE,0.817
+2018,Bill O'Brien,Houston Texans,Head Coach,27,0.336,FALSE,0.808
+2018,Mike McCarthy,Green Bay Packers,Head Coach,28,0.332,FALSE,0.374
+2018,Adam Gase,Miami Dolphins,Head Coach,29,0.293,FALSE,0.097
+2018,Vance Joseph,Denver Broncos,Head Coach,30,0.249,FALSE,0.39
+2018,Hue Jackson,Cleveland Browns,Head Coach,31,0.185,FALSE,0.337
+2018,Josh McDaniels,New England Patriots,Offensive Coordinator,1,0.919,TRUE,0.89
+2018,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,2,0.782,TRUE,0.903
+2018,Randy Fichtner,Pittsburgh Steelers,Offensive Coordinator,3,0.764,TRUE,0.798
+2018,Steve Sarkisian,Atlanta Falcons,Offensive Coordinator,4,0.72,FALSE,0.757
+2018,Ken Whisenhunt,Los Angeles Chargers,Offensive Coordinator,5,0.693,TRUE,0.708
+2018,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,6,0.668,TRUE,0.979
+2018,Mike Groh,Philadelphia Eagles,Offensive Coordinator,7,0.658,FALSE,0.718
+2018,Matt LaFleur,Tennessee Titans,Offensive Coordinator,8,0.606,TRUE,0.496
+2018,Todd Monken,Tampa Bay Buccaneers,Offensive Coordinator,9,0.544,FALSE,0.6
+2018,Scott Linehan,Dallas Cowboys,Offensive Coordinator,10,0.542,FALSE,0.6
+2018,Nathaniel Hackett,Jacksonville Jaguars,Offensive Coordinator,11,0.52,FALSE,0.076
+2018,Jim Bob Cooter,Detroit Lions,Offensive Coordinator,12,0.519,FALSE,0.501
+2018,Brian Schottenheimer,Seattle Seahawks,Offensive Coordinator,13,0.516,FALSE,0.583
+2018,Marty Mornhinweg,Baltimore Ravens,Offensive Coordinator,14,0.432,FALSE,0.403
+2018,Matt Cavanaugh,Washington Commanders,Offensive Coordinator,15,0.432,FALSE,0.162
+2018,Bill Lazor,Cincinnati Bengals,Offensive Coordinator,16,0.4,FALSE,0.358
+2018,Greg Olson,Las Vegas Raiders,Offensive Coordinator,17,0.38,FALSE,0.331
+2018,Mike Shula,New York Giants,Offensive Coordinator,18,0.349,FALSE,0.324
+2018,Joe Philbin,Green Bay Packers,Offensive Coordinator,19,0.337,FALSE,0.668
+2018,Jeremy Bates,New York Jets,Offensive Coordinator,20,0.332,FALSE,0.094
+2018,Nick Sirianni,Indianapolis Colts,Offensive Coordinator,21,0.31,FALSE,0.859
+2018,Mike McCoy,Arizona Cardinals,Offensive Coordinator,22,0.267,FALSE,0.004
+2018,Bill Musgrave,Denver Broncos,Offensive Coordinator,23,0.219,FALSE,0.335
+2018,Todd Haley,Cleveland Browns,Offensive Coordinator,24,0.214,FALSE,0.405
+2018,Dowell Loggains,Miami Dolphins,Offensive Coordinator,25,0.2,FALSE,0.183
+2018,Wade Phillips,Los Angeles Rams,Defensive Coordinator,1,0.79,TRUE,0.714
+2018,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,2,0.782,TRUE,0.909
+2018,George Edwards,Minnesota Vikings,Defensive Coordinator,3,0.763,TRUE,0.771
+2018,Greg Manusky,Washington Commanders,Defensive Coordinator,4,0.698,TRUE,0.251
+2018,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,5,0.651,FALSE,0.329
+2018,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,6,0.641,TRUE,0.676
+2018,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,7,0.615,FALSE,0.759
+2018,Vic Fangio,Chicago Bears,Defensive Coordinator,8,0.593,FALSE,0.966
+2018,James Bettcher,New York Giants,Defensive Coordinator,9,0.582,TRUE,0.381
+2018,Don Martindale,Baltimore Ravens,Defensive Coordinator,10,0.568,FALSE,0.993
+2018,Al Holcomb,Arizona Cardinals,Defensive Coordinator,11,0.568,FALSE,0.524
+2018,Dennis Allen,New Orleans Saints,Defensive Coordinator,12,0.561,FALSE,0.527
+2018,Joe Woods,Denver Broncos,Defensive Coordinator,13,0.556,FALSE,0.501
+2018,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,14,0.542,FALSE,0.732
+2018,Eric Washington,Carolina Panthers,Defensive Coordinator,15,0.535,FALSE,0.587
+2018,Kacy Rodgers,New York Jets,Defensive Coordinator,16,0.505,FALSE,0.242
+2018,Leslie Frazier,Buffalo Bills,Defensive Coordinator,17,0.432,FALSE,0.613
+2018,Matt Burke,Miami Dolphins,Defensive Coordinator,18,0.413,FALSE,0.034
+2018,Marquand Manuel,Atlanta Falcons,Defensive Coordinator,19,0.4,FALSE,0.039
+2018,Paul Guenther,Las Vegas Raiders,Defensive Coordinator,20,0.386,FALSE,0.123
+2018,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,21,0.35,FALSE,0.224
+2018,Dean Pees,Tennessee Titans,Defensive Coordinator,22,0.344,FALSE,0.303
+2018,Bob Sutton,Kansas City Chiefs,Defensive Coordinator,23,0.331,FALSE,0.106
+2018,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,24,0.323,FALSE,0.677
+2018,Robert Saleh,San Francisco 49ers,Defensive Coordinator,25,0.295,FALSE,0.335
+2018,Gregg Williams,Cleveland Browns,Defensive Coordinator,26,0.272,FALSE,0.506
+2019,Bill Belichick,New England Patriots,Head Coach,1,0.822,TRUE,0.956
+2019,Andy Reid,Kansas City Chiefs,Head Coach,2,0.819,TRUE,0.893
+2019,Sean McVay,Los Angeles Rams,Head Coach,3,0.776,TRUE,0.59
+2019,Sean Payton,New Orleans Saints,Head Coach,4,0.741,FALSE,0.843
+2019,Doug Pederson,Philadelphia Eagles,Head Coach,5,0.689,TRUE,0.594
+2019,Frank Reich,Indianapolis Colts,Head Coach,6,0.688,FALSE,0.441
+2019,John Harbaugh,Baltimore Ravens,Head Coach,7,0.63,FALSE,0.986
+2019,Anthony Lynn,Los Angeles Chargers,Head Coach,8,0.625,FALSE,0.455
+2019,Bill O'Brien,Houston Texans,Head Coach,9,0.617,FALSE,0.459
+2019,Pete Carroll,Seattle Seahawks,Head Coach,10,0.613,TRUE,0.509
+2019,Mike Tomlin,Pittsburgh Steelers,Head Coach,11,0.609,FALSE,0.434
+2019,Ron Rivera,Carolina Panthers,Head Coach,12,0.572,FALSE,0.114
+2019,Matt Nagy,Chicago Bears,Head Coach,13,0.562,FALSE,0.42
+2019,Jason Garrett,Dallas Cowboys,Head Coach,14,0.561,FALSE,0.834
+2019,Matt LaFleur,Green Bay Packers,Head Coach,15,0.547,FALSE,0.7
+2019,Mike Zimmer,Minnesota Vikings,Head Coach,16,0.465,FALSE,0.814
+2019,Dan Quinn,Atlanta Falcons,Head Coach,17,0.448,FALSE,0.42
+2019,Doug Marrone,Jacksonville Jaguars,Head Coach,18,0.429,FALSE,0.182
+2019,Vic Fangio,Denver Broncos,Head Coach,19,0.409,FALSE,0.365
+2019,Zac Taylor,Cincinnati Bengals,Head Coach,20,0.388,FALSE,0.096
+2019,Mike Vrabel,Tennessee Titans,Head Coach,21,0.36,FALSE,0.724
+2019,Kyle Shanahan,San Francisco 49ers,Head Coach,22,0.358,FALSE,0.93
+2019,Pat Shurmur,New York Giants,Head Coach,23,0.356,FALSE,0.153
+2019,Matt Patricia,Detroit Lions,Head Coach,24,0.346,FALSE,0.219
+2019,Adam Gase,New York Jets,Head Coach,25,0.309,FALSE,0.217
+2019,Jon Gruden,Las Vegas Raiders,Head Coach,26,0.308,FALSE,0.161
+2019,Sean McDermott,Buffalo Bills,Head Coach,27,0.306,FALSE,0.675
+2019,Jay Gruden,Washington Commanders,Head Coach,28,0.283,FALSE,0.06
+2019,Brian Flores,Miami Dolphins,Head Coach,29,0.23,FALSE,0.042
+2019,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.861,TRUE,0.992
+2019,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,2,0.811,TRUE,0.9
+2019,Josh McDaniels,New England Patriots,Offensive Coordinator,3,0.802,TRUE,0.378
+2019,Nick Sirianni,Indianapolis Colts,Offensive Coordinator,4,0.794,TRUE,0.575
+2019,Shane Steichen,Los Angeles Chargers,Offensive Coordinator,5,0.676,FALSE,0.69
+2019,Randy Fichtner,Pittsburgh Steelers,Offensive Coordinator,6,0.64,TRUE,0.058
+2019,Dirk Koetter,Atlanta Falcons,Offensive Coordinator,7,0.579,FALSE,0.708
+2019,Nathaniel Hackett,Green Bay Packers,Offensive Coordinator,8,0.574,FALSE,0.688
+2019,Brian Schottenheimer,Seattle Seahawks,Offensive Coordinator,9,0.558,TRUE,0.812
+2019,Mike Groh,Philadelphia Eagles,Offensive Coordinator,10,0.552,FALSE,0.622
+2019,Kevin Stefanski,Minnesota Vikings,Offensive Coordinator,11,0.534,FALSE,0.374
+2019,Tim Kelly,Houston Texans,Offensive Coordinator,12,0.527,FALSE,0.69
+2019,Norv Turner,Carolina Panthers,Offensive Coordinator,13,0.499,FALSE,0.314
+2019,Kellen Moore,Dallas Cowboys,Offensive Coordinator,14,0.484,FALSE,0.958
+2019,Mark Helfrich,Chicago Bears,Offensive Coordinator,15,0.475,FALSE,0.184
+2019,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,16,0.468,FALSE,0.327
+2019,Arthur Smith,Tennessee Titans,Offensive Coordinator,17,0.465,FALSE,0.847
+2019,Todd Monken,Cleveland Browns,Offensive Coordinator,18,0.464,FALSE,0.345
+2019,Rich Scangarello,Denver Broncos,Offensive Coordinator,19,0.425,FALSE,0.14
+2019,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,20,0.369,FALSE,0.189
+2019,Greg Olson,Las Vegas Raiders,Offensive Coordinator,21,0.342,FALSE,0.764
+2019,Mike Shula,New York Giants,Offensive Coordinator,22,0.317,FALSE,0.239
+2019,Kevin O'Connell,Washington Commanders,Offensive Coordinator,23,0.302,FALSE,0.058
+2019,Dowell Loggains,New York Jets,Offensive Coordinator,24,0.21,FALSE,0.083
+2019,Chad O'Shea,Miami Dolphins,Offensive Coordinator,25,0.2,FALSE,0.486
+2019,Brian Daboll,Buffalo Bills,Offensive Coordinator,26,0.196,FALSE,0.325
+2019,Don Martindale,Baltimore Ravens,Defensive Coordinator,1,0.878,TRUE,0.746
+2019,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,2,0.71,TRUE,0.183
+2019,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,3,0.701,FALSE,0.96
+2019,Wade Phillips,Los Angeles Rams,Defensive Coordinator,4,0.695,TRUE,0.837
+2019,Romeo Crennel,Houston Texans,Defensive Coordinator,5,0.647,TRUE,0.391
+2019,George Edwards,Minnesota Vikings,Defensive Coordinator,6,0.631,TRUE,0.59
+2019,James Bettcher,New York Giants,Defensive Coordinator,7,0.599,TRUE,0.234
+2019,Eric Washington,Carolina Panthers,Defensive Coordinator,8,0.585,FALSE,0.345
+2019,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,9,0.582,FALSE,0.774
+2019,Rod Marinelli,Dallas Cowboys,Defensive Coordinator,10,0.562,FALSE,0.324
+2019,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,11,0.559,FALSE,0.333
+2019,Leslie Frazier,Buffalo Bills,Defensive Coordinator,12,0.499,FALSE,0.761
+2019,Dean Pees,Tennessee Titans,Defensive Coordinator,13,0.497,FALSE,0.717
+2019,Dennis Allen,New Orleans Saints,Defensive Coordinator,14,0.492,FALSE,0.89
+2019,Steve Wilks,Cleveland Browns,Defensive Coordinator,15,0.489,FALSE,0.16
+2019,Ed Donatell,Denver Broncos,Defensive Coordinator,16,0.485,FALSE,0.796
+2019,Gregg Williams,New York Jets,Defensive Coordinator,17,0.473,FALSE,0.769
+2019,Robert Saleh,San Francisco 49ers,Defensive Coordinator,18,0.427,FALSE,0.96
+2019,Greg Manusky,Washington Commanders,Defensive Coordinator,19,0.417,FALSE,0.166
+2019,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,20,0.4,FALSE,0.269
+2019,Mike Pettine,Green Bay Packers,Defensive Coordinator,21,0.364,FALSE,0.528
+2019,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,22,0.358,FALSE,0.612
+2019,Vance Joseph,Arizona Cardinals,Defensive Coordinator,23,0.348,FALSE,0.094
+2019,Paul Pasqualoni,Detroit Lions,Defensive Coordinator,24,0.33,FALSE,0.229
+2019,Paul Guenther,Las Vegas Raiders,Defensive Coordinator,25,0.326,FALSE,0.059
+2019,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,26,0.283,FALSE,0.162
+2019,Todd Bowles,Tampa Bay Buccaneers,Defensive Coordinator,27,0.273,FALSE,0.937
+2019,Patrick Graham,Miami Dolphins,Defensive Coordinator,28,0.209,FALSE,0.045
+2020,Andy Reid,Kansas City Chiefs,Head Coach,1,0.847,TRUE,0.841
+2020,John Harbaugh,Baltimore Ravens,Head Coach,2,0.779,TRUE,0.935
+2020,Kyle Shanahan,San Francisco 49ers,Head Coach,3,0.77,TRUE,0.42
+2020,Sean Payton,New Orleans Saints,Head Coach,4,0.736,FALSE,0.907
+2020,Bill Belichick,New England Patriots,Head Coach,5,0.728,TRUE,0.372
+2020,Matt LaFleur,Green Bay Packers,Head Coach,6,0.722,TRUE,0.899
+2020,Pete Carroll,Seattle Seahawks,Head Coach,7,0.708,TRUE,0.781
+2020,Doug Pederson,Philadelphia Eagles,Head Coach,8,0.688,TRUE,0.191
+2020,Mike Vrabel,Tennessee Titans,Head Coach,9,0.66,FALSE,0.667
+2020,Mike Zimmer,Minnesota Vikings,Head Coach,10,0.633,FALSE,0.308
+2020,Bill O'Brien,Houston Texans,Head Coach,11,0.615,FALSE,0.201
+2020,Sean McVay,Los Angeles Rams,Head Coach,12,0.58,FALSE,0.746
+2020,Sean McDermott,Buffalo Bills,Head Coach,13,0.521,FALSE,0.873
+2020,Bruce Arians,Tampa Bay Buccaneers,Head Coach,14,0.484,FALSE,0.894
+2020,Matt Nagy,Chicago Bears,Head Coach,15,0.463,FALSE,0.48
+2020,Anthony Lynn,Los Angeles Chargers,Head Coach,16,0.452,FALSE,0.318
+2020,Dan Quinn,Atlanta Falcons,Head Coach,17,0.446,FALSE,0.405
+2020,Kevin Stefanski,Cleveland Browns,Head Coach,18,0.381,FALSE,0.431
+2020,Jon Gruden,Las Vegas Raiders,Head Coach,19,0.373,FALSE,0.312
+2020,Vic Fangio,Denver Broncos,Head Coach,20,0.354,FALSE,0.106
+2020,Frank Reich,Indianapolis Colts,Head Coach,21,0.346,FALSE,0.784
+2020,Adam Gase,New York Jets,Head Coach,22,0.335,FALSE,0.017
+2020,Matt Patricia,Detroit Lions,Head Coach,23,0.319,FALSE,0.076
+2020,Zac Taylor,Cincinnati Bengals,Head Coach,24,0.312,FALSE,0.124
+2020,Mike Tomlin,Pittsburgh Steelers,Head Coach,25,0.311,FALSE,0.824
+2020,Kliff Kingsbury,Arizona Cardinals,Head Coach,26,0.308,FALSE,0.635
+2020,Doug Marrone,Jacksonville Jaguars,Head Coach,27,0.306,FALSE,0.032
+2020,Brian Flores,Miami Dolphins,Head Coach,28,0.273,FALSE,0.714
+2020,Ron Rivera,Washington Commanders,Head Coach,29,0.219,FALSE,0.496
+2020,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.858,TRUE,0.953
+2020,Greg Roman,Baltimore Ravens,Offensive Coordinator,2,0.834,TRUE,0.522
+2020,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,3,0.775,TRUE,0.692
+2020,Kellen Moore,Dallas Cowboys,Offensive Coordinator,4,0.772,TRUE,0.468
+2020,Brian Schottenheimer,Seattle Seahawks,Offensive Coordinator,5,0.73,TRUE,0.732
+2020,Arthur Smith,Tennessee Titans,Offensive Coordinator,6,0.658,TRUE,0.781
+2020,Nathaniel Hackett,Green Bay Packers,Offensive Coordinator,7,0.621,FALSE,0.972
+2020,Josh McDaniels,New England Patriots,Offensive Coordinator,8,0.618,TRUE,0.462
+2020,Tim Kelly,Houston Texans,Offensive Coordinator,9,0.583,TRUE,0.548
+2020,Shane Steichen,Los Angeles Chargers,Offensive Coordinator,10,0.573,FALSE,0.373
+2020,Dirk Koetter,Atlanta Falcons,Offensive Coordinator,11,0.544,FALSE,0.375
+2020,Greg Olson,Las Vegas Raiders,Offensive Coordinator,12,0.53,FALSE,0.683
+2020,Kevin O'Connell,Los Angeles Rams,Offensive Coordinator,13,0.484,FALSE,0.508
+2020,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,14,0.405,FALSE,0.873
+2020,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,15,0.391,FALSE,0.801
+2020,Brian Daboll,Buffalo Bills,Offensive Coordinator,16,0.378,FALSE,0.932
+2020,Darrell Bevell,Detroit Lions,Offensive Coordinator,17,0.357,FALSE,0.363
+2020,Nick Sirianni,Indianapolis Colts,Offensive Coordinator,18,0.344,FALSE,0.53
+2020,Jason Garrett,New York Giants,Offensive Coordinator,19,0.338,FALSE,0.181
+2020,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,20,0.297,FALSE,0.19
+2020,Jay Gruden,Jacksonville Jaguars,Offensive Coordinator,21,0.248,FALSE,0.052
+2020,Pat Shurmur,Denver Broncos,Offensive Coordinator,22,0.228,FALSE,0.03
+2020,Dowell Loggains,New York Jets,Offensive Coordinator,23,0.227,FALSE,0.095
+2020,Scott Turner,Washington Commanders,Offensive Coordinator,24,0.221,FALSE,0.11
+2020,Randy Fichtner,Pittsburgh Steelers,Offensive Coordinator,25,0.198,FALSE,0.241
+2020,Robert Saleh,San Francisco 49ers,Defensive Coordinator,1,0.805,TRUE,0.748
+2020,Todd Bowles,Tampa Bay Buccaneers,Defensive Coordinator,2,0.712,TRUE,0.868
+2020,Don Martindale,Baltimore Ravens,Defensive Coordinator,3,0.699,TRUE,0.889
+2020,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,4,0.692,TRUE,0.963
+2020,Brandon Staley,Los Angeles Rams,Defensive Coordinator,5,0.649,TRUE,0.977
+2020,Jim Schwartz,Philadelphia Eagles,Defensive Coordinator,6,0.646,FALSE,0.545
+2020,Dennis Allen,New Orleans Saints,Defensive Coordinator,7,0.643,FALSE,0.921
+2020,Leslie Frazier,Buffalo Bills,Defensive Coordinator,8,0.64,TRUE,0.453
+2020,Chuck Pagano,Chicago Bears,Defensive Coordinator,9,0.59,FALSE,0.764
+2020,Ed Donatell,Denver Broncos,Defensive Coordinator,10,0.588,TRUE,0.81
+2020,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,11,0.563,FALSE,0.346
+2020,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,12,0.497,FALSE,0.522
+2020,Mike Pettine,Green Bay Packers,Defensive Coordinator,13,0.489,FALSE,0.5
+2020,Andre Patterson,Minnesota Vikings,Defensive Coordinator,14,0.484,FALSE,0.187
+2020,Adam Zimmer,Minnesota Vikings,Defensive Coordinator,15,0.464,FALSE,0.187
+2020,Anthony Weaver,Houston Texans,Defensive Coordinator,16,0.428,FALSE,0.056
+2020,Raheem Morris,Atlanta Falcons,Defensive Coordinator,17,0.412,FALSE,0.397
+2020,Mike Nolan,Dallas Cowboys,Defensive Coordinator,18,0.396,FALSE,0.152
+2020,Gus Bradley,Los Angeles Chargers,Defensive Coordinator,19,0.391,FALSE,0.611
+2020,Joe Woods,Cleveland Browns,Defensive Coordinator,20,0.37,FALSE,0.216
+2020,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,21,0.369,FALSE,0.586
+2020,Todd Wash,Jacksonville Jaguars,Defensive Coordinator,22,0.36,FALSE,0.119
+2020,Cory Undlin,Detroit Lions,Defensive Coordinator,23,0.346,FALSE,0.023
+2020,Patrick Graham,New York Giants,Defensive Coordinator,24,0.323,FALSE,0.408
+2020,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,25,0.312,FALSE,0.189
+2020,Vance Joseph,Arizona Cardinals,Defensive Coordinator,26,0.22,FALSE,0.434
+2020,Josh Boyer,Miami Dolphins,Defensive Coordinator,27,0.211,FALSE,0.483
+2021,Bruce Arians,Tampa Bay Buccaneers,Head Coach,1,0.867,TRUE,0.914
+2021,Andy Reid,Kansas City Chiefs,Head Coach,2,0.831,TRUE,0.837
+2021,Matt LaFleur,Green Bay Packers,Head Coach,3,0.827,TRUE,0.74
+2021,Sean McDermott,Buffalo Bills,Head Coach,4,0.805,TRUE,0.955
+2021,Pete Carroll,Seattle Seahawks,Head Coach,5,0.702,FALSE,0.573
+2021,Sean McVay,Los Angeles Rams,Head Coach,6,0.68,TRUE,0.766
+2021,Sean Payton,New Orleans Saints,Head Coach,7,0.659,FALSE,0.573
+2021,John Harbaugh,Baltimore Ravens,Head Coach,8,0.638,FALSE,0.449
+2021,Mike Tomlin,Pittsburgh Steelers,Head Coach,9,0.611,FALSE,0.279
+2021,Kevin Stefanski,Cleveland Browns,Head Coach,10,0.59,FALSE,0.388
+2021,Frank Reich,Indianapolis Colts,Head Coach,11,0.573,FALSE,0.76
+2021,Mike Vrabel,Tennessee Titans,Head Coach,12,0.541,FALSE,0.696
+2021,Brandon Staley,Los Angeles Chargers,Head Coach,13,0.541,FALSE,0.522
+2021,Arthur Smith,Atlanta Falcons,Head Coach,14,0.518,FALSE,0.078
+2021,Kliff Kingsbury,Arizona Cardinals,Head Coach,15,0.481,FALSE,0.751
+2021,Matt Nagy,Chicago Bears,Head Coach,16,0.452,FALSE,0.168
+2021,David Culley,Houston Texans,Head Coach,17,0.444,FALSE,0.048
+2021,Brian Flores,Miami Dolphins,Head Coach,18,0.444,FALSE,0.354
+2021,Kyle Shanahan,San Francisco 49ers,Head Coach,19,0.43,FALSE,0.687
+2021,Mike Zimmer,Minnesota Vikings,Head Coach,20,0.41,FALSE,0.464
+2021,Ron Rivera,Washington Commanders,Head Coach,21,0.396,FALSE,0.161
+2021,Matt Rhule,Carolina Panthers,Head Coach,22,0.384,FALSE,0.159
+2021,Bill Belichick,New England Patriots,Head Coach,23,0.368,FALSE,0.916
+2021,Mike McCarthy,Dallas Cowboys,Head Coach,24,0.349,FALSE,0.933
+2021,Nick Sirianni,Philadelphia Eagles,Head Coach,25,0.328,FALSE,0.677
+2021,Joe Judge,New York Giants,Head Coach,26,0.308,FALSE,0.063
+2021,Zac Taylor,Cincinnati Bengals,Head Coach,27,0.305,FALSE,0.754
+2021,Vic Fangio,Denver Broncos,Head Coach,28,0.271,FALSE,0.515
+2021,Dan Campbell,Detroit Lions,Head Coach,29,0.255,FALSE,0.083
+2021,Robert Saleh,New York Jets,Head Coach,30,0.201,FALSE,0.031
+2021,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.861,TRUE,0.993
+2021,Nathaniel Hackett,Green Bay Packers,Offensive Coordinator,2,0.843,TRUE,0.935
+2021,Brian Daboll,Buffalo Bills,Offensive Coordinator,3,0.821,TRUE,0.925
+2021,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,4,0.785,FALSE,0.947
+2021,Todd Downing,Tennessee Titans,Offensive Coordinator,5,0.668,TRUE,0.566
+2021,Shane Waldron,Seattle Seahawks,Offensive Coordinator,6,0.658,FALSE,0.6
+2021,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,7,0.639,FALSE,0.399
+2021,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,8,0.601,FALSE,0.136
+2021,Klint Kubiak,Minnesota Vikings,Offensive Coordinator,9,0.597,TRUE,0.43
+2021,Tim Kelly,Houston Texans,Offensive Coordinator,10,0.575,FALSE,0.055
+2021,Greg Roman,Baltimore Ravens,Offensive Coordinator,11,0.568,FALSE,0.563
+2021,Greg Olson,Las Vegas Raiders,Offensive Coordinator,12,0.545,FALSE,0.551
+2021,Marcus Brady,Indianapolis Colts,Offensive Coordinator,13,0.543,FALSE,0.638
+2021,Kevin O'Connell,Los Angeles Rams,Offensive Coordinator,14,0.485,FALSE,0.828
+2021,Eric Studesville,Miami Dolphins,Offensive Coordinator,15,0.48,FALSE,0.255
+2021,Kellen Moore,Dallas Cowboys,Offensive Coordinator,16,0.463,FALSE,0.811
+2021,George Godsey,Miami Dolphins,Offensive Coordinator,17,0.455,FALSE,0.255
+2021,Dave Ragone,Atlanta Falcons,Offensive Coordinator,18,0.447,FALSE,0.326
+2021,Josh McDaniels,New England Patriots,Offensive Coordinator,19,0.445,FALSE,0.832
+2021,Joe Brady,Carolina Panthers,Offensive Coordinator,20,0.436,FALSE,0.118
+2021,Mike McDaniel,San Francisco 49ers,Offensive Coordinator,21,0.421,FALSE,0.622
+2021,Matt Canada,Pittsburgh Steelers,Offensive Coordinator,22,0.408,FALSE,0.1
+2021,Joe Lombardi,Los Angeles Chargers,Offensive Coordinator,23,0.399,FALSE,0.828
+2021,Anthony Lynn,Detroit Lions,Offensive Coordinator,24,0.366,FALSE,0.242
+2021,Jason Garrett,New York Giants,Offensive Coordinator,25,0.333,FALSE,0.031
+2021,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,26,0.285,FALSE,0.471
+2021,Bill Lazor,Chicago Bears,Offensive Coordinator,27,0.277,FALSE,0.189
+2021,Shane Steichen,Philadelphia Eagles,Offensive Coordinator,28,0.272,FALSE,0.693
+2021,Scott Turner,Washington Commanders,Offensive Coordinator,29,0.249,FALSE,0.511
+2021,Darrell Bevell,Jacksonville Jaguars,Offensive Coordinator,30,0.221,FALSE,0.222
+2021,Mike LaFleur,New York Jets,Offensive Coordinator,31,0.163,FALSE,0.257
+2021,Pat Shurmur,Denver Broncos,Offensive Coordinator,32,0.146,FALSE,0.349
+2021,Keith Butler,Pittsburgh Steelers,Defensive Coordinator,1,0.848,TRUE,0.749
+2021,Raheem Morris,Los Angeles Rams,Defensive Coordinator,2,0.808,TRUE,0.876
+2021,Dennis Allen,New Orleans Saints,Defensive Coordinator,3,0.756,FALSE,0.976
+2021,Don Martindale,Baltimore Ravens,Defensive Coordinator,4,0.755,TRUE,0.321
+2021,Todd Bowles,Tampa Bay Buccaneers,Defensive Coordinator,5,0.751,TRUE,0.501
+2021,Ed Donatell,Denver Broncos,Defensive Coordinator,6,0.644,TRUE,0.49
+2021,Jack Del Rio,Washington Commanders,Defensive Coordinator,7,0.635,FALSE,0.244
+2021,Sean Desai,Chicago Bears,Defensive Coordinator,8,0.616,FALSE,0.317
+2021,DeMeco Ryans,San Francisco 49ers,Defensive Coordinator,9,0.596,TRUE,0.879
+2021,Joe Barry,Green Bay Packers,Defensive Coordinator,10,0.593,FALSE,0.352
+2021,Ken Norton Jr.,Seattle Seahawks,Defensive Coordinator,11,0.577,FALSE,0.155
+2021,Renaldo Hill,Los Angeles Chargers,Defensive Coordinator,12,0.573,FALSE,0.082
+2021,Jonathan Gannon,Philadelphia Eagles,Defensive Coordinator,13,0.532,FALSE,0.103
+2021,Leslie Frazier,Buffalo Bills,Defensive Coordinator,14,0.527,FALSE,0.973
+2021,Matt Eberflus,Indianapolis Colts,Defensive Coordinator,15,0.527,FALSE,0.373
+2021,Josh Boyer,Miami Dolphins,Defensive Coordinator,16,0.52,FALSE,0.791
+2021,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,17,0.489,FALSE,0.176
+2021,Vance Joseph,Arizona Cardinals,Defensive Coordinator,18,0.442,FALSE,0.684
+2021,Joe Woods,Cleveland Browns,Defensive Coordinator,19,0.406,FALSE,0.801
+2021,Gus Bradley,Las Vegas Raiders,Defensive Coordinator,20,0.38,FALSE,0.415
+2021,Phil Snow,Carolina Panthers,Defensive Coordinator,21,0.368,FALSE,0.784
+2021,Andre Patterson,Minnesota Vikings,Defensive Coordinator,22,0.341,FALSE,0.364
+2021,Adam Zimmer,Minnesota Vikings,Defensive Coordinator,23,0.331,FALSE,0.364
+2021,Patrick Graham,New York Giants,Defensive Coordinator,24,0.325,FALSE,0.328
+2021,Dan Quinn,Dallas Cowboys,Defensive Coordinator,25,0.323,FALSE,0.881
+2021,Shane Bowen,Tennessee Titans,Defensive Coordinator,26,0.313,FALSE,0.698
+2021,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,27,0.286,FALSE,0.623
+2021,Joe Cullen,Jacksonville Jaguars,Defensive Coordinator,28,0.246,FALSE,0.04
+2021,Aaron Glenn,Detroit Lions,Defensive Coordinator,29,0.158,FALSE,0.039
+2022,Sean McDermott,Buffalo Bills,Head Coach,1,0.847,TRUE,0.983
+2022,Sean McVay,Los Angeles Rams,Head Coach,2,0.787,TRUE,0.163
+2022,Andy Reid,Kansas City Chiefs,Head Coach,3,0.778,TRUE,0.93
+2022,Todd Bowles,Tampa Bay Buccaneers,Head Coach,4,0.77,FALSE,0.276
+2022,Zac Taylor,Cincinnati Bengals,Head Coach,5,0.738,TRUE,0.881
+2022,Mike McCarthy,Dallas Cowboys,Head Coach,6,0.713,FALSE,0.927
+2022,Kyle Shanahan,San Francisco 49ers,Head Coach,7,0.71,TRUE,0.979
+2022,Matt LaFleur,Green Bay Packers,Head Coach,8,0.705,TRUE,0.474
+2022,Bill Belichick,New England Patriots,Head Coach,9,0.683,FALSE,0.56
+2022,Kliff Kingsbury,Arizona Cardinals,Head Coach,10,0.644,FALSE,0.086
+2022,Mike Vrabel,Tennessee Titans,Head Coach,11,0.634,FALSE,0.215
+2022,Brandon Staley,Los Angeles Chargers,Head Coach,12,0.556,FALSE,0.513
+2022,Josh McDaniels,Las Vegas Raiders,Head Coach,13,0.547,FALSE,0.37
+2022,Kevin Stefanski,Cleveland Browns,Head Coach,14,0.521,FALSE,0.384
+2022,Nathaniel Hackett,Denver Broncos,Head Coach,15,0.494,FALSE,0.178
+2022,Nick Sirianni,Philadelphia Eagles,Head Coach,16,0.491,FALSE,0.94
+2022,John Harbaugh,Baltimore Ravens,Head Coach,17,0.48,FALSE,0.644
+2022,Dennis Allen,New Orleans Saints,Head Coach,18,0.471,FALSE,0.407
+2022,Mike McDaniel,Miami Dolphins,Head Coach,19,0.466,FALSE,0.469
+2022,Kevin O'Connell,Minnesota Vikings,Head Coach,20,0.445,FALSE,0.464
+2022,Mike Tomlin,Pittsburgh Steelers,Head Coach,21,0.352,FALSE,0.304
+2022,Pete Carroll,Seattle Seahawks,Head Coach,22,0.352,FALSE,0.508
 2022,Ron Rivera,Washington Commanders,Head Coach,23,0.33,FALSE,0.375
-2022,Dan Campbell,Detroit Lions,Head Coach,24,0.319,FALSE,0.603
-2022,Matt Eberflus,Chicago Bears,Head Coach,25,0.301,FALSE,0.044
-2022,Arthur Smith,Atlanta Falcons,Head Coach,26,0.261,FALSE,0.38
-2022,Brian Daboll,New York Giants,Head Coach,27,0.26,FALSE,0.45
-2022,Lovie Smith,Houston Texans,Head Coach,28,0.19,FALSE,0.051
-2022,Robert Saleh,New York Jets,Head Coach,29,0.174,FALSE,0.384
-2022,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.882,TRUE,0.997
-2022,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,2,0.837,FALSE,0.357
-2022,Adam Stenavich,Green Bay Packers,Offensive Coordinator,3,0.803,TRUE,0.463
-2022,Ken Dorsey,Buffalo Bills,Offensive Coordinator,4,0.733,FALSE,0.936
-2022,Joe Lombardi,Los Angeles Chargers,Offensive Coordinator,5,0.723,FALSE,0.555
-2022,Kellen Moore,Dallas Cowboys,Offensive Coordinator,6,0.709,FALSE,0.749
-2022,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,7,0.625,FALSE,0.878
-2022,Wes Phillips,Minnesota Vikings,Offensive Coordinator,8,0.599,TRUE,0.538
-2022,Todd Downing,Tennessee Titans,Offensive Coordinator,9,0.578,FALSE,0.333
-2022,Mick Lombardi,Las Vegas Raiders,Offensive Coordinator,10,0.562,FALSE,0.542
-2022,Shane Waldron,Seattle Seahawks,Offensive Coordinator,11,0.558,FALSE,0.548
-2022,Greg Roman,Baltimore Ravens,Offensive Coordinator,12,0.536,FALSE,0.69
-2022,Frank Reich,Indianapolis Colts,Offensive Coordinator,13,0.521,FALSE,0.076
-2022,Shane Steichen,Philadelphia Eagles,Offensive Coordinator,14,0.517,FALSE,0.797
-2022,Parks Frazier,Indianapolis Colts,Offensive Coordinator,15,0.499,FALSE,0.076
-2022,Frank Smith,Miami Dolphins,Offensive Coordinator,16,0.446,FALSE,0.476
-2022,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,17,0.433,FALSE,0.571
-2022,Scott Turner,Washington Commanders,Offensive Coordinator,18,0.403,FALSE,0.165
-2022,Dave Ragone,Atlanta Falcons,Offensive Coordinator,19,0.384,FALSE,0.698
-2022,Justin Outten,Denver Broncos,Offensive Coordinator,20,0.36,FALSE,0.215
-2022,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,21,0.294,FALSE,0.351
-2022,Luke Getsy,Chicago Bears,Offensive Coordinator,22,0.279,FALSE,0.265
-2022,Ben Johnson,Detroit Lions,Offensive Coordinator,23,0.278,FALSE,0.623
-2022,Mike LaFleur,New York Jets,Offensive Coordinator,24,0.237,FALSE,0.082
-2022,Mike Kafka,New York Giants,Offensive Coordinator,25,0.219,FALSE,0.63
-2022,Matt Canada,Pittsburgh Steelers,Offensive Coordinator,26,0.171,FALSE,0.771
-2022,Pep Hamilton,Houston Texans,Offensive Coordinator,27,0.158,FALSE,0.024
-2022,Leslie Frazier,Buffalo Bills,Defensive Coordinator,1,0.79,TRUE,0.583
-2022,Raheem Morris,Los Angeles Rams,Defensive Coordinator,2,0.738,TRUE,0.358
-2022,Dan Quinn,Dallas Cowboys,Defensive Coordinator,3,0.728,FALSE,0.871
-2022,Ryan Nielsen,New Orleans Saints,Defensive Coordinator,4,0.698,TRUE,0.886
-2022,Kris Richard,New Orleans Saints,Defensive Coordinator,5,0.683,TRUE,0.886
-2022,Vance Joseph,Arizona Cardinals,Defensive Coordinator,6,0.641,FALSE,0.191
-2022,DeMeco Ryans,San Francisco 49ers,Defensive Coordinator,7,0.638,TRUE,0.889
-2022,Joe Woods,Cleveland Browns,Defensive Coordinator,8,0.616,TRUE,0.359
-2022,Josh Boyer,Miami Dolphins,Defensive Coordinator,9,0.595,TRUE,0.534
-2022,Shane Bowen,Tennessee Titans,Defensive Coordinator,10,0.584,FALSE,0.515
-2022,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,11,0.566,FALSE,0.962
-2022,Ejiro Evero,Denver Broncos,Defensive Coordinator,12,0.539,FALSE,0.465
-2022,Joe Barry,Green Bay Packers,Defensive Coordinator,13,0.538,FALSE,0.387
-2022,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,14,0.513,FALSE,0.63
-2022,Ed Donatell,Minnesota Vikings,Defensive Coordinator,15,0.512,FALSE,0.328
-2022,Gus Bradley,Indianapolis Colts,Defensive Coordinator,16,0.51,FALSE,0.476
-2022,Al Holcomb,Carolina Panthers,Defensive Coordinator,17,0.497,FALSE,0.626
-2022,Alan Williams,Chicago Bears,Defensive Coordinator,18,0.475,FALSE,0.015
-2022,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,19,0.44,FALSE,0.057
-2022,Renaldo Hill,Los Angeles Chargers,Defensive Coordinator,20,0.402,FALSE,0.413
-2022,Jonathan Gannon,Philadelphia Eagles,Defensive Coordinator,21,0.386,FALSE,0.942
-2022,Clint Hurtt,Seattle Seahawks,Defensive Coordinator,22,0.384,FALSE,0.333
-2022,Don Martindale,New York Giants,Defensive Coordinator,23,0.361,FALSE,0.182
-2022,Jack Del Rio,Washington Commanders,Defensive Coordinator,24,0.336,FALSE,0.839
-2022,Aaron Glenn,Detroit Lions,Defensive Coordinator,25,0.295,FALSE,0.163
-2022,Mike Caldwell,Jacksonville Jaguars,Defensive Coordinator,26,0.288,FALSE,0.441
-2022,Dean Pees,Atlanta Falcons,Defensive Coordinator,27,0.198,FALSE,0.033
-2022,Jeff Ulbrich,New York Jets,Defensive Coordinator,28,0.147,FALSE,0.749
-2023,Andy Reid,Kansas City Chiefs,Head Coach,1,0.919,TRUE,0.771
-2023,Zac Taylor,Cincinnati Bengals,Head Coach,2,0.872,TRUE,0.422
-2023,Sean McDermott,Buffalo Bills,Head Coach,3,0.809,TRUE,0.914
-2023,Nick Sirianni,Philadelphia Eagles,Head Coach,4,0.795,TRUE,0.513
-2023,Kyle Shanahan,San Francisco 49ers,Head Coach,5,0.75,TRUE,0.971
-2023,Doug Pederson,Jacksonville Jaguars,Head Coach,6,0.661,TRUE,0.517
-2023,Mike McCarthy,Dallas Cowboys,Head Coach,7,0.638,FALSE,0.971
-2023,Brandon Staley,Los Angeles Chargers,Head Coach,8,0.606,TRUE,0.297
-2023,John Harbaugh,Baltimore Ravens,Head Coach,9,0.575,TRUE,0.977
-2023,Kevin O'Connell,Minnesota Vikings,Head Coach,10,0.548,FALSE,0.422
-2023,Todd Bowles,Tampa Bay Buccaneers,Head Coach,11,0.544,FALSE,0.583
-2023,Pete Carroll,Seattle Seahawks,Head Coach,12,0.541,FALSE,0.347
-2023,Mike McDaniel,Miami Dolphins,Head Coach,13,0.535,FALSE,0.846
-2023,Brian Daboll,New York Giants,Head Coach,14,0.488,FALSE,0.079
-2023,Dennis Allen,New Orleans Saints,Head Coach,15,0.486,FALSE,0.765
-2023,Dan Campbell,Detroit Lions,Head Coach,16,0.464,FALSE,0.737
-2023,Mike Tomlin,Pittsburgh Steelers,Head Coach,17,0.46,FALSE,0.415
-2023,Kevin Stefanski,Cleveland Browns,Head Coach,18,0.44,FALSE,0.625
-2023,Matt LaFleur,Green Bay Packers,Head Coach,19,0.403,FALSE,0.621
-2023,Bill Belichick,New England Patriots,Head Coach,20,0.401,FALSE,0.096
-2023,Josh McDaniels,Las Vegas Raiders,Head Coach,21,0.401,FALSE,0.497
-2023,Mike Vrabel,Tennessee Titans,Head Coach,22,0.37,FALSE,0.264
-2023,Ron Rivera,Washington Commanders,Head Coach,23,0.369,FALSE,0.03
-2023,Robert Saleh,New York Jets,Head Coach,24,0.344,FALSE,0.19
-2023,Shane Steichen,Indianapolis Colts,Head Coach,25,0.342,FALSE,0.419
-2023,Arthur Smith,Atlanta Falcons,Head Coach,26,0.329,FALSE,0.297
-2023,Frank Reich,Carolina Panthers,Head Coach,27,0.32,FALSE,0.036
-2023,Sean McVay,Los Angeles Rams,Head Coach,28,0.293,FALSE,0.598
-2023,Jonathan Gannon,Arizona Cardinals,Head Coach,29,0.261,FALSE,0.105
-2023,DeMeco Ryans,Houston Texans,Head Coach,30,0.233,FALSE,0.587
-2023,Matt Eberflus,Chicago Bears,Head Coach,31,0.216,FALSE,0.419
-2023,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,1,0.935,FALSE,0.886
-2023,Ken Dorsey,Buffalo Bills,Offensive Coordinator,2,0.84,FALSE,0.962
-2023,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,3,0.814,FALSE,0.812
-2023,Brian Johnson,Philadelphia Eagles,Offensive Coordinator,4,0.728,FALSE,0.795
-2023,Kellen Moore,Los Angeles Chargers,Offensive Coordinator,5,0.603,FALSE,0.549
-2023,Matt Canada,Pittsburgh Steelers,Offensive Coordinator,6,0.601,FALSE,0.453
-2023,Wes Phillips,Minnesota Vikings,Offensive Coordinator,7,0.6,FALSE,0.606
-2023,Press Taylor,Jacksonville Jaguars,Offensive Coordinator,8,0.577,TRUE,0.493
-2023,Ben Johnson,Detroit Lions,Offensive Coordinator,9,0.569,TRUE,0.859
-2023,Shane Waldron,Seattle Seahawks,Offensive Coordinator,10,0.562,FALSE,0.863
-2023,Mike Kafka,New York Giants,Offensive Coordinator,11,0.553,FALSE,0.04
-2023,Dave Canales,Tampa Bay Buccaneers,Offensive Coordinator,12,0.541,FALSE,0.502
-2023,Adam Stenavich,Green Bay Packers,Offensive Coordinator,13,0.521,FALSE,0.905
-2023,Frank Smith,Miami Dolphins,Offensive Coordinator,14,0.508,FALSE,0.771
-2023,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,15,0.5,FALSE,0.099
-2023,Dave Ragone,Atlanta Falcons,Offensive Coordinator,16,0.491,FALSE,0.432
-2023,Mick Lombardi,Las Vegas Raiders,Offensive Coordinator,17,0.49,FALSE,0.235
-2023,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,18,0.446,FALSE,0.408
-2023,Tim Kelly,Tennessee Titans,Offensive Coordinator,19,0.354,FALSE,0.477
-2023,Joe Lombardi,Denver Broncos,Offensive Coordinator,20,0.315,FALSE,0.287
-2023,Eric Bieniemy,Washington Commanders,Offensive Coordinator,21,0.309,FALSE,0.285
-2023,Luke Getsy,Chicago Bears,Offensive Coordinator,22,0.276,FALSE,0.26
-2023,Mike LaFleur,Los Angeles Rams,Offensive Coordinator,23,0.259,FALSE,0.828
-2023,Drew Petzing,Arizona Cardinals,Offensive Coordinator,24,0.246,FALSE,0.229
-2023,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,25,0.23,FALSE,0.648
-2023,Thomas Brown,Carolina Panthers,Offensive Coordinator,26,0.212,FALSE,0.04
-2023,Nathaniel Hackett,New York Jets,Offensive Coordinator,27,0.212,FALSE,0.012
-2023,Bobby Slowik,Houston Texans,Offensive Coordinator,28,0.182,FALSE,0.597
-2023,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,1,0.758,TRUE,0.3
-2023,Dan Quinn,Dallas Cowboys,Defensive Coordinator,2,0.677,TRUE,0.622
-2023,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,3,0.637,FALSE,0.865
-2023,Joe Woods,New Orleans Saints,Defensive Coordinator,4,0.623,TRUE,0.792
-2023,Mike Macdonald,Baltimore Ravens,Defensive Coordinator,5,0.532,TRUE,0.976
-2023,Jeff Ulbrich,New York Jets,Defensive Coordinator,6,0.529,FALSE,0.965
-2023,Derrick Ansley,Los Angeles Chargers,Defensive Coordinator,7,0.501,FALSE,0.182
-2023,Ejiro Evero,Carolina Panthers,Defensive Coordinator,8,0.493,TRUE,0.315
-2023,Mike Caldwell,Jacksonville Jaguars,Defensive Coordinator,9,0.488,TRUE,0.807
-2023,Joe Barry,Green Bay Packers,Defensive Coordinator,10,0.466,FALSE,0.239
-2023,Vance Joseph,Denver Broncos,Defensive Coordinator,11,0.436,FALSE,0.349
-2023,Shane Bowen,Tennessee Titans,Defensive Coordinator,12,0.431,FALSE,0.119
-2023,Clint Hurtt,Seattle Seahawks,Defensive Coordinator,13,0.427,FALSE,0.034
-2023,Teryl Austin,Pittsburgh Steelers,Defensive Coordinator,14,0.42,FALSE,0.837
-2023,Gus Bradley,Indianapolis Colts,Defensive Coordinator,15,0.397,FALSE,0.134
-2023,Raheem Morris,Los Angeles Rams,Defensive Coordinator,16,0.384,FALSE,0.414
-2023,Aaron Glenn,Detroit Lions,Defensive Coordinator,17,0.367,FALSE,0.596
-2023,Don Martindale,New York Giants,Defensive Coordinator,18,0.333,FALSE,0.717
-2023,Ryan Nielsen,Atlanta Falcons,Defensive Coordinator,19,0.319,FALSE,0.307
-2023,Nick Rallis,Arizona Cardinals,Defensive Coordinator,20,0.307,FALSE,0.071
-2023,Matt Burke,Houston Texans,Defensive Coordinator,21,0.286,FALSE,0.445
-2023,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,22,0.279,FALSE,0.616
-2023,Alan Williams,Chicago Bears,Defensive Coordinator,23,0.152,FALSE,0.684
-2024,Kyle Shanahan,San Francisco 49ers,Head Coach,1,0.841,TRUE,0.349
-2024,Andy Reid,Kansas City Chiefs,Head Coach,2,0.831,TRUE,0.71
-2024,John Harbaugh,Baltimore Ravens,Head Coach,3,0.824,TRUE,0.923
-2024,Sean McDermott,Buffalo Bills,Head Coach,4,0.751,TRUE,0.923
-2024,Dan Campbell,Detroit Lions,Head Coach,5,0.747,FALSE,0.977
-2024,Mike McCarthy,Dallas Cowboys,Head Coach,6,0.662,FALSE,0.154
-2024,Matt LaFleur,Green Bay Packers,Head Coach,7,0.639,TRUE,0.867
-2024,Sean McVay,Los Angeles Rams,Head Coach,8,0.612,TRUE,0.444
-2024,Mike McDaniel,Miami Dolphins,Head Coach,9,0.601,FALSE,0.444
-2024,Nick Sirianni,Philadelphia Eagles,Head Coach,10,0.6,TRUE,0.927
-2024,DeMeco Ryans,Houston Texans,Head Coach,11,0.584,FALSE,0.512
-2024,Todd Bowles,Tampa Bay Buccaneers,Head Coach,12,0.561,FALSE,0.858
-2024,Kevin Stefanski,Cleveland Browns,Head Coach,13,0.553,FALSE,0.061
-2024,Zac Taylor,Cincinnati Bengals,Head Coach,14,0.545,FALSE,0.643
-2024,Dennis Allen,New Orleans Saints,Head Coach,15,0.502,FALSE,0.307
-2024,Mike Tomlin,Pittsburgh Steelers,Head Coach,16,0.502,FALSE,0.626
-2024,Doug Pederson,Jacksonville Jaguars,Head Coach,17,0.466,FALSE,0.16
-2024,Mike Macdonald,Seattle Seahawks,Head Coach,18,0.44,FALSE,0.536
-2024,Matt Eberflus,Chicago Bears,Head Coach,19,0.433,FALSE,0.307
-2024,Kevin O'Connell,Minnesota Vikings,Head Coach,20,0.42,FALSE,0.821
-2024,Sean Payton,Denver Broncos,Head Coach,21,0.391,FALSE,0.852
-2024,Antonio Pierce,Las Vegas Raiders,Head Coach,22,0.387,FALSE,0.139
-2024,Shane Steichen,Indianapolis Colts,Head Coach,23,0.349,FALSE,0.339
-2024,Raheem Morris,Atlanta Falcons,Head Coach,24,0.34,FALSE,0.392
-2024,Robert Saleh,New York Jets,Head Coach,25,0.331,FALSE,0.288
-2024,Brian Callahan,Tennessee Titans,Head Coach,26,0.327,FALSE,0.097
-2024,Brian Daboll,New York Giants,Head Coach,27,0.309,FALSE,0.109
-2024,Jerod Mayo,New England Patriots,Head Coach,28,0.263,FALSE,0.134
-2024,Jonathan Gannon,Arizona Cardinals,Head Coach,29,0.262,FALSE,0.585
-2024,Dan Quinn,Washington Commanders,Head Coach,30,0.218,FALSE,0.807
-2024,Dave Canales,Carolina Panthers,Head Coach,31,0.181,FALSE,0.046
-2024,Joe Brady,Buffalo Bills,Offensive Coordinator,1,0.808,FALSE,0.924
-2024,Ben Johnson,Detroit Lions,Offensive Coordinator,2,0.765,TRUE,0.901
-2024,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,3,0.76,FALSE,0.923
-2024,Todd Monken,Baltimore Ravens,Offensive Coordinator,4,0.729,FALSE,0.926
-2024,Brian Schottenheimer,Dallas Cowboys,Offensive Coordinator,5,0.711,TRUE,0.297
-2024,Adam Stenavich,Green Bay Packers,Offensive Coordinator,6,0.709,TRUE,0.73
-2024,Frank Smith,Miami Dolphins,Offensive Coordinator,7,0.7,TRUE,0.424
-2024,Mike LaFleur,Los Angeles Rams,Offensive Coordinator,8,0.67,TRUE,0.871
-2024,Kellen Moore,Philadelphia Eagles,Offensive Coordinator,9,0.651,FALSE,0.675
-2024,Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,10,0.602,FALSE,0.969
-2024,Bobby Slowik,Houston Texans,Offensive Coordinator,11,0.597,FALSE,0.435
-2024,Klint Kubiak,New Orleans Saints,Offensive Coordinator,12,0.521,FALSE,0.202
-2024,Press Taylor,Jacksonville Jaguars,Offensive Coordinator,13,0.517,FALSE,0.443
-2024,Wes Phillips,Minnesota Vikings,Offensive Coordinator,14,0.477,FALSE,0.652
-2024,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,15,0.466,FALSE,0.338
-2024,Nick Holz,Tennessee Titans,Offensive Coordinator,16,0.413,FALSE,0.123
-2024,Arthur Smith,Pittsburgh Steelers,Offensive Coordinator,17,0.399,FALSE,0.327
-2024,Luke Getsy,Las Vegas Raiders,Offensive Coordinator,18,0.391,FALSE,0.183
-2024,Joe Lombardi,Denver Broncos,Offensive Coordinator,19,0.384,FALSE,0.41
-2024,Scott Turner,Las Vegas Raiders,Offensive Coordinator,20,0.371,FALSE,0.183
-2024,Chris Beatty,Chicago Bears,Offensive Coordinator,21,0.354,FALSE,0.139
-2024,Zac Robinson,Atlanta Falcons,Offensive Coordinator,22,0.353,FALSE,0.911
-2024,Shane Waldron,Chicago Bears,Offensive Coordinator,23,0.349,FALSE,0.139
-2024,Ken Dorsey,Cleveland Browns,Offensive Coordinator,24,0.343,FALSE,0.021
-2024,Drew Petzing,Arizona Cardinals,Offensive Coordinator,25,0.285,FALSE,0.709
-2024,Mike Kafka,New York Giants,Offensive Coordinator,26,0.192,FALSE,0.199
-2024,Alex Van Pelt,New England Patriots,Offensive Coordinator,27,0.178,FALSE,0.263
-2024,Nathaniel Hackett,New York Jets,Offensive Coordinator,28,0.146,FALSE,0.617
-2024,Brad Idzik,Carolina Panthers,Offensive Coordinator,29,0.143,FALSE,0.263
-2024,Zach Orr,Baltimore Ravens,Defensive Coordinator,1,0.8,TRUE,0.832
-2024,Nick Sorensen,San Francisco 49ers,Defensive Coordinator,2,0.751,FALSE,0.489
-2024,Jim Schwartz,Cleveland Browns,Defensive Coordinator,3,0.719,TRUE,0.643
-2024,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,4,0.665,TRUE,0.43
-2024,Joe Woods,New Orleans Saints,Defensive Coordinator,5,0.604,FALSE,0.378
-2024,Ryan Nielsen,Jacksonville Jaguars,Defensive Coordinator,6,0.591,TRUE,0.025
-2024,Aaron Glenn,Detroit Lions,Defensive Coordinator,7,0.573,FALSE,0.804
-2024,Teryl Austin,Pittsburgh Steelers,Defensive Coordinator,8,0.542,FALSE,0.505
-2024,Bobby Babich,Buffalo Bills,Defensive Coordinator,9,0.534,TRUE,0.51
-2024,Anthony Weaver,Miami Dolphins,Defensive Coordinator,10,0.529,FALSE,0.521
-2024,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,11,0.507,FALSE,0.448
-2024,Brian Flores,Minnesota Vikings,Defensive Coordinator,12,0.495,FALSE,0.934
-2024,Eric Washington,Chicago Bears,Defensive Coordinator,13,0.484,FALSE,0.608
-2024,Matt Burke,Houston Texans,Defensive Coordinator,14,0.467,FALSE,0.905
-2024,DeMarcus Covington,New England Patriots,Defensive Coordinator,15,0.441,FALSE,0.195
-2024,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,16,0.423,FALSE,0.041
-2024,Shane Bowen,New York Giants,Defensive Coordinator,17,0.423,FALSE,0.254
-2024,Vance Joseph,Denver Broncos,Defensive Coordinator,18,0.417,FALSE,0.926
-2024,Vic Fangio,Philadelphia Eagles,Defensive Coordinator,19,0.39,FALSE,0.985
-2024,Ejiro Evero,Carolina Panthers,Defensive Coordinator,20,0.359,FALSE,0.075
-2024,Gus Bradley,Indianapolis Colts,Defensive Coordinator,21,0.349,FALSE,0.242
-2024,Dennard Wilson,Tennessee Titans,Defensive Coordinator,22,0.344,FALSE,0.467
-2024,Aden Durde,Seattle Seahawks,Defensive Coordinator,23,0.304,FALSE,0.572
-2024,Nick Rallis,Arizona Cardinals,Defensive Coordinator,24,0.248,FALSE,0.311
-2024,Joe Whitt Jr.,Washington Commanders,Defensive Coordinator,25,0.245,FALSE,0.281
-2025,John Harbaugh,Baltimore Ravens,Head Coach,1,0.817,TRUE,0.601
-2025,Nick Sirianni,Philadelphia Eagles,Head Coach,2,0.787,TRUE,0.705
-2025,Dan Campbell,Detroit Lions,Head Coach,3,0.775,TRUE,0.752
-2025,Sean McDermott,Buffalo Bills,Head Coach,4,0.748,TRUE,0.878
-2025,Andy Reid,Kansas City Chiefs,Head Coach,5,0.732,TRUE,0.632
-2025,Kevin O'Connell,Minnesota Vikings,Head Coach,6,0.695,FALSE,0.541
-2025,Dan Quinn,Washington Commanders,Head Coach,7,0.661,FALSE,0.167
-2025,Jim Harbaugh,Los Angeles Chargers,Head Coach,8,0.651,FALSE,0.609
-2025,Todd Bowles,Tampa Bay Buccaneers,Head Coach,9,0.646,FALSE,0.374
-2025,DeMeco Ryans,Houston Texans,Head Coach,10,0.635,TRUE,0.863
-2025,Sean McVay,Los Angeles Rams,Head Coach,11,0.621,FALSE,0.958
-2025,Matt LaFleur,Green Bay Packers,Head Coach,12,0.61,FALSE,0.62
-2025,Sean Payton,Denver Broncos,Head Coach,13,0.576,FALSE,0.816
-2025,Zac Taylor,Cincinnati Bengals,Head Coach,14,0.533,FALSE,0.213
-2025,Jonathan Gannon,Arizona Cardinals,Head Coach,15,0.53,FALSE,0.088
-2025,Mike Macdonald,Seattle Seahawks,Head Coach,16,0.496,FALSE,0.973
-2025,Mike Tomlin,Pittsburgh Steelers,Head Coach,17,0.483,FALSE,0.537
-2025,Raheem Morris,Atlanta Falcons,Head Coach,18,0.458,FALSE,0.311
-2025,Aaron Glenn,New York Jets,Head Coach,19,0.457,FALSE,0.02
-2025,Kyle Shanahan,San Francisco 49ers,Head Coach,20,0.456,FALSE,0.745
-2025,Mike McDaniel,Miami Dolphins,Head Coach,21,0.388,FALSE,0.216
-2025,Shane Steichen,Indianapolis Colts,Head Coach,22,0.35,FALSE,0.705
-2025,Kellen Moore,New Orleans Saints,Head Coach,23,0.349,FALSE,0.216
-2025,Ben Johnson,Chicago Bears,Head Coach,24,0.341,FALSE,0.601
-2025,Brian Schottenheimer,Dallas Cowboys,Head Coach,25,0.328,FALSE,0.341
-2025,Liam Coen,Jacksonville Jaguars,Head Coach,26,0.304,FALSE,0.917
-2025,Dave Canales,Carolina Panthers,Head Coach,27,0.262,FALSE,0.241
-2025,Brian Daboll,New York Giants,Head Coach,28,0.251,FALSE,0.277
-2025,Brian Callahan,Tennessee Titans,Head Coach,29,0.242,FALSE,0.025
-2025,Kevin Stefanski,Cleveland Browns,Head Coach,30,0.189,FALSE,0.155
-2025,Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,1,0.833,TRUE,0.612
-2025,Todd Monken,Baltimore Ravens,Offensive Coordinator,2,0.824,TRUE,0.668
-2025,John Morton,Detroit Lions,Offensive Coordinator,3,0.764,FALSE,0.563
-2025,Josh Grizzard,Tampa Bay Buccaneers,Offensive Coordinator,4,0.756,TRUE,0.751
-2025,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,5,0.75,FALSE,0.629
-2025,Joe Brady,Buffalo Bills,Offensive Coordinator,6,0.749,TRUE,0.908
-2025,Zac Robinson,Atlanta Falcons,Offensive Coordinator,7,0.694,FALSE,0.525
-2025,Kliff Kingsbury,Washington Commanders,Offensive Coordinator,8,0.683,TRUE,0.454
-2025,Mike LaFleur,Los Angeles Rams,Offensive Coordinator,9,0.635,TRUE,0.966
-2025,Wes Phillips,Minnesota Vikings,Offensive Coordinator,10,0.632,FALSE,0.124
-2025,Klint Kubiak,Seattle Seahawks,Offensive Coordinator,11,0.611,FALSE,0.634
-2025,Greg Roman,Los Angeles Chargers,Offensive Coordinator,12,0.61,FALSE,0.368
-2025,Kevin Patullo,Philadelphia Eagles,Offensive Coordinator,13,0.607,FALSE,0.423
-2025,Adam Stenavich,Green Bay Packers,Offensive Coordinator,14,0.594,FALSE,0.933
-2025,Drew Petzing,Arizona Cardinals,Offensive Coordinator,15,0.591,FALSE,0.347
-2025,Klay Kubiak,San Francisco 49ers,Offensive Coordinator,16,0.553,FALSE,0.868
-2025,Tanner Engstrand,New York Jets,Offensive Coordinator,17,0.529,FALSE,0.017
-2025,Nick Caley,Houston Texans,Offensive Coordinator,18,0.477,FALSE,0.416
-2025,Joe Lombardi,Denver Broncos,Offensive Coordinator,19,0.446,FALSE,0.595
-2025,Frank Smith,Miami Dolphins,Offensive Coordinator,20,0.437,FALSE,0.219
-2025,Arthur Smith,Pittsburgh Steelers,Offensive Coordinator,21,0.399,FALSE,0.555
-2025,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,22,0.333,FALSE,0.865
-2025,Doug Nussmeier,New Orleans Saints,Offensive Coordinator,23,0.264,FALSE,0.128
-2025,Klayton Adams,Dallas Cowboys,Offensive Coordinator,24,0.256,FALSE,0.802
-2025,Brad Idzik,Carolina Panthers,Offensive Coordinator,25,0.256,FALSE,0.377
-2025,Declan Doyle,Chicago Bears,Offensive Coordinator,26,0.253,FALSE,0.706
-2025,Tim Kelly,New York Giants,Offensive Coordinator,27,0.185,FALSE,0.41
-2025,Nick Holz,Tennessee Titans,Offensive Coordinator,28,0.166,FALSE,0.043
-2025,Tommy Rees,Cleveland Browns,Offensive Coordinator,29,0.134,FALSE,0.013
-2025,Vic Fangio,Philadelphia Eagles,Defensive Coordinator,1,0.809,TRUE,0.72
-2025,Kelvin Sheppard,Detroit Lions,Defensive Coordinator,2,0.724,FALSE,0.686
-2025,Zach Orr,Baltimore Ravens,Defensive Coordinator,3,0.705,FALSE,0.419
-2025,Brian Flores,Minnesota Vikings,Defensive Coordinator,4,0.69,TRUE,0.969
-2025,Vance Joseph,Denver Broncos,Defensive Coordinator,5,0.658,TRUE,0.729
-2025,Matt Burke,Houston Texans,Defensive Coordinator,6,0.644,FALSE,0.97
-2025,Jeff Hafley,Green Bay Packers,Defensive Coordinator,7,0.633,TRUE,0.238
-2025,Jesse Minter,Los Angeles Chargers,Defensive Coordinator,8,0.618,TRUE,0.713
-2025,Bobby Babich,Buffalo Bills,Defensive Coordinator,9,0.55,TRUE,0.325
-2025,Aden Durde,Seattle Seahawks,Defensive Coordinator,10,0.544,TRUE,0.986
-2025,Robert Saleh,San Francisco 49ers,Defensive Coordinator,11,0.527,FALSE,0.154
-2025,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,12,0.52,FALSE,0.247
-2025,Anthony Weaver,Miami Dolphins,Defensive Coordinator,13,0.5,FALSE,0.202
-2025,Dennis Allen,Chicago Bears,Defensive Coordinator,14,0.492,FALSE,0.225
-2025,Teryl Austin,Pittsburgh Steelers,Defensive Coordinator,15,0.483,FALSE,0.381
-2025,Nick Rallis,Arizona Cardinals,Defensive Coordinator,16,0.459,FALSE,0.288
-2025,Joe Whitt Jr.,Washington Commanders,Defensive Coordinator,17,0.458,FALSE,0.11
-2025,Matt Eberflus,Dallas Cowboys,Defensive Coordinator,18,0.449,FALSE,0.018
-2025,Jim Schwartz,Cleveland Browns,Defensive Coordinator,19,0.441,FALSE,0.73
-2025,Chris Shula,Los Angeles Rams,Defensive Coordinator,20,0.438,FALSE,0.706
-2025,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,21,0.4,FALSE,0.701
-2025,Dennard Wilson,Tennessee Titans,Defensive Coordinator,22,0.397,FALSE,0.328
-2025,Lou Anarumo,Indianapolis Colts,Defensive Coordinator,23,0.387,FALSE,0.213
-2025,Terrell Williams,New England Patriots,Defensive Coordinator,24,0.338,FALSE,0.635
-2025,Ejiro Evero,Carolina Panthers,Defensive Coordinator,25,0.26,FALSE,0.372
-2025,Anthony Campanile,Jacksonville Jaguars,Defensive Coordinator,26,0.256,FALSE,0.576
-2026,Mike Macdonald,Seattle Seahawks,Head Coach,1,0.856,TRUE,0.899
-2026,Sean McVay,Los Angeles Rams,Head Coach,2,0.851,TRUE,0.72
-2026,Mike Vrabel,New England Patriots,Head Coach,3,0.735,FALSE,0.387
-2026,Sean Payton,Denver Broncos,Head Coach,4,0.707,FALSE,0.649
-2026,Joe Brady,Buffalo Bills,Head Coach,5,0.696,TRUE,0.908
-2026,DeMeco Ryans,Houston Texans,Head Coach,6,0.694,TRUE,0.641
-2026,Liam Coen,Jacksonville Jaguars,Head Coach,7,0.667,FALSE,0.952
-2026,Kyle Shanahan,San Francisco 49ers,Head Coach,8,0.646,FALSE,0.937
-2026,Matt LaFleur,Green Bay Packers,Head Coach,9,0.64,FALSE,0.594
-2026,Ben Johnson,Chicago Bears,Head Coach,10,0.629,TRUE,0.84
-2026,Nick Sirianni,Philadelphia Eagles,Head Coach,11,0.627,FALSE,0.113
-2026,Dan Campbell,Detroit Lions,Head Coach,12,0.574,FALSE,0.84
-2026,Jim Harbaugh,Los Angeles Chargers,Head Coach,13,0.538,FALSE,0.099
-2026,Shane Steichen,Indianapolis Colts,Head Coach,14,0.527,FALSE,0.167
-2026,Andy Reid,Kansas City Chiefs,Head Coach,15,0.524,FALSE,0.891
-2026,Jesse Minter,Baltimore Ravens,Head Coach,16,0.468,FALSE,0.278
-2026,Dave Canales,Carolina Panthers,Head Coach,17,0.464,FALSE,0.682
-2026,Kevin O'Connell,Minnesota Vikings,Head Coach,18,0.452,FALSE,0.686
-2026,Kevin Stefanski,Atlanta Falcons,Head Coach,19,0.431,FALSE,0.113
-2026,Zac Taylor,Cincinnati Bengals,Head Coach,20,0.379,FALSE,0.812
-2026,Todd Bowles,Tampa Bay Buccaneers,Head Coach,21,0.374,FALSE,0.546
-2026,Mike LaFleur,Arizona Cardinals,Head Coach,22,0.372,FALSE,0.019
-2026,Brian Schottenheimer,Dallas Cowboys,Head Coach,23,0.357,FALSE,0.435
-2026,John Harbaugh,New York Giants,Head Coach,24,0.347,FALSE,0.409
-2026,Dan Quinn,Washington Commanders,Head Coach,25,0.328,FALSE,0.444
-2026,Kellen Moore,New Orleans Saints,Head Coach,26,0.321,FALSE,0.309
-2026,Jeff Hafley,Miami Dolphins,Head Coach,27,0.286,FALSE,0.034
-2026,Todd Monken,Cleveland Browns,Head Coach,28,0.259,FALSE,0.435
-2026,Klint Kubiak,Las Vegas Raiders,Head Coach,29,0.245,FALSE,0.229
-2026,Robert Saleh,Tennessee Titans,Head Coach,30,0.231,FALSE,0.111
-2026,Aaron Glenn,New York Jets,Head Coach,31,0.166,FALSE,0.533
-2026,Nathan Scheelhaase,Los Angeles Rams,Offensive Coordinator,1,0.899,FALSE,0.836
-2026,Adam Stenavich,Green Bay Packers,Offensive Coordinator,2,0.783,TRUE,0.578
-2026,Klay Kubiak,San Francisco 49ers,Offensive Coordinator,3,0.751,TRUE,0.959
-2026,Josh McDaniels,New England Patriots,Offensive Coordinator,4,0.718,TRUE,0.456
-2026,Brian Fleury,Seattle Seahawks,Offensive Coordinator,5,0.697,TRUE,0.538
-2026,Grant Udinski,Jacksonville Jaguars,Offensive Coordinator,6,0.68,FALSE,0.667
-2026,Klayton Adams,Dallas Cowboys,Offensive Coordinator,7,0.676,TRUE,0.939
-2026,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,8,0.662,TRUE,0.137
-2026,Drew Petzing,Detroit Lions,Offensive Coordinator,9,0.631,FALSE,0.917
-2026,Press Taylor,Chicago Bears,Offensive Coordinator,10,0.626,FALSE,0.79
-2026,Davis Webb,Denver Broncos,Offensive Coordinator,11,0.607,FALSE,0.59
-2026,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,12,0.606,FALSE,0.919
-2026,Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,13,0.559,FALSE,0.978
-2026,Sean Mannion,Philadelphia Eagles,Offensive Coordinator,14,0.521,FALSE,0.074
-2026,Declan Doyle,Baltimore Ravens,Offensive Coordinator,15,0.519,FALSE,0.503
-2026,Zac Robinson,Tampa Bay Buccaneers,Offensive Coordinator,16,0.516,FALSE,0.192
-2026,Nick Caley,Houston Texans,Offensive Coordinator,17,0.474,FALSE,0.627
-2026,Brian Angelichio,Pittsburgh Steelers,Offensive Coordinator,18,0.46,FALSE,0.168
-2026,Shane Day,Los Angeles Chargers,Offensive Coordinator,19,0.447,FALSE,0.097
-2026,Mike McDaniel,Los Angeles Chargers,Offensive Coordinator,20,0.438,FALSE,0.097
-2026,Tommy Rees,Atlanta Falcons,Offensive Coordinator,21,0.422,FALSE,0.089
-2026,Brad Idzik,Carolina Panthers,Offensive Coordinator,22,0.404,FALSE,0.649
-2026,David Blough,Washington Commanders,Offensive Coordinator,23,0.402,FALSE,0.539
-2026,Matt Nagy,New York Giants,Offensive Coordinator,24,0.351,FALSE,0.528
-2026,Bobby Slowik,Miami Dolphins,Offensive Coordinator,25,0.321,FALSE,0.066
-2026,Doug Nussmeier,New Orleans Saints,Offensive Coordinator,26,0.288,FALSE,0.494
-2026,Wes Phillips,Minnesota Vikings,Offensive Coordinator,27,0.277,FALSE,0.346
-2026,Brian Daboll,Tennessee Titans,Offensive Coordinator,28,0.145,FALSE,0.187
-2026,Andrew Janocko,Las Vegas Raiders,Offensive Coordinator,29,0.126,FALSE,0.42
-2026,Travis Switzer,Cleveland Browns,Offensive Coordinator,30,0.124,FALSE,0.392
-2026,Aden Durde,Seattle Seahawks,Defensive Coordinator,1,0.835,TRUE,0.901
-2026,Matt Burke,Houston Texans,Defensive Coordinator,2,0.742,TRUE,0.461
-2026,Brian Flores,Minnesota Vikings,Defensive Coordinator,3,0.709,TRUE,0.914
-2026,Chris Shula,Los Angeles Rams,Defensive Coordinator,4,0.683,FALSE,0.67
-2026,Zak Kuhr,New England Patriots,Defensive Coordinator,5,0.641,FALSE,0.742
-2026,Kelvin Sheppard,Detroit Lions,Defensive Coordinator,6,0.641,FALSE,0.245
-2026,Vance Joseph,Denver Broncos,Defensive Coordinator,7,0.622,TRUE,0.686
-2026,Vic Fangio,Philadelphia Eagles,Defensive Coordinator,8,0.606,TRUE,0.299
-2026,Anthony Campanile,Jacksonville Jaguars,Defensive Coordinator,9,0.582,FALSE,0.986
-2026,Brandon Staley,New Orleans Saints,Defensive Coordinator,10,0.507,TRUE,0.159
-2026,Jim Leonhard,Buffalo Bills,Defensive Coordinator,11,0.503,FALSE,0.21
-2026,Jeff Ulbrich,Atlanta Falcons,Defensive Coordinator,12,0.494,FALSE,0.687
-2026,Mike Rutenberg,Cleveland Browns,Defensive Coordinator,13,0.489,FALSE,0.599
-2026,Anthony Weaver,Baltimore Ravens,Defensive Coordinator,14,0.467,FALSE,0.33
-2026,Raheem Morris,San Francisco 49ers,Defensive Coordinator,15,0.465,FALSE,0.85
-2026,Dennis Allen,Chicago Bears,Defensive Coordinator,16,0.454,FALSE,0.901
-2026,Rob Leonard,Las Vegas Raiders,Defensive Coordinator,17,0.454,FALSE,0.021
-2026,Lou Anarumo,Indianapolis Colts,Defensive Coordinator,18,0.449,FALSE,0.535
-2026,Jonathan Gannon,Green Bay Packers,Defensive Coordinator,19,0.448,FALSE,0.648
-2026,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,20,0.446,FALSE,0.867
-2026,Patrick Graham,Pittsburgh Steelers,Defensive Coordinator,21,0.445,FALSE,0.813
-2026,Ejiro Evero,Carolina Panthers,Defensive Coordinator,22,0.409,FALSE,0.54
-2026,Todd Wash,Carolina Panthers,Defensive Coordinator,23,0.409,FALSE,0.54
-2026,Teryl Austin,Arizona Cardinals,Defensive Coordinator,24,0.387,FALSE,0.342
-2026,Nick Rallis,Arizona Cardinals,Defensive Coordinator,25,0.377,FALSE,0.342
-2026,Sean Duggan,Miami Dolphins,Defensive Coordinator,26,0.365,FALSE,0.224
-2026,Dennard Wilson,New York Giants,Defensive Coordinator,27,0.358,FALSE,0.374
-2026,Al Golden,Cincinnati Bengals,Defensive Coordinator,28,0.339,FALSE,0.23
-2026,Daronte Jones,Washington Commanders,Defensive Coordinator,29,0.322,FALSE,0.188
-2026,Christian Parker,Dallas Cowboys,Defensive Coordinator,30,0.282,FALSE,0.006
-2026,Brian Duker,New York Jets,Defensive Coordinator,31,0.271,FALSE,0.301
+2022,Dan Campbell,Detroit Lions,Head Coach,24,0.309,FALSE,0.603
+2022,Matt Eberflus,Chicago Bears,Head Coach,25,0.299,FALSE,0.044
+2022,Brian Daboll,New York Giants,Head Coach,26,0.261,FALSE,0.45
+2022,Arthur Smith,Atlanta Falcons,Head Coach,27,0.256,FALSE,0.38
+2022,Robert Saleh,New York Jets,Head Coach,28,0.183,FALSE,0.384
+2022,Lovie Smith,Houston Texans,Head Coach,29,0.159,FALSE,0.051
+2022,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,1,0.864,TRUE,0.99
+2022,Byron Leftwich,Tampa Bay Buccaneers,Offensive Coordinator,2,0.839,FALSE,0.426
+2022,Adam Stenavich,Green Bay Packers,Offensive Coordinator,3,0.771,TRUE,0.612
+2022,Ken Dorsey,Buffalo Bills,Offensive Coordinator,4,0.762,FALSE,0.917
+2022,Kellen Moore,Dallas Cowboys,Offensive Coordinator,5,0.719,FALSE,0.645
+2022,Joe Lombardi,Los Angeles Chargers,Offensive Coordinator,6,0.685,FALSE,0.49
+2022,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,7,0.595,FALSE,0.937
+2022,Shane Steichen,Philadelphia Eagles,Offensive Coordinator,8,0.594,TRUE,0.883
+2022,Todd Downing,Tennessee Titans,Offensive Coordinator,9,0.561,FALSE,0.248
+2022,Frank Reich,Indianapolis Colts,Offensive Coordinator,10,0.547,TRUE,0.091
+2022,Wes Phillips,Minnesota Vikings,Offensive Coordinator,11,0.545,FALSE,0.6
+2022,Mick Lombardi,Las Vegas Raiders,Offensive Coordinator,12,0.535,FALSE,0.519
+2022,Parks Frazier,Indianapolis Colts,Offensive Coordinator,13,0.521,FALSE,0.091
+2022,Greg Roman,Baltimore Ravens,Offensive Coordinator,14,0.51,FALSE,0.64
+2022,Shane Waldron,Seattle Seahawks,Offensive Coordinator,15,0.48,FALSE,0.488
+2022,Justin Outten,Denver Broncos,Offensive Coordinator,16,0.405,FALSE,0.1
+2022,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,17,0.404,FALSE,0.605
+2022,Frank Smith,Miami Dolphins,Offensive Coordinator,18,0.369,FALSE,0.54
+2022,Scott Turner,Washington Commanders,Offensive Coordinator,19,0.364,FALSE,0.184
+2022,Dave Ragone,Atlanta Falcons,Offensive Coordinator,20,0.356,FALSE,0.688
+2022,Luke Getsy,Chicago Bears,Offensive Coordinator,21,0.342,FALSE,0.185
+2022,Ben Johnson,Detroit Lions,Offensive Coordinator,22,0.316,FALSE,0.761
+2022,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,23,0.3,FALSE,0.436
+2022,Mike LaFleur,New York Jets,Offensive Coordinator,24,0.283,FALSE,0.063
+2022,Mike Kafka,New York Giants,Offensive Coordinator,25,0.231,FALSE,0.693
+2022,Matt Canada,Pittsburgh Steelers,Offensive Coordinator,26,0.192,FALSE,0.662
+2022,Pep Hamilton,Houston Texans,Offensive Coordinator,27,0.152,FALSE,0.03
+2022,Leslie Frazier,Buffalo Bills,Defensive Coordinator,1,0.83,TRUE,0.565
+2022,Dan Quinn,Dallas Cowboys,Defensive Coordinator,2,0.754,FALSE,0.829
+2022,Ryan Nielsen,New Orleans Saints,Defensive Coordinator,3,0.731,TRUE,0.867
+2022,DeMeco Ryans,San Francisco 49ers,Defensive Coordinator,4,0.719,TRUE,0.862
+2022,Kris Richard,New Orleans Saints,Defensive Coordinator,5,0.716,FALSE,0.867
+2022,Joe Woods,Cleveland Browns,Defensive Coordinator,6,0.694,TRUE,0.404
+2022,Raheem Morris,Los Angeles Rams,Defensive Coordinator,7,0.656,TRUE,0.303
+2022,Shane Bowen,Tennessee Titans,Defensive Coordinator,8,0.633,TRUE,0.727
+2022,Josh Boyer,Miami Dolphins,Defensive Coordinator,9,0.624,TRUE,0.611
+2022,Ejiro Evero,Denver Broncos,Defensive Coordinator,10,0.568,TRUE,0.736
+2022,Al Holcomb,Carolina Panthers,Defensive Coordinator,11,0.567,FALSE,0.634
+2022,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,12,0.563,FALSE,0.852
+2022,Vance Joseph,Arizona Cardinals,Defensive Coordinator,13,0.557,FALSE,0.222
+2022,Joe Barry,Green Bay Packers,Defensive Coordinator,14,0.492,FALSE,0.332
+2022,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,15,0.488,FALSE,0.562
+2022,Ed Donatell,Minnesota Vikings,Defensive Coordinator,16,0.463,FALSE,0.237
+2022,Gus Bradley,Indianapolis Colts,Defensive Coordinator,17,0.461,FALSE,0.417
+2022,Alan Williams,Chicago Bears,Defensive Coordinator,18,0.452,FALSE,0.028
+2022,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,19,0.428,FALSE,0.018
+2022,Don Martindale,New York Giants,Defensive Coordinator,20,0.409,FALSE,0.247
+2022,Jonathan Gannon,Philadelphia Eagles,Defensive Coordinator,21,0.376,FALSE,0.812
+2022,Renaldo Hill,Los Angeles Chargers,Defensive Coordinator,22,0.362,FALSE,0.432
+2022,Jack Del Rio,Washington Commanders,Defensive Coordinator,23,0.358,FALSE,0.952
+2022,Clint Hurtt,Seattle Seahawks,Defensive Coordinator,24,0.324,FALSE,0.36
+2022,Mike Caldwell,Jacksonville Jaguars,Defensive Coordinator,25,0.236,FALSE,0.33
+2022,Aaron Glenn,Detroit Lions,Defensive Coordinator,26,0.223,FALSE,0.14
+2022,Dean Pees,Atlanta Falcons,Defensive Coordinator,27,0.189,FALSE,0.036
+2022,Jeff Ulbrich,New York Jets,Defensive Coordinator,28,0.143,FALSE,0.916
+2023,Andy Reid,Kansas City Chiefs,Head Coach,1,0.911,TRUE,0.771
+2023,Zac Taylor,Cincinnati Bengals,Head Coach,2,0.871,TRUE,0.422
+2023,Sean McDermott,Buffalo Bills,Head Coach,3,0.812,TRUE,0.914
+2023,Nick Sirianni,Philadelphia Eagles,Head Coach,4,0.775,TRUE,0.513
+2023,Kyle Shanahan,San Francisco 49ers,Head Coach,5,0.738,TRUE,0.971
+2023,Doug Pederson,Jacksonville Jaguars,Head Coach,6,0.671,TRUE,0.517
+2023,Mike McCarthy,Dallas Cowboys,Head Coach,7,0.6,FALSE,0.971
+2023,Brandon Staley,Los Angeles Chargers,Head Coach,8,0.597,TRUE,0.297
+2023,Todd Bowles,Tampa Bay Buccaneers,Head Coach,9,0.568,FALSE,0.583
+2023,John Harbaugh,Baltimore Ravens,Head Coach,10,0.567,TRUE,0.977
+2023,Mike McDaniel,Miami Dolphins,Head Coach,11,0.56,FALSE,0.846
+2023,Pete Carroll,Seattle Seahawks,Head Coach,12,0.544,FALSE,0.347
+2023,Kevin O'Connell,Minnesota Vikings,Head Coach,13,0.543,FALSE,0.422
+2023,Brian Daboll,New York Giants,Head Coach,14,0.523,FALSE,0.079
+2023,Dennis Allen,New Orleans Saints,Head Coach,15,0.512,FALSE,0.765
+2023,Mike Tomlin,Pittsburgh Steelers,Head Coach,16,0.486,FALSE,0.415
+2023,Dan Campbell,Detroit Lions,Head Coach,17,0.475,FALSE,0.737
+2023,Kevin Stefanski,Cleveland Browns,Head Coach,18,0.447,FALSE,0.625
+2023,Matt LaFleur,Green Bay Packers,Head Coach,19,0.43,FALSE,0.621
+2023,Ron Rivera,Washington Commanders,Head Coach,20,0.408,FALSE,0.03
+2023,Bill Belichick,New England Patriots,Head Coach,21,0.403,FALSE,0.096
+2023,Mike Vrabel,Tennessee Titans,Head Coach,22,0.38,FALSE,0.264
+2023,Robert Saleh,New York Jets,Head Coach,23,0.354,FALSE,0.19
+2023,Josh McDaniels,Las Vegas Raiders,Head Coach,24,0.346,FALSE,0.497
+2023,Shane Steichen,Indianapolis Colts,Head Coach,25,0.33,FALSE,0.419
+2023,Frank Reich,Carolina Panthers,Head Coach,26,0.329,FALSE,0.036
+2023,Arthur Smith,Atlanta Falcons,Head Coach,27,0.319,FALSE,0.297
+2023,Sean McVay,Los Angeles Rams,Head Coach,28,0.298,FALSE,0.598
+2023,Jonathan Gannon,Arizona Cardinals,Head Coach,29,0.247,FALSE,0.105
+2023,DeMeco Ryans,Houston Texans,Head Coach,30,0.237,FALSE,0.587
+2023,Matt Eberflus,Chicago Bears,Head Coach,31,0.198,FALSE,0.419
+2023,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,1,0.892,FALSE,0.816
+2023,Brian Callahan,Cincinnati Bengals,Offensive Coordinator,2,0.837,FALSE,0.781
+2023,Ken Dorsey,Buffalo Bills,Offensive Coordinator,3,0.816,FALSE,0.977
+2023,Brian Johnson,Philadelphia Eagles,Offensive Coordinator,4,0.737,FALSE,0.745
+2023,Wes Phillips,Minnesota Vikings,Offensive Coordinator,5,0.632,FALSE,0.438
+2023,Press Taylor,Jacksonville Jaguars,Offensive Coordinator,6,0.626,TRUE,0.57
+2023,Dave Canales,Tampa Bay Buccaneers,Offensive Coordinator,7,0.613,TRUE,0.411
+2023,Ben Johnson,Detroit Lions,Offensive Coordinator,8,0.601,TRUE,0.934
+2023,Adam Stenavich,Green Bay Packers,Offensive Coordinator,9,0.596,TRUE,0.923
+2023,Kellen Moore,Los Angeles Chargers,Offensive Coordinator,10,0.574,FALSE,0.414
+2023,Matt Canada,Pittsburgh Steelers,Offensive Coordinator,11,0.545,FALSE,0.423
+2023,Mike Kafka,New York Giants,Offensive Coordinator,12,0.539,FALSE,0.053
+2023,Shane Waldron,Seattle Seahawks,Offensive Coordinator,13,0.534,FALSE,0.591
+2023,Frank Smith,Miami Dolphins,Offensive Coordinator,14,0.52,FALSE,0.913
+2023,"Pete Carmichael, Jr.",New Orleans Saints,Offensive Coordinator,15,0.502,FALSE,0.523
+2023,Alex Van Pelt,Cleveland Browns,Offensive Coordinator,16,0.5,FALSE,0.111
+2023,Dave Ragone,Atlanta Falcons,Offensive Coordinator,17,0.487,FALSE,0.286
+2023,Mick Lombardi,Las Vegas Raiders,Offensive Coordinator,18,0.465,FALSE,0.35
+2023,Mike LaFleur,Los Angeles Rams,Offensive Coordinator,19,0.313,FALSE,0.829
+2023,Eric Bieniemy,Washington Commanders,Offensive Coordinator,20,0.309,FALSE,0.249
+2023,Tim Kelly,Tennessee Titans,Offensive Coordinator,21,0.309,FALSE,0.434
+2023,Drew Petzing,Arizona Cardinals,Offensive Coordinator,22,0.282,FALSE,0.322
+2023,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,23,0.276,FALSE,0.558
+2023,Thomas Brown,Carolina Panthers,Offensive Coordinator,24,0.267,FALSE,0.046
+2023,Joe Lombardi,Denver Broncos,Offensive Coordinator,25,0.258,FALSE,0.484
+2023,Bobby Slowik,Houston Texans,Offensive Coordinator,26,0.231,FALSE,0.594
+2023,Luke Getsy,Chicago Bears,Offensive Coordinator,27,0.229,FALSE,0.319
+2023,Nathaniel Hackett,New York Jets,Offensive Coordinator,28,0.198,FALSE,0.01
+2023,Jeff Ulbrich,New York Jets,Defensive Coordinator,1,0.688,FALSE,0.985
+2023,Dan Quinn,Dallas Cowboys,Defensive Coordinator,2,0.673,FALSE,0.331
+2023,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,3,0.672,TRUE,0.214
+2023,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,4,0.639,FALSE,0.94
+2023,Joe Woods,New Orleans Saints,Defensive Coordinator,5,0.614,TRUE,0.762
+2023,Shane Bowen,Tennessee Titans,Defensive Coordinator,6,0.53,TRUE,0.137
+2023,Mike Macdonald,Baltimore Ravens,Defensive Coordinator,7,0.526,TRUE,0.97
+2023,Teryl Austin,Pittsburgh Steelers,Defensive Coordinator,8,0.526,FALSE,0.869
+2023,Vance Joseph,Denver Broncos,Defensive Coordinator,9,0.52,FALSE,0.239
+2023,Derrick Ansley,Los Angeles Chargers,Defensive Coordinator,10,0.502,FALSE,0.327
+2023,Ejiro Evero,Carolina Panthers,Defensive Coordinator,11,0.483,FALSE,0.417
+2023,Clint Hurtt,Seattle Seahawks,Defensive Coordinator,12,0.464,FALSE,0.165
+2023,Joe Barry,Green Bay Packers,Defensive Coordinator,13,0.444,FALSE,0.232
+2023,Mike Caldwell,Jacksonville Jaguars,Defensive Coordinator,14,0.417,FALSE,0.586
+2023,Don Martindale,New York Giants,Defensive Coordinator,15,0.399,FALSE,0.607
+2023,Raheem Morris,Los Angeles Rams,Defensive Coordinator,16,0.364,FALSE,0.527
+2023,Gus Bradley,Indianapolis Colts,Defensive Coordinator,17,0.352,FALSE,0.199
+2023,Ryan Nielsen,Atlanta Falcons,Defensive Coordinator,18,0.301,FALSE,0.548
+2023,Aaron Glenn,Detroit Lions,Defensive Coordinator,19,0.294,FALSE,0.401
+2023,Matt Burke,Houston Texans,Defensive Coordinator,20,0.277,FALSE,0.477
+2023,Nick Rallis,Arizona Cardinals,Defensive Coordinator,21,0.23,FALSE,0.021
+2023,Alan Williams,Chicago Bears,Defensive Coordinator,22,0.176,FALSE,0.657
+2023,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,23,0.17,FALSE,0.52
+2024,Andy Reid,Kansas City Chiefs,Head Coach,1,0.849,TRUE,0.71
+2024,Kyle Shanahan,San Francisco 49ers,Head Coach,2,0.836,TRUE,0.349
+2024,John Harbaugh,Baltimore Ravens,Head Coach,3,0.827,TRUE,0.923
+2024,Sean McDermott,Buffalo Bills,Head Coach,4,0.776,TRUE,0.923
+2024,Dan Campbell,Detroit Lions,Head Coach,5,0.746,TRUE,0.977
+2024,Mike McCarthy,Dallas Cowboys,Head Coach,6,0.67,FALSE,0.154
+2024,Matt LaFleur,Green Bay Packers,Head Coach,7,0.638,TRUE,0.867
+2024,Sean McVay,Los Angeles Rams,Head Coach,8,0.631,TRUE,0.444
+2024,Mike McDaniel,Miami Dolphins,Head Coach,9,0.616,FALSE,0.444
+2024,Nick Sirianni,Philadelphia Eagles,Head Coach,10,0.597,TRUE,0.927
+2024,DeMeco Ryans,Houston Texans,Head Coach,11,0.593,FALSE,0.512
+2024,Kevin Stefanski,Cleveland Browns,Head Coach,12,0.563,FALSE,0.061
+2024,Todd Bowles,Tampa Bay Buccaneers,Head Coach,13,0.556,FALSE,0.858
+2024,Zac Taylor,Cincinnati Bengals,Head Coach,14,0.522,FALSE,0.643
+2024,Dennis Allen,New Orleans Saints,Head Coach,15,0.516,FALSE,0.307
+2024,Mike Tomlin,Pittsburgh Steelers,Head Coach,16,0.505,FALSE,0.626
+2024,Mike Macdonald,Seattle Seahawks,Head Coach,17,0.455,FALSE,0.536
+2024,Doug Pederson,Jacksonville Jaguars,Head Coach,18,0.445,FALSE,0.16
+2024,Matt Eberflus,Chicago Bears,Head Coach,19,0.432,FALSE,0.307
+2024,Kevin O'Connell,Minnesota Vikings,Head Coach,20,0.409,FALSE,0.821
+2024,Sean Payton,Denver Broncos,Head Coach,21,0.404,FALSE,0.852
+2024,Antonio Pierce,Las Vegas Raiders,Head Coach,22,0.388,FALSE,0.139
+2024,Raheem Morris,Atlanta Falcons,Head Coach,23,0.35,FALSE,0.392
+2024,Robert Saleh,New York Jets,Head Coach,24,0.346,FALSE,0.288
+2024,Shane Steichen,Indianapolis Colts,Head Coach,25,0.339,FALSE,0.339
+2024,Brian Callahan,Tennessee Titans,Head Coach,26,0.312,FALSE,0.097
+2024,Brian Daboll,New York Giants,Head Coach,27,0.289,FALSE,0.109
+2024,Jerod Mayo,New England Patriots,Head Coach,28,0.258,FALSE,0.134
+2024,Jonathan Gannon,Arizona Cardinals,Head Coach,29,0.235,FALSE,0.585
+2024,Dan Quinn,Washington Commanders,Head Coach,30,0.202,FALSE,0.807
+2024,Dave Canales,Carolina Panthers,Head Coach,31,0.194,FALSE,0.046
+2024,Joe Brady,Buffalo Bills,Offensive Coordinator,1,0.82,FALSE,0.937
+2024,Brian Schottenheimer,Dallas Cowboys,Offensive Coordinator,2,0.791,FALSE,0.25
+2024,Ben Johnson,Detroit Lions,Offensive Coordinator,3,0.788,TRUE,0.961
+2024,Frank Smith,Miami Dolphins,Offensive Coordinator,4,0.748,TRUE,0.423
+2024,Todd Monken,Baltimore Ravens,Offensive Coordinator,5,0.747,FALSE,0.977
+2024,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,6,0.707,FALSE,0.885
+2024,Adam Stenavich,Green Bay Packers,Offensive Coordinator,7,0.684,TRUE,0.812
+2024,Mike LaFleur,Los Angeles Rams,Offensive Coordinator,8,0.657,TRUE,0.806
+2024,Kellen Moore,Philadelphia Eagles,Offensive Coordinator,9,0.624,FALSE,0.68
+2024,Bobby Slowik,Houston Texans,Offensive Coordinator,10,0.57,TRUE,0.271
+2024,Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,11,0.566,FALSE,0.92
+2024,Press Taylor,Jacksonville Jaguars,Offensive Coordinator,12,0.549,FALSE,0.411
+2024,Klint Kubiak,New Orleans Saints,Offensive Coordinator,13,0.549,FALSE,0.229
+2024,Joe Lombardi,Denver Broncos,Offensive Coordinator,14,0.474,FALSE,0.464
+2024,Luke Getsy,Las Vegas Raiders,Offensive Coordinator,15,0.446,FALSE,0.14
+2024,Wes Phillips,Minnesota Vikings,Offensive Coordinator,16,0.443,FALSE,0.674
+2024,Scott Turner,Las Vegas Raiders,Offensive Coordinator,17,0.423,FALSE,0.14
+2024,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,18,0.405,FALSE,0.28
+2024,Arthur Smith,Pittsburgh Steelers,Offensive Coordinator,19,0.392,FALSE,0.306
+2024,Nick Holz,Tennessee Titans,Offensive Coordinator,20,0.385,FALSE,0.171
+2024,Ken Dorsey,Cleveland Browns,Offensive Coordinator,21,0.372,FALSE,0.038
+2024,Chris Beatty,Chicago Bears,Offensive Coordinator,22,0.367,FALSE,0.164
+2024,Shane Waldron,Chicago Bears,Offensive Coordinator,23,0.357,FALSE,0.164
+2024,Drew Petzing,Arizona Cardinals,Offensive Coordinator,24,0.326,FALSE,0.81
+2024,Zac Robinson,Atlanta Falcons,Offensive Coordinator,25,0.325,FALSE,0.809
+2024,Mike Kafka,New York Giants,Offensive Coordinator,26,0.22,FALSE,0.187
+2024,Brad Idzik,Carolina Panthers,Offensive Coordinator,27,0.176,FALSE,0.341
+2024,Alex Van Pelt,New England Patriots,Offensive Coordinator,28,0.174,FALSE,0.298
+2024,Nathaniel Hackett,New York Jets,Offensive Coordinator,29,0.162,FALSE,0.489
+2024,Jim Schwartz,Cleveland Browns,Defensive Coordinator,1,0.822,TRUE,0.712
+2024,Zach Orr,Baltimore Ravens,Defensive Coordinator,2,0.79,TRUE,0.693
+2024,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,3,0.741,TRUE,0.558
+2024,Nick Sorensen,San Francisco 49ers,Defensive Coordinator,4,0.71,FALSE,0.346
+2024,Joe Woods,New Orleans Saints,Defensive Coordinator,5,0.624,TRUE,0.426
+2024,Teryl Austin,Pittsburgh Steelers,Defensive Coordinator,6,0.579,FALSE,0.577
+2024,Eric Washington,Chicago Bears,Defensive Coordinator,7,0.523,FALSE,0.528
+2024,Bobby Babich,Buffalo Bills,Defensive Coordinator,8,0.519,TRUE,0.407
+2024,Matt Burke,Houston Texans,Defensive Coordinator,9,0.5,FALSE,0.929
+2024,Brian Flores,Minnesota Vikings,Defensive Coordinator,10,0.497,FALSE,0.938
+2024,Ryan Nielsen,Jacksonville Jaguars,Defensive Coordinator,11,0.49,FALSE,0.045
+2024,Anthony Weaver,Miami Dolphins,Defensive Coordinator,12,0.467,FALSE,0.577
+2024,DeMarcus Covington,New England Patriots,Defensive Coordinator,13,0.467,FALSE,0.152
+2024,Aaron Glenn,Detroit Lions,Defensive Coordinator,14,0.464,FALSE,0.732
+2024,Aden Durde,Seattle Seahawks,Defensive Coordinator,15,0.458,FALSE,0.75
+2024,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,16,0.429,FALSE,0.614
+2024,Ejiro Evero,Carolina Panthers,Defensive Coordinator,17,0.404,FALSE,0.014
+2024,Vic Fangio,Philadelphia Eagles,Defensive Coordinator,18,0.368,FALSE,0.983
+2024,Vance Joseph,Denver Broncos,Defensive Coordinator,19,0.362,FALSE,0.884
+2024,Gus Bradley,Indianapolis Colts,Defensive Coordinator,20,0.351,FALSE,0.369
+2024,Lou Anarumo,Cincinnati Bengals,Defensive Coordinator,21,0.343,FALSE,0.118
+2024,Shane Bowen,New York Giants,Defensive Coordinator,22,0.339,FALSE,0.279
+2024,Dennard Wilson,Tennessee Titans,Defensive Coordinator,23,0.322,FALSE,0.352
+2024,Joe Whitt Jr.,Washington Commanders,Defensive Coordinator,24,0.241,FALSE,0.237
+2024,Nick Rallis,Arizona Cardinals,Defensive Coordinator,25,0.161,FALSE,0.264
+2025,John Harbaugh,Baltimore Ravens,Head Coach,1,0.834,TRUE,0.601
+2025,Dan Campbell,Detroit Lions,Head Coach,2,0.794,TRUE,0.752
+2025,Nick Sirianni,Philadelphia Eagles,Head Coach,3,0.783,TRUE,0.705
+2025,Andy Reid,Kansas City Chiefs,Head Coach,4,0.747,TRUE,0.632
+2025,Sean McDermott,Buffalo Bills,Head Coach,5,0.739,TRUE,0.878
+2025,Kevin O'Connell,Minnesota Vikings,Head Coach,6,0.713,FALSE,0.541
+2025,Todd Bowles,Tampa Bay Buccaneers,Head Coach,7,0.675,FALSE,0.374
+2025,Dan Quinn,Washington Commanders,Head Coach,8,0.672,FALSE,0.167
+2025,Sean McVay,Los Angeles Rams,Head Coach,9,0.647,TRUE,0.958
+2025,Jim Harbaugh,Los Angeles Chargers,Head Coach,10,0.627,FALSE,0.609
+2025,DeMeco Ryans,Houston Texans,Head Coach,11,0.622,FALSE,0.863
+2025,Matt LaFleur,Green Bay Packers,Head Coach,12,0.6,FALSE,0.62
+2025,Sean Payton,Denver Broncos,Head Coach,13,0.571,FALSE,0.816
+2025,Zac Taylor,Cincinnati Bengals,Head Coach,14,0.552,FALSE,0.213
+2025,Jonathan Gannon,Arizona Cardinals,Head Coach,15,0.533,FALSE,0.088
+2025,Mike Macdonald,Seattle Seahawks,Head Coach,16,0.516,FALSE,0.973
+2025,Mike Tomlin,Pittsburgh Steelers,Head Coach,17,0.48,FALSE,0.537
+2025,Raheem Morris,Atlanta Falcons,Head Coach,18,0.479,FALSE,0.311
+2025,Aaron Glenn,New York Jets,Head Coach,19,0.472,FALSE,0.02
+2025,Kyle Shanahan,San Francisco 49ers,Head Coach,20,0.435,FALSE,0.745
+2025,Mike McDaniel,Miami Dolphins,Head Coach,21,0.397,FALSE,0.216
+2025,Kellen Moore,New Orleans Saints,Head Coach,22,0.354,FALSE,0.216
+2025,Shane Steichen,Indianapolis Colts,Head Coach,23,0.347,FALSE,0.705
+2025,Ben Johnson,Chicago Bears,Head Coach,24,0.329,FALSE,0.601
+2025,Liam Coen,Jacksonville Jaguars,Head Coach,25,0.298,FALSE,0.917
+2025,Brian Schottenheimer,Dallas Cowboys,Head Coach,26,0.279,FALSE,0.341
+2025,Brian Daboll,New York Giants,Head Coach,27,0.242,FALSE,0.277
+2025,Brian Callahan,Tennessee Titans,Head Coach,28,0.225,FALSE,0.025
+2025,Dave Canales,Carolina Panthers,Head Coach,29,0.216,FALSE,0.241
+2025,Kevin Stefanski,Cleveland Browns,Head Coach,30,0.212,FALSE,0.155
+2025,Todd Monken,Baltimore Ravens,Offensive Coordinator,1,0.859,TRUE,0.682
+2025,John Morton,Detroit Lions,Offensive Coordinator,2,0.798,FALSE,0.516
+2025,Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,3,0.78,TRUE,0.627
+2025,Josh Grizzard,Tampa Bay Buccaneers,Offensive Coordinator,4,0.762,TRUE,0.58
+2025,Joe Brady,Buffalo Bills,Offensive Coordinator,5,0.729,TRUE,0.963
+2025,Matt Nagy,Kansas City Chiefs,Offensive Coordinator,6,0.716,FALSE,0.484
+2025,Kliff Kingsbury,Washington Commanders,Offensive Coordinator,7,0.709,TRUE,0.641
+2025,Wes Phillips,Minnesota Vikings,Offensive Coordinator,8,0.647,FALSE,0.167
+2025,Drew Petzing,Arizona Cardinals,Offensive Coordinator,9,0.646,FALSE,0.431
+2025,Zac Robinson,Atlanta Falcons,Offensive Coordinator,10,0.631,FALSE,0.435
+2025,Adam Stenavich,Green Bay Packers,Offensive Coordinator,11,0.604,FALSE,0.894
+2025,Mike LaFleur,Los Angeles Rams,Offensive Coordinator,12,0.6,FALSE,0.981
+2025,Greg Roman,Los Angeles Chargers,Offensive Coordinator,13,0.572,FALSE,0.403
+2025,Klint Kubiak,Seattle Seahawks,Offensive Coordinator,14,0.572,FALSE,0.764
+2025,Klay Kubiak,San Francisco 49ers,Offensive Coordinator,15,0.555,FALSE,0.894
+2025,Kevin Patullo,Philadelphia Eagles,Offensive Coordinator,16,0.549,FALSE,0.363
+2025,Tanner Engstrand,New York Jets,Offensive Coordinator,17,0.482,FALSE,0.057
+2025,Frank Smith,Miami Dolphins,Offensive Coordinator,18,0.471,FALSE,0.346
+2025,Joe Lombardi,Denver Broncos,Offensive Coordinator,19,0.461,FALSE,0.434
+2025,Arthur Smith,Pittsburgh Steelers,Offensive Coordinator,20,0.407,FALSE,0.425
+2025,Nick Caley,Houston Texans,Offensive Coordinator,21,0.391,FALSE,0.313
+2025,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,22,0.324,FALSE,0.846
+2025,Declan Doyle,Chicago Bears,Offensive Coordinator,23,0.295,FALSE,0.661
+2025,Brad Idzik,Carolina Panthers,Offensive Coordinator,24,0.283,FALSE,0.293
+2025,Doug Nussmeier,New Orleans Saints,Offensive Coordinator,25,0.279,FALSE,0.108
+2025,Klayton Adams,Dallas Cowboys,Offensive Coordinator,26,0.232,FALSE,0.788
+2025,Nick Holz,Tennessee Titans,Offensive Coordinator,27,0.2,FALSE,0.073
+2025,Tommy Rees,Cleveland Browns,Offensive Coordinator,28,0.198,FALSE,0.006
+2025,Tim Kelly,New York Giants,Offensive Coordinator,29,0.183,FALSE,0.428
+2025,Vic Fangio,Philadelphia Eagles,Defensive Coordinator,1,0.853,TRUE,0.805
+2025,Matt Burke,Houston Texans,Defensive Coordinator,2,0.732,FALSE,0.975
+2025,Kelvin Sheppard,Detroit Lions,Defensive Coordinator,3,0.731,FALSE,0.622
+2025,Brian Flores,Minnesota Vikings,Defensive Coordinator,4,0.726,TRUE,0.869
+2025,Vance Joseph,Denver Broncos,Defensive Coordinator,5,0.685,TRUE,0.917
+2025,Zach Orr,Baltimore Ravens,Defensive Coordinator,6,0.678,FALSE,0.394
+2025,Aden Durde,Seattle Seahawks,Defensive Coordinator,7,0.608,TRUE,0.971
+2025,Jesse Minter,Los Angeles Chargers,Defensive Coordinator,8,0.598,TRUE,0.653
+2025,Jeff Hafley,Green Bay Packers,Defensive Coordinator,9,0.554,TRUE,0.293
+2025,Jim Schwartz,Cleveland Browns,Defensive Coordinator,10,0.547,FALSE,0.849
+2025,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,11,0.537,FALSE,0.494
+2025,Anthony Weaver,Miami Dolphins,Defensive Coordinator,12,0.503,FALSE,0.094
+2025,Chris Shula,Los Angeles Rams,Defensive Coordinator,13,0.495,FALSE,0.712
+2025,Teryl Austin,Pittsburgh Steelers,Defensive Coordinator,14,0.47,FALSE,0.421
+2025,Dennis Allen,Chicago Bears,Defensive Coordinator,15,0.47,FALSE,0.272
+2025,Patrick Graham,Las Vegas Raiders,Defensive Coordinator,16,0.468,FALSE,0.436
+2025,Robert Saleh,San Francisco 49ers,Defensive Coordinator,17,0.468,FALSE,0.15
+2025,Bobby Babich,Buffalo Bills,Defensive Coordinator,18,0.456,FALSE,0.44
+2025,Lou Anarumo,Indianapolis Colts,Defensive Coordinator,19,0.408,FALSE,0.233
+2025,Matt Eberflus,Dallas Cowboys,Defensive Coordinator,20,0.397,FALSE,0.026
+2025,Dennard Wilson,Tennessee Titans,Defensive Coordinator,21,0.393,FALSE,0.189
+2025,Joe Whitt Jr.,Washington Commanders,Defensive Coordinator,22,0.384,FALSE,0.077
+2025,Nick Rallis,Arizona Cardinals,Defensive Coordinator,23,0.358,FALSE,0.168
+2025,Terrell Williams,New England Patriots,Defensive Coordinator,24,0.296,FALSE,0.688
+2025,Anthony Campanile,Jacksonville Jaguars,Defensive Coordinator,25,0.232,FALSE,0.638
+2025,Ejiro Evero,Carolina Panthers,Defensive Coordinator,26,0.139,FALSE,0.463
+2026,Sean McVay,Los Angeles Rams,Head Coach,1,0.879,TRUE,0.72
+2026,Mike Macdonald,Seattle Seahawks,Head Coach,2,0.86,TRUE,0.899
+2026,Joe Brady,Buffalo Bills,Head Coach,3,0.759,TRUE,0.908
+2026,Sean Payton,Denver Broncos,Head Coach,4,0.737,FALSE,0.649
+2026,Mike Vrabel,New England Patriots,Head Coach,5,0.736,FALSE,0.387
+2026,Liam Coen,Jacksonville Jaguars,Head Coach,6,0.68,FALSE,0.952
+2026,DeMeco Ryans,Houston Texans,Head Coach,7,0.677,TRUE,0.641
+2026,Kyle Shanahan,San Francisco 49ers,Head Coach,8,0.662,FALSE,0.937
+2026,Matt LaFleur,Green Bay Packers,Head Coach,9,0.648,FALSE,0.594
+2026,Nick Sirianni,Philadelphia Eagles,Head Coach,10,0.637,TRUE,0.113
+2026,Ben Johnson,Chicago Bears,Head Coach,11,0.636,FALSE,0.84
+2026,Dan Campbell,Detroit Lions,Head Coach,12,0.558,FALSE,0.84
+2026,Andy Reid,Kansas City Chiefs,Head Coach,13,0.558,FALSE,0.891
+2026,Jim Harbaugh,Los Angeles Chargers,Head Coach,14,0.536,FALSE,0.099
+2026,Shane Steichen,Indianapolis Colts,Head Coach,15,0.517,FALSE,0.167
+2026,Dave Canales,Carolina Panthers,Head Coach,16,0.474,FALSE,0.682
+2026,Jesse Minter,Baltimore Ravens,Head Coach,17,0.462,FALSE,0.278
+2026,Kevin Stefanski,Atlanta Falcons,Head Coach,18,0.407,FALSE,0.113
+2026,Kevin O'Connell,Minnesota Vikings,Head Coach,19,0.396,FALSE,0.686
+2026,Zac Taylor,Cincinnati Bengals,Head Coach,20,0.391,FALSE,0.812
+2026,Brian Schottenheimer,Dallas Cowboys,Head Coach,21,0.378,FALSE,0.435
+2026,Todd Bowles,Tampa Bay Buccaneers,Head Coach,22,0.377,FALSE,0.546
+2026,Mike LaFleur,Arizona Cardinals,Head Coach,23,0.361,FALSE,0.019
+2026,Dan Quinn,Washington Commanders,Head Coach,24,0.344,FALSE,0.444
+2026,John Harbaugh,New York Giants,Head Coach,25,0.34,FALSE,0.409
+2026,Kellen Moore,New Orleans Saints,Head Coach,26,0.331,FALSE,0.309
+2026,Jeff Hafley,Miami Dolphins,Head Coach,27,0.266,FALSE,0.034
+2026,Todd Monken,Cleveland Browns,Head Coach,28,0.245,FALSE,0.435
+2026,Robert Saleh,Tennessee Titans,Head Coach,29,0.207,FALSE,0.111
+2026,Klint Kubiak,Las Vegas Raiders,Head Coach,30,0.203,FALSE,0.229
+2026,Aaron Glenn,New York Jets,Head Coach,31,0.172,FALSE,0.533
+2026,Nathan Scheelhaase,Los Angeles Rams,Offensive Coordinator,1,0.92,FALSE,0.843
+2026,Klay Kubiak,San Francisco 49ers,Offensive Coordinator,2,0.771,FALSE,0.979
+2026,Brian Fleury,Seattle Seahawks,Offensive Coordinator,3,0.745,TRUE,0.596
+2026,Adam Stenavich,Green Bay Packers,Offensive Coordinator,4,0.726,TRUE,0.589
+2026,Josh McDaniels,New England Patriots,Offensive Coordinator,5,0.683,TRUE,0.576
+2026,Grant Udinski,Jacksonville Jaguars,Offensive Coordinator,6,0.66,FALSE,0.711
+2026,Klayton Adams,Dallas Cowboys,Offensive Coordinator,7,0.653,TRUE,0.97
+2026,Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,8,0.616,TRUE,0.173
+2026,Press Taylor,Chicago Bears,Offensive Coordinator,9,0.602,FALSE,0.775
+2026,Drew Petzing,Detroit Lions,Offensive Coordinator,10,0.598,FALSE,0.929
+2026,Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,11,0.596,FALSE,0.971
+2026,Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,12,0.589,FALSE,0.828
+2026,Davis Webb,Denver Broncos,Offensive Coordinator,13,0.54,FALSE,0.412
+2026,Sean Mannion,Philadelphia Eagles,Offensive Coordinator,14,0.501,FALSE,0.051
+2026,Declan Doyle,Baltimore Ravens,Offensive Coordinator,15,0.491,FALSE,0.388
+2026,Shane Day,Los Angeles Chargers,Offensive Coordinator,16,0.484,FALSE,0.109
+2026,David Blough,Washington Commanders,Offensive Coordinator,17,0.475,FALSE,0.355
+2026,Mike McDaniel,Los Angeles Chargers,Offensive Coordinator,18,0.473,FALSE,0.109
+2026,Nick Caley,Houston Texans,Offensive Coordinator,19,0.418,FALSE,0.377
+2026,Brian Angelichio,Pittsburgh Steelers,Offensive Coordinator,20,0.413,FALSE,0.18
+2026,Brad Idzik,Carolina Panthers,Offensive Coordinator,21,0.397,FALSE,0.755
+2026,Zac Robinson,Tampa Bay Buccaneers,Offensive Coordinator,22,0.396,FALSE,0.247
+2026,Tommy Rees,Atlanta Falcons,Offensive Coordinator,23,0.381,FALSE,0.225
+2026,Bobby Slowik,Miami Dolphins,Offensive Coordinator,24,0.38,FALSE,0.065
+2026,Wes Phillips,Minnesota Vikings,Offensive Coordinator,25,0.348,FALSE,0.198
+2026,Matt Nagy,New York Giants,Offensive Coordinator,26,0.326,FALSE,0.496
+2026,Doug Nussmeier,New Orleans Saints,Offensive Coordinator,27,0.301,FALSE,0.375
+2026,Brian Daboll,Tennessee Titans,Offensive Coordinator,28,0.17,FALSE,0.456
+2026,Andrew Janocko,Las Vegas Raiders,Offensive Coordinator,29,0.153,FALSE,0.427
+2026,Travis Switzer,Cleveland Browns,Offensive Coordinator,30,0.118,FALSE,0.37
+2026,Aden Durde,Seattle Seahawks,Defensive Coordinator,1,0.836,TRUE,0.931
+2026,Matt Burke,Houston Texans,Defensive Coordinator,2,0.81,TRUE,0.796
+2026,Vance Joseph,Denver Broncos,Defensive Coordinator,3,0.794,TRUE,0.816
+2026,Chris Shula,Los Angeles Rams,Defensive Coordinator,4,0.708,FALSE,0.813
+2026,Kelvin Sheppard,Detroit Lions,Defensive Coordinator,5,0.669,FALSE,0.259
+2026,Vic Fangio,Philadelphia Eagles,Defensive Coordinator,6,0.65,TRUE,0.433
+2026,Brian Flores,Minnesota Vikings,Defensive Coordinator,7,0.634,TRUE,0.963
+2026,Zak Kuhr,New England Patriots,Defensive Coordinator,8,0.617,FALSE,0.473
+2026,Mike Rutenberg,Cleveland Browns,Defensive Coordinator,9,0.61,TRUE,0.63
+2026,Anthony Campanile,Jacksonville Jaguars,Defensive Coordinator,10,0.604,TRUE,0.958
+2026,Brandon Staley,New Orleans Saints,Defensive Coordinator,11,0.58,FALSE,0.261
+2026,Jim Leonhard,Buffalo Bills,Defensive Coordinator,12,0.561,FALSE,0.408
+2026,Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,13,0.525,FALSE,0.93
+2026,Jeff Ulbrich,Atlanta Falcons,Defensive Coordinator,14,0.475,FALSE,0.378
+2026,Anthony Weaver,Baltimore Ravens,Defensive Coordinator,15,0.465,FALSE,0.449
+2026,Jonathan Gannon,Green Bay Packers,Defensive Coordinator,16,0.465,FALSE,0.52
+2026,Ejiro Evero,Carolina Panthers,Defensive Coordinator,17,0.458,FALSE,0.374
+2026,Todd Wash,Carolina Panthers,Defensive Coordinator,18,0.455,FALSE,0.374
+2026,Patrick Graham,Pittsburgh Steelers,Defensive Coordinator,19,0.44,FALSE,0.846
+2026,Dennis Allen,Chicago Bears,Defensive Coordinator,20,0.419,FALSE,0.832
+2026,Lou Anarumo,Indianapolis Colts,Defensive Coordinator,21,0.407,FALSE,0.429
+2026,Raheem Morris,San Francisco 49ers,Defensive Coordinator,22,0.393,FALSE,0.692
+2026,Dennard Wilson,New York Giants,Defensive Coordinator,23,0.325,FALSE,0.446
+2026,Rob Leonard,Las Vegas Raiders,Defensive Coordinator,24,0.309,FALSE,0.045
+2026,Teryl Austin,Arizona Cardinals,Defensive Coordinator,25,0.295,FALSE,0.18
+2026,Al Golden,Cincinnati Bengals,Defensive Coordinator,26,0.287,FALSE,0.166
+2026,Nick Rallis,Arizona Cardinals,Defensive Coordinator,27,0.284,FALSE,0.18
+2026,Christian Parker,Dallas Cowboys,Defensive Coordinator,28,0.275,FALSE,0.004
+2026,Daronte Jones,Washington Commanders,Defensive Coordinator,29,0.273,FALSE,0.416
+2026,Brian Duker,New York Jets,Defensive Coordinator,30,0.257,FALSE,0.286
+2026,Sean Duggan,Miami Dolphins,Defensive Coordinator,31,0.232,FALSE,0.177

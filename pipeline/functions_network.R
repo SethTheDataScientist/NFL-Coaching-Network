@@ -97,15 +97,22 @@ score_candidates <- function(pairs, closeness_map) {
               MaxValue.y = suppressWarnings(max(network, na.rm = TRUE)), .groups = "drop") %>%
     mutate(across(c(MeanValue.x, MaxValue.x, MeanValue.y, MaxValue.y), finite),
            MeanValue.y = percent_rank(MeanValue.y),
-           CompositeValue = (MeanValue.y * 2 + MeanValue.x + MaxValue.x * 3) / 6)
+           CompositeValue = (MeanValue.y * 2 + MeanValue.x + MaxValue.x * 3) / 6,
+           # For OC and DC jobs: the coach's own results only. The network part did not help predict how new
+           # coordinators do (backtest_forecast.R).
+           CoordinatorScore = (MeanValue.x + MaxValue.x * 3) / 4)
 }
 
 filter_candidates <- function(candidates, season) {
   candidates %>%
     filter(count >= 15, last_year >= season - 1) %>%
     arrange(desc(CompositeValue)) %>%
+    # rank among offensive coaches for OC jobs, defensive coaches for DC jobs
+    group_by(side_of_ball) %>%
+    mutate(CoordinatorRank = if_else(side_of_ball %in% c("Offense", "Defense"), min_rank(desc(CoordinatorScore)), NA)) %>% ungroup() %>%
     select(Name, last_team, last_year, last_role, last_subcat, side_of_ball, PersonalAverage = MeanValue.x,
-           PersonalBest = MaxValue.x, NetworkAverage = MeanValue.y, CompositeValue)
+           PersonalBest = MaxValue.x, NetworkAverage = MeanValue.y, CompositeValue, CoordinatorScore, CoordinatorRank,
+           any_of("CompositeBeforeFix"))
 }
 
 # Streamlit app data (all seasons since 1980) -----------------------------------------

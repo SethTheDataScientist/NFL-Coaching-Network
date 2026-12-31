@@ -1,6 +1,17 @@
 # Turns team results into role values (0-1 percentiles) for every season.
 # Cleaned-up versions of epa_oe.R, war_oe.R and the value sections of setup_final_df.R;
-# the formulas are unchanged.
+# the formulas are unchanged, except that expectations no longer include the season being judged
+# (`before_fix = TRUE` gives the original version).
+
+# Average of up to three earlier seasons. Rows must run from newest to oldest. A season split over several
+# rows (a player who changed teams) never counts toward itself. `fill` is used when there is no earlier season.
+earlier_average <- function(x, season, fill) {
+  n <- length(x); start <- n + 2L - match(season, rev(season)); end <- pmin(start + 2L, n)
+  total <- c(0, cumsum(x)); ok <- start <= n
+  out <- rep_len(as.numeric(fill), n)
+  out[ok] <- (total[end[ok] + 1] - total[start[ok]]) / (end[ok] - start[ok] + 1)
+  out
+}
 
 # EPA over expected ------------------------------------------------------------
 # One row per team-season. In-season EPA is pulled toward the season average for older weeks.
@@ -31,7 +42,7 @@ fill_scheme <- function(scheme_df, team_seasons) {
   out
 }
 
-build_teams_epa_oe <- function(epa_data, war_data, scheme_df) {
+build_teams_epa_oe <- function(epa_data, war_data, scheme_df, before_fix = FALSE) {
   epa <- season_epa(epa_data)
   war <- bind_rows(
     war_data %>% group_by(season, team_name, unit = SideofBall) %>%
@@ -45,9 +56,14 @@ build_teams_epa_oe <- function(epa_data, war_data, scheme_df) {
     fill_scheme(scheme_df, .) %>%
     left_join(war, by = c("season", "posteam" = "team_name")) %>%
     group_by(posteam) %>% arrange(desc(season), .by_group = TRUE) %>%
-    mutate(across(starts_with("Fin"), ~ zoo::rollmean(.x, k = 3, align = "left", fill = 0),
-                  .names = "prior_{.col}")) %>%
+    mutate(across(starts_with("Fin"), ~ if (before_fix) zoo::rollmean(.x, k = 3, align = "left", fill = 0)
+                  else earlier_average(.x, season, NA), .names = "prior_{.col}")) %>%
     ungroup()
+  # The first season has nothing before it: expect the league average
+  for (m in grep("^Fin", names(base), value = TRUE)) {
+    prior <- paste0("prior_", m)
+    base[[prior]] <- coalesce(base[[prior]], ave(base[[m]], base$season))
+  }
 
   over_expected <- function(metric, predictors) {
     f <- reformulate(c(predictors, paste0("prior_", metric)), metric)
@@ -64,8 +80,51 @@ build_teams_epa_oe <- function(epa_data, war_data, scheme_df) {
     FinRushEPA.y, rush_epa_oe.y = over_expected("FinRushEPA.y", c(def, "DL", "LB")))
 }
 
+# Plain success rate --------------------------------------------------------------
+# Share of plays with positive EPA, from nflverse play-by-play. The app's own success rate weights each play
+# by win probability, so it reflects game situation about as much as play.
+PLAYS_URL <- "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_%d.csv.gz"
+success_by_game <- function(file) {
+  read_csv(file, progress = FALSE, col_types = cols(.default = "d", posteam = "c", defteam = "c"),
+           col_select = c(season, week, posteam, defteam, epa, pass, play, down)) %>%
+    filter(play == 1, epa != 0, !is.na(epa), !is.na(down)) %>%
+    mutate(across(c(posteam, defteam), ~ recode(.x, OAK = "LV", SD = "LAC", STL = "LA"))) %>%
+    group_by(season, Week = week, off = posteam, def = defteam) %>%
+    summarise(success = mean(epa > 0), pass_success = mean(epa[pass == 1] > 0), .groups = "drop")
+}
+# Game results for every season in `epa`. `cache` keeps them, so only new seasons, and the newest one, are downloaded.
+load_success <- function(epa, cache, refresh = TRUE) {
+  wanted <- sort(unique(epa$season)); saved <- if (file.exists(cache)) readRDS(cache) else NULL
+  get <- setdiff(wanted, saved$season); if (refresh) get <- union(get, max(wanted))
+  if (length(get) > 1) message("  downloading play-by-play for ", length(get), " seasons (about 20 MB each)")
+  limit <- options(timeout = 600); on.exit(options(limit))
+  for (y in get) {
+    file <- tempfile(fileext = ".csv.gz")
+    new <- tryCatch({ download.file(sprintf(PLAYS_URL, y), file, mode = "wb", quiet = TRUE); success_by_game(file) },
+                    error = function(e) NULL, warning = function(w) NULL)
+    unlink(file)
+    if (!is.null(new)) { saved <- bind_rows(if (!is.null(saved)) filter(saved, season != y), new)
+      dir.create(dirname(cache), showWarnings = FALSE); saveRDS(saved, cache)
+    } else if (y %in% saved$season) message("  play-by-play download failed; using the saved ", y, " plays")
+    else stop("Could not download the ", y, " play-by-play from nflverse. Try again in a few minutes.")
+  }
+  filter(saved, season %in% wanted)
+}
+# Swap the plain rates into the EPA data, adjusted for the opponent the same way as the app
+use_plain_success <- function(epa, success) {
+  adjust <- function(d, opponent) d %>% group_by(season) %>%
+    mutate(across(c(success, pass_success), ~ .x - (ave(.x, .data[[opponent]]) - mean(.x)))) %>% ungroup()
+  offense <- adjust(success, "def") %>% select(season, Week, posteam = off, s.x = success, p.x = pass_success)
+  defense <- adjust(success, "off") %>% select(season, Week, posteam = def, s.y = success, p.y = pass_success)
+  out <- epa %>% ungroup() %>% left_join(offense, by = c("season", "Week", "posteam")) %>% left_join(defense, by = c("season", "Week", "posteam"))
+  missing <- sum(is.na(out$s.x) & out$Type == "Include all plays")
+  if (missing) message("  ", missing, " team-games are not in the play-by-play yet and are left out of the success rate")
+  out %>% mutate(FinSuccessRate.x = s.x, FinSuccessRate.y = s.y, FinPassSuccessRate.x = p.x, FinPassSuccessRate.y = p.y) %>%
+    select(-s.x, -s.y, -p.x, -p.y)
+}
+
 # Position-group WAR over expected ----------------------------------------------
-build_position_group_oe <- function(war_data) {
+build_position_group_oe <- function(war_data, before_fix = FALSE) {
   war <- war_data %>%
     ungroup() %>%
     arrange(season) %>%
@@ -84,7 +143,8 @@ build_position_group_oe <- function(war_data) {
     na.omit() %>%
     group_by(player_id) %>%
     arrange(desc(season), .by_group = TRUE) %>%
-    mutate(prior_war = zoo::rollmean(WAR, k = 3, align = "left", fill = PosAvg)) %>%
+    mutate(prior_war = if (before_fix) zoo::rollmean(WAR, k = 3, align = "left", fill = PosAvg)
+           else earlier_average(WAR, season, PosAvg)) %>%
     ungroup() %>%
     left_join(age_curve, by = c("Years", "position")) %>%
     filter(pos_group %in% c("QB", "WR", "TE", "RB", "OL", "DL", "DB", "LB")) %>%

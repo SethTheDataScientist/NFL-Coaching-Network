@@ -1,12 +1,13 @@
 # Would the candidate rankings and result ranges have worked in past hiring cycles? Run from the project
 # folder; takes about a minute. Every cycle is predicted from earlier cycles only.
-# Writes "Coaching Outputs/hiring_accuracy.csv" and "hiring_class_review.csv".
+# Writes hiring_accuracy.csv, hiring_class_review.csv and coordinator_success_accuracy.csv to "Coaching Outputs".
 suppressPackageStartupMessages({library(tidyverse); library(readxl)})
 for (f in c("values", "network", "forecast", "hiring")) source(paste0("pipeline/functions_", f, ".R"))
 RANK_FROM <- 2014; RANGE_FROM <- 2019
 main <- readLines("update_network.R")
 eval(parse(text = main[seq(grep("^SHINY", main), grep("^TEAM_CODES", main))]))
 epa <- readRDS(EPA_FILE); war <- readRDS(WAR_FILE); cwoe <- readRDS(HC_FILE); season <- max(cwoe$season)
+epa <- use_plain_success(epa, load_success(epa, "pipeline/cache/success_rate.rds", refresh = FALSE))
 games <- readRDS("pipeline/cache/schedule.rds"); schedule <- filter(games, season >= 2011)
 codes <- read_xlsx(TEAM_CODES) %>% distinct(`Full Name`, Code)
 staff <- c("Python Scrapers/nfl_staff_updated_OC.csv", list.files("Python Scrapers/staff_by_season", "^nfl_staff_\\d{4}\\.csv$", full.names = TRUE)) %>%
@@ -65,6 +66,20 @@ cat("\nResult ranges", RANGE_FROM, "to", season, "\n"); print(as.data.frame(rang
 cat("Fit per hire (higher is better): league average", round(score(0, 1), 3), "| opening only (used)", round(score(q$middle, q$spread), 3),
     "| opening and coach", round(score(q$coach_middle, q$coach_spread), 3), "\n")
 cat("Learned size of coach effects: record", round(ranges$model$tau_record, 3), " previous job", round(ranges$model$tau_from, 3), " noise", round(ranges$model$sigma, 2), "\n")
+
+# Three-year success of coordinators: each cycle predicted from hires whose three years were already over
+S <- success_history(h) %>% inner_join(h$history %>% select(year, Name, results, seasons, lead, hc, gap), by = c("year", "Name"))
+traits <- function(d) cbind(success_matrix(d), results = d$results, seasons = log(d$seasons), lead = log1p(d$lead), was_hc = d$hc > 0, out = d$gap - 1) * 1
+success <- map_dfr(2010:(season - SUCCESS_YEARS + 1), function(y) { a <- filter(S, year <= y - SUCCESS_YEARS); b <- filter(S, year == y)
+  b %>% mutate(team_only = predict_success(fit_success(a, FALSE), b, FALSE), with_head_coach = predict_success(fit_success(a), b),
+               with_candidate = predict_logit(fit_logit(traits(a), a$success, rep(1, nrow(a)), 10), traits(b))) })
+cat("\nThree-year success of coordinators hired 2010 to", season - SUCCESS_YEARS + 1, "\n")
+print(success %>% pivot_longer(team_only:with_candidate, names_to = "model", values_to = "p") %>% group_by(model) %>%
+        summarise(hires = n(), fit_per_100 = 100 * mean(success * log(p) + (1 - success) * log(1 - p)), correlation = cor(p, success)) %>% as.data.frame(), digits = 3)
+success_bands <- success %>% mutate(third = ntile(with_head_coach, 3)) %>% group_by(third) %>%
+  summarise(hires = n(), predicted = mean(with_head_coach), succeeded = mean(success), beat_expectations = mean(over > 0), lasted = mean(lasted | moved_up))
+print(as.data.frame(success_bands), digits = 2)
+write_csv(success_bands %>% mutate(across(predicted:lasted, ~ round(.x, 3))), "Coaching Outputs/coordinator_success_accuracy.csv")
 write_csv(ranking, "Coaching Outputs/hiring_accuracy.csv")
 
 # Every hire: where the lists had them, the opening, the range and what happened

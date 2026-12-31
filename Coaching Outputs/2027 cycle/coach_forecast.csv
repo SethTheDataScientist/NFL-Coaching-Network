@@ -1,535 +1,535 @@
 Name,team,role,sub,seasons_scored,lead_seasons,hiring_rating,chance_above_average_new_job,next_score_same_job,this_season_forecast,this_season_actual,record_vs_expected
-Andy Reid,Kansas City Chiefs,Head Coach,Head Coach,16,16,100,0.594,0.665,0.552,0.891,0.575
-Ben Johnson,Chicago Bears,Head Coach,Head Coach,13,5,100,0.564,0.71,0.628,0.984,0.645
-Joe Brady,Buffalo Bills,Head Coach,Head Coach,7,5,100,0.56,0.678,0.634,0.953,0.567
-Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,Offensive Coordinator,13,7,99,0.544,0.617,0.526,0.734,0.502
-Aden Durde,Seattle Seahawks,Defensive Coordinator,Defensive Coordinator,7,3,99,0.54,0.628,0.708,0.823,0.527
-Adam Stenavich,Green Bay Packers,Offensive Coordinator,Offensive Coordinator,10,5,99,0.528,0.592,0.662,0.641,0.416
-Brian Flores,Minnesota Vikings,Defensive Coordinator,Defensive Coordinator,14,7,99,0.527,0.658,0.641,0.952,0.488
-Kyle DeVan,Chicago Bears,Position Coach - Offense,Offensive Line Coach,2,0,99,0.525,0.613,0.688,0.917,0.379
-Klayton Adams,Dallas Cowboys,Offensive Coordinator,Offensive Coordinator,7,2,98,0.513,0.661,0.613,0.922,0.445
-Sean McVay,Los Angeles Rams,Head Coach,Head Coach,16,13,98,0.509,0.613,0.646,0.859,0.342
-Klay Kubiak,San Francisco 49ers,Offensive Coordinator,Offensive Coordinator,5,2,98,0.504,0.706,0.6,0.953,0.355
-Nick Sirianni,Philadelphia Eagles,Head Coach,Head Coach,14,9,98,0.502,0.484,0.607,0.453,0.309
-Leonard Hankerson,San Francisco 49ers,Specialist Coordinator,Offensive Passing Game Coordinator,5,0,98,0.502,0.625,0.568,0.978,0.389
-Marc Lubick,Buffalo Bills,Specialist Coach,Pass Game Specialist,11,0,98,0.501,0.525,0.543,0.938,0.395
-Todd Monken,Cleveland Browns,Head Coach,Head Coach,8,8,97,0.497,0.56,0.451,0.734,0.368
-Al Netter,New York Jets,Position Coach - Offense,Offensive Line Coach,1,0,97,0.496,0.714,,,0.42
-Mike Macdonald,Seattle Seahawks,Head Coach,Head Coach,9,5,97,0.493,0.619,0.713,0.828,0.371
-Dan Roushar,Chicago Bears,Position Coach - Offense,Offensive Line Coach,12,0,97,0.491,0.601,0.675,0.917,0.255
-Kyle Shanahan,San Francisco 49ers,Head Coach,Head Coach,16,16,97,0.488,0.685,0.576,0.922,0.282
-Anthony Campanile,Jacksonville Jaguars,Defensive Coordinator,Defensive Coordinator,7,2,96,0.483,0.665,0.546,0.984,0.389
-Harold Goodwin,Carolina Panthers,Specialist Coordinator,Offensive Run Game Coordinator,14,5,96,0.482,0.592,0.485,0.971,0.355
-Daronte Jones,Washington Commanders,Defensive Coordinator,Defensive Coordinator,10,1,96,0.48,0.533,0.421,0.726,0.373
-Chris Foerster,San Francisco 49ers,Position Coach - Offense,Offensive Line Coach,12,0,96,0.479,0.603,0.638,0.85,0.256
-Gerald Alexander,Minnesota Vikings,Specialist Coordinator,Defensive Passing Game Coordinator,7,0,96,0.478,0.556,0.494,0.98,0.328
-Jeff Howard,Seattle Seahawks,Position Coach - Defense,Defensive Backs Coach,7,0,95,0.477,0.506,0.517,0.758,0.315
-Jason Vrable,Green Bay Packers,Specialist Coordinator,Offensive Passing Game Coordinator,7,0,95,0.477,0.549,,,0.288
-Travis Switzer,Cleveland Browns,Offensive Coordinator,Offensive Coordinator,3,1,95,0.476,0.495,0.357,0.484,0.377
-Shea Tierney,Tennessee Titans,Position Coach - Offense,Quarterbacks Coach,6,0,95,0.475,0.447,0.553,0.942,0.374
-Karl Dunbar,New York Jets,Position Coach - Defense,Defensive Line Coach,14,0,95,0.475,0.546,0.531,0.35,0.321
-Cameron Clemmons,San Francisco 49ers,Position Coach - Offense,Tight Ends Coach,6,0,95,0.473,0.552,0.558,0.732,0.34
-Bobby Turner,San Francisco 49ers,Position Coach - Offense,Running Backs Coach,14,0,94,0.469,0.548,0.54,0.589,0.285
-Joe Graves,San Francisco 49ers,Specialist Coordinator,Offensive Run Game Coordinator,2,0,94,0.469,0.619,,,0.255
-Troy Walters,Cincinnati Bengals,Position Coach - Offense,Wide Receivers Coach,7,0,94,0.467,0.545,0.524,0.855,0.269
-"Pete Carmichael, Jr.",Buffalo Bills,Offensive Coordinator,Offensive Coordinator,14,14,94,0.466,0.637,,,0.165
-Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,Offensive Coordinator,8,3,94,0.465,0.672,0.516,0.859,0.236
-Daniel Bullocks,Green Bay Packers,Position Coach - Defense,Defensive Backs Coach,11,0,93,0.465,0.505,0.523,0.952,0.258
-DeMeco Ryans,Houston Texans,Head Coach,Head Coach,9,6,93,0.464,0.514,0.627,0.266,0.183
-Luke Steckel,Las Vegas Raiders,Position Coach - Offense,Tight Ends Coach,7,0,93,0.464,0.482,0.477,0.982,0.263
-John Harbaugh,New York Giants,Head Coach,Head Coach,16,16,93,0.464,0.465,0.477,0.359,0.139
-Frank Okam,Houston Texans,Position Coach - Defense,Defensive Line Coach,5,0,93,0.463,0.528,0.493,0.783,0.275
-Austin King,Denver Broncos,Position Coach - Offense,Tight Ends Coach,6,0,92,0.463,0.509,0.553,0.411,0.234
-Steve Heiden,New York Jets,Position Coach - Offense,Offensive Line Coach,9,0,92,0.462,0.7,0.46,0.983,0.261
-Tem Lukabu,Jacksonville Jaguars,Position Coach - Defense,Linebackers Coach,5,0,92,0.462,0.5,0.514,0.823,0.261
-Dave Merritt,Kansas City Chiefs,Position Coach - Defense,Defensive Backs Coach,16,0,92,0.461,0.509,0.523,0.629,0.244
-Liam Coen,Jacksonville Jaguars,Head Coach,Head Coach,7,4,92,0.461,0.599,0.579,0.797,0.224
-Chris Partridge,Seattle Seahawks,Specialist Coordinator,Defensive Run Game Coordinator,3,0,92,0.461,0.542,0.575,0.893,0.225
-Connor Lewis,Green Bay Packers,Specialist Coach,Pass Game Specialist,5,0,91,0.46,0.523,0.533,0.812,0.249
-Vinny DePalma,New England Patriots,Position Coach - Defense,Linebackers Coach,1,0,91,0.459,0.508,,,0.251
-Kevin Wilkins,Jacksonville Jaguars,Position Coach - Defense,Linebackers Coach,2,0,91,0.459,0.497,0.511,0.823,0.236
-Mike Moon,Cincinnati Bengals,Position Coach - Defense,Defensive Line Coach,1,0,91,0.459,0.551,,,0.245
-Steve Shimko,Dallas Cowboys,Position Coach - Offense,Quarterbacks Coach,3,0,91,0.459,0.432,0.455,0.788,0.238
-Will Harriger,Carolina Panthers,Position Coach - Offense,Quarterbacks Coach,6,0,90,0.457,0.382,0.515,0.981,0.263
-Brian Fleury,Seattle Seahawks,Offensive Coordinator,Offensive Coordinator,7,1,90,0.456,0.539,0.609,0.516,0.176
-Tom Manning,Indianapolis Colts,Position Coach - Offense,Tight Ends Coach,5,0,90,0.456,0.503,0.495,0.804,0.245
-Jerry Gray,San Francisco 49ers,Specialist Coordinator,Defensive Passing Game Coordinator,13,3,90,0.456,0.565,,,0.239
-Tom Melvin,Kansas City Chiefs,Position Coach - Offense,Tight Ends Coach,16,0,90,0.456,0.527,0.53,0.768,0.223
-George Edwards,Tampa Bay Buccaneers,Specialist Coordinator,Defensive Passing Game Coordinator,12,7,89,0.455,0.528,,,0.233
-Hank Fraley,Detroit Lions,Specialist Coordinator,Offensive Run Game Coordinator,12,0,89,0.454,0.584,0.582,0.794,0.151
-Eric Henderson,Washington Commanders,Specialist Coordinator,Defensive Run Game Coordinator,8,0,89,0.454,0.497,,,0.229
-Antwaan Randle El,Chicago Bears,Position Coach - Offense,Wide Receivers Coach,6,0,89,0.45,0.503,0.527,0.919,0.213
-Stephen Adegoke,Houston Texans,Position Coach - Defense,Defensive Backs Coach,4,0,89,0.45,0.527,0.502,0.371,0.221
-Mike Caldwell,Tampa Bay Buccaneers,Position Coach - Defense,Linebackers Coach,16,2,89,0.449,0.497,0.518,0.629,0.247
-Chris Shula,Los Angeles Rams,Defensive Coordinator,Defensive Coordinator,9,3,88,0.449,0.585,0.567,0.79,0.171
-Ray Brown,San Francisco 49ers,Position Coach - Defense,Defensive Backs Coach,2,0,88,0.448,0.533,0.526,0.984,0.202
-Press Taylor,Chicago Bears,Offensive Coordinator,Offensive Coordinator,8,4,88,0.446,0.591,0.549,0.891,0.207
-Zach Strief,Denver Broncos,Specialist Coordinator,Offensive Run Game Coordinator,6,0,88,0.446,0.506,0.545,0.559,0.17
-Matt LaFleur,Green Bay Packers,Head Coach,Head Coach,15,10,88,0.446,0.539,0.563,0.547,0.149
-Roman Sapolu,San Francisco 49ers,Position Coach - Offense,Offensive Line Coach,1,0,87,0.445,0.59,,,0.128
-Rob Grosso,Green Bay Packers,Position Coach - Offense,Wide Receivers Coach,1,0,87,0.445,0.511,,,0.197
-Noah Pauley,Green Bay Packers,Position Coach - Offense,Wide Receivers Coach,1,0,87,0.445,0.511,,,0.197
-Justin Hamilton,New England Patriots,Position Coach - Defense,Defensive Backs Coach,3,0,87,0.445,0.515,0.534,0.145,0.18
-Nate Ollie,Atlanta Falcons,Position Coach - Defense,Defensive Line Coach,8,0,87,0.444,0.517,0.506,0.917,0.183
-Jahri Evans,Pittsburgh Steelers,Position Coach - Offense,Offensive Line Coach,2,0,86,0.444,0.568,0.594,0.783,0.162
-Chris Watt,Indianapolis Colts,Position Coach - Offense,Offensive Line Coach,4,0,86,0.444,0.456,0.581,0.25,0.119
-Johnny Holland,San Francisco 49ers,Specialist Coordinator,Defensive Run Game Coordinator,12,0,86,0.443,0.557,0.513,0.821,0.164
-Tashard Choice,Detroit Lions,Position Coach - Offense,Running Backs Coach,2,0,86,0.443,0.533,0.532,0.768,0.168
-Chris Hewitt,Indianapolis Colts,Specialist Coordinator,Defensive Passing Game Coordinator,13,0,86,0.443,0.487,0.537,0.54,0.173
-Mike Kafka,Detroit Lions,Specialist Coordinator,Offensive Passing Game Coordinator,8,3,86,0.442,0.595,,,0.229
-Mike Smith (OLB coach),New England Patriots,Position Coach - Defense,Linebackers Coach,9,0,85,0.442,0.501,0.514,0.984,0.18
-Lou Ayeni,Denver Broncos,Position Coach - Offense,Running Backs Coach,4,0,85,0.442,0.497,0.517,0.911,0.178
-Justin Rascati,Cincinnati Bengals,Specialist Coordinator,Offensive Passing Game Coordinator,5,0,85,0.441,0.598,0.536,0.848,0.145
-Mike Rutenberg,Cleveland Browns,Defensive Coordinator,Defensive Coordinator,12,1,85,0.441,0.541,0.54,0.661,0.18
-J. T. Barrett,Chicago Bears,Position Coach - Offense,Quarterbacks Coach,4,0,85,0.441,0.489,0.418,0.481,0.188
-Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,Defensive Coordinator,14,13,84,0.44,0.615,0.503,0.919,0.148
-Michael Hodges,Cincinnati Bengals,Position Coach - Defense,Linebackers Coach,7,0,84,0.44,0.551,0.52,0.661,0.176
-Brad Kragthorpe,Cincinnati Bengals,Position Coach - Offense,Quarterbacks Coach,6,0,84,0.44,0.466,0.544,0.673,0.15
-Kyle Valero,New Orleans Saints,Position Coach - Offense,Wide Receivers Coach,8,0,84,0.439,0.526,0.513,0.887,0.175
-Andrew Mitchell,Tampa Bay Buccaneers,Position Coach - Offense,Offensive Line Coach,1,0,84,0.439,0.588,,,0.232
-Josh Grizzard,Philadelphia Eagles,Specialist Coordinator,Offensive Passing Game Coordinator,5,1,83,0.439,0.461,0.552,0.152,0.129
-Michael McCarthy,Cincinnati Bengals,Position Coach - Offense,Offensive Line Coach,2,0,83,0.439,0.642,0.444,0.95,0.216
-Josh McDaniels,New England Patriots,Offensive Coordinator,Offensive Coordinator,15,15,83,0.438,0.504,0.602,0.547,0.108
-Jerry Schuplinski,Houston Texans,Position Coach - Offense,Quarterbacks Coach,8,0,83,0.438,0.468,,,0.144
-Bobby April III,Buffalo Bills,Position Coach - Defense,Linebackers Coach,4,0,83,0.438,0.512,,,0.166
-Clint McMillan,New England Patriots,Position Coach - Defense,Defensive Line Coach,3,0,83,0.438,0.502,0.516,0.95,0.164
-Austin Gund,Buffalo Bills,Position Coach - Offense,Offensive Line Coach,2,0,82,0.438,0.509,0.546,0.683,0.121
-Al Harris,Chicago Bears,Specialist Coordinator,Defensive Passing Game Coordinator,12,0,82,0.437,0.534,0.513,0.94,0.149
-Ashton Grant,New England Patriots,Position Coach - Offense,Quarterbacks Coach,2,0,82,0.437,0.517,0.414,0.442,0.173
-Keary Colbert,Baltimore Ravens,Position Coach - Offense,Wide Receivers Coach,4,0,82,0.436,0.526,0.505,0.694,0.167
-Jim Leonhard,Buffalo Bills,Defensive Coordinator,Defensive Coordinator,3,1,82,0.436,0.531,0.501,0.694,0.158
-Mike Vrabel,New England Patriots,Head Coach,Head Coach,12,9,81,0.435,0.529,0.627,0.672,0.092
-Brian Picucci,Jacksonville Jaguars,Specialist Coordinator,Offensive Run Game Coordinator,3,0,81,0.435,0.529,0.539,0.912,0.149
-Junior Adams,Dallas Cowboys,Position Coach - Offense,Wide Receivers Coach,2,0,81,0.435,0.513,0.515,0.758,0.157
-Jason Tarver,Cleveland Browns,Specialist Coordinator,Defensive Run Game Coordinator,10,3,81,0.435,0.528,0.511,0.607,0.18
-Rashad Johnson,Tampa Bay Buccaneers,Position Coach - Defense,Defensive Backs Coach,2,0,81,0.434,0.484,0.497,0.855,0.149
-Matt Nagy,New York Giants,Offensive Coordinator,Offensive Coordinator,14,10,80,0.434,0.511,0.476,0.828,0.045
-Donald D'Alesio,New York Giants,Specialist Coordinator,Defensive Passing Game Coordinator,5,0,80,0.434,0.5,0.499,0.22,0.139
-Vance Joseph,Denver Broncos,Defensive Coordinator,Defensive Coordinator,14,11,80,0.434,0.533,0.585,0.5,0.133
-Andrew Janocko,Las Vegas Raiders,Offensive Coordinator,Offensive Coordinator,10,1,80,0.433,0.496,0.347,0.703,0.254
-Richard Angulo,Jacksonville Jaguars,Position Coach - Offense,Tight Ends Coach,12,0,80,0.433,0.517,0.528,0.625,0.134
-Scott Booker,New England Patriots,Position Coach - Defense,Defensive Backs Coach,6,0,80,0.433,0.51,0.525,0.145,0.13
-Kevin Carberry,Tampa Bay Buccaneers,Specialist Coordinator,Offensive Run Game Coordinator,8,0,79,0.433,0.468,0.473,0.735,0.126
-Shaun Dion Hamilton,Detroit Lions,Position Coach - Defense,Linebackers Coach,4,0,79,0.433,0.538,0.536,0.274,0.114
-Wendel Davis,Miami Dolphins,Position Coach - Defense,Linebackers Coach,1,0,79,0.432,0.495,,,0.14
-Al Washington,Miami Dolphins,Position Coach - Defense,Linebackers Coach,1,0,79,0.432,0.495,,,0.14
-Darryl Tapp,Washington Commanders,Position Coach - Defense,Defensive Line Coach,6,0,79,0.432,0.5,0.513,0.45,0.126
-Sean Payton,Denver Broncos,Head Coach,Head Coach,15,15,78,0.432,0.476,0.637,0.391,0.046
-Brian Natkin,New York Jets,Position Coach - Offense,Offensive Line Coach,6,0,78,0.431,0.692,0.448,0.983,0.163
-Wes Welker,Washington Commanders,Position Coach - Offense,Tight Ends Coach,7,0,78,0.429,0.509,,,0.127
-Anthony Perkins,Jacksonville Jaguars,Position Coach - Defense,Defensive Backs Coach,2,0,78,0.429,0.486,0.504,0.823,0.12
-Drew Lascari,Jacksonville Jaguars,Position Coach - Defense,Defensive Backs Coach,2,0,78,0.429,0.486,0.504,0.823,0.12
-Michael Pitre,Atlanta Falcons,Position Coach - Offense,Running Backs Coach,6,0,77,0.429,0.483,0.497,0.446,0.127
-Quinshon Odom,Seattle Seahawks,Position Coach - Offense,Offensive Line Coach,1,0,77,0.429,0.573,,,0.13
-Greg Scruggs,San Francisco 49ers,Position Coach - Defense,Defensive Line Coach,3,0,77,0.429,0.532,0.532,0.717,0.121
-Jason Houghtaling,New England Patriots,Position Coach - Offense,Offensive Line Coach,5,0,77,0.428,0.476,,,0.124
-George Banko,Washington Commanders,Position Coach - Defense,Linebackers Coach,1,0,77,0.428,0.495,,,0.123
-Davis Koetter,Cincinnati Bengals,Position Coach - Offense,Wide Receivers Coach,1,0,77,0.428,0.53,,,0.122
-Rob Moore,Carolina Panthers,Position Coach - Offense,Wide Receivers Coach,13,0,76,0.428,0.535,0.485,0.984,0.139
-Bobby Babich,Green Bay Packers,Specialist Coordinator,Defensive Passing Game Coordinator,12,2,76,0.428,0.514,0.511,0.46,0.124
-Nathan Scheelhaase,Los Angeles Rams,Offensive Coordinator,Offensive Coordinator,2,1,76,0.428,0.531,0.685,0.609,0.016
-Cato June,Indianapolis Colts,Position Coach - Defense,Linebackers Coach,5,0,76,0.428,0.496,0.516,0.694,0.117
-Mick Lombardi,San Francisco 49ers,Position Coach - Offense,Quarterbacks Coach,8,2,76,0.428,0.39,0.463,0.904,0.106
-Grant Udinski,Jacksonville Jaguars,Offensive Coordinator,Offensive Coordinator,3,2,75,0.427,0.553,0.58,0.672,0.103
-Kalon Humphries,Indianapolis Colts,Position Coach - Defense,Defensive Line Coach,1,0,75,0.427,0.495,,,0.12
-Michael Wilhoite,Denver Broncos,Position Coach - Defense,Defensive Line Coach,5,0,75,0.427,0.501,,,0.121
-Alfredo Roberts,New York Jets,Position Coach - Offense,Tight Ends Coach,15,0,75,0.426,0.542,0.464,0.946,0.127
-DeMarco Murray,Kansas City Chiefs,Position Coach - Offense,Running Backs Coach,1,0,75,0.426,0.515,,,0.119
-John Pagano,Washington Commanders,Position Coach - Defense,Linebackers Coach,9,5,74,0.426,0.497,,,0.146
-William Gay,Washington Commanders,Position Coach - Defense,Defensive Backs Coach,3,0,74,0.425,0.494,0.502,0.79,0.106
-Steve Oliver,Detroit Lions,Position Coach - Offense,Tight Ends Coach,4,0,74,0.425,0.524,0.542,0.196,0.017
-Pat Meyer,Buffalo Bills,Position Coach - Offense,Offensive Line Coach,12,0,74,0.425,0.511,0.55,0.683,0.146
-Greg Lewis,Tennessee Titans,Position Coach - Offense,Wide Receivers Coach,11,0,74,0.425,0.519,0.46,0.823,0.11
-Shane Toub,Washington Commanders,Position Coach - Offense,Offensive Line Coach,1,0,74,0.424,0.549,,,0.129
-David Blough,Washington Commanders,Offensive Coordinator,Offensive Coordinator,3,1,73,0.424,0.472,0.516,0.422,0.14
-Mario Jeberaeel,Las Vegas Raiders,Specialist Coordinator,Offensive Run Game Coordinator,3,0,73,0.424,0.484,,,0.177
-Bill Musgrave,New York Jets,Position Coach - Offense,Quarterbacks Coach,10,6,73,0.423,0.494,0.56,0.827,0.195
-Matt House,Kansas City Chiefs,Position Coach - Defense,Linebackers Coach,5,0,73,0.422,0.492,,,0.089
-Jamel Mutunga,Dallas Cowboys,Position Coach - Offense,Running Backs Coach,1,0,73,0.422,0.507,,,0.106
-Bobby King,Philadelphia Eagles,Position Coach - Defense,Linebackers Coach,15,0,72,0.422,0.506,0.511,0.016,0.095
-Dwayne Ledford,Baltimore Ravens,Specialist Coordinator,Offensive Run Game Coordinator,6,0,72,0.422,0.507,0.464,0.618,0.122
-Ladell Betts,Miami Dolphins,Position Coach - Offense,Running Backs Coach,2,0,72,0.421,0.463,0.491,0.661,0.11
-K. J. Wright,San Francisco 49ers,Position Coach - Defense,Linebackers Coach,1,0,72,0.421,0.528,,,0.093
-Dino Vasso,Houston Texans,Position Coach - Defense,Defensive Backs Coach,7,0,72,0.421,0.515,0.485,0.371,0.096
-Corey Matthaei,Kansas City Chiefs,Position Coach - Offense,Offensive Line Coach,12,0,71,0.421,0.364,0.552,0.017,0.024
-Davis Webb,Denver Broncos,Offensive Coordinator,Offensive Coordinator,4,1,71,0.42,0.504,0.531,0.578,0.081
-Jonathan Krause,Miami Dolphins,Position Coach - Offense,Wide Receivers Coach,2,0,71,0.42,0.459,0.483,0.79,0.091
-Kacy Rodgers,Detroit Lions,Specialist Coordinator,Defensive Run Game Coordinator,16,4,71,0.42,0.52,0.574,0.536,0.076
-Aaron Whitecotton,Tennessee Titans,Position Coach - Defense,Defensive Line Coach,10,0,71,0.42,0.521,0.507,0.65,0.107
-Eddie Faulkner,Baltimore Ravens,Position Coach - Offense,Running Backs Coach,8,0,71,0.42,0.528,0.516,0.054,0.096
-Chad Hall,New York Giants,Position Coach - Offense,Wide Receivers Coach,8,0,70,0.419,0.478,0.489,0.339,0.11
-Dan Shamash,Los Angeles Rams,Position Coach - Offense,Tight Ends Coach,3,0,70,0.419,0.501,0.564,0.661,0.078
-Todd Bowles,Tampa Bay Buccaneers,Head Coach,Head Coach,16,15,70,0.419,0.521,0.438,0.703,0.075
-Robert Prince,Atlanta Falcons,Position Coach - Offense,Wide Receivers Coach,13,0,70,0.419,0.475,0.49,0.629,0.066
-Brad Idzik,Carolina Panthers,Offensive Coordinator,Offensive Coordinator,8,3,70,0.419,0.625,0.444,0.766,0.179
-Omar Young,Las Vegas Raiders,Position Coach - Offense,Running Backs Coach,2,0,69,0.419,0.472,,,0.094
-Jordan Salkin,Cincinnati Bengals,Position Coach - Offense,Quarterbacks Coach,2,0,69,0.419,0.459,0.539,0.673,0.077
-Bobby Engram,Washington Commanders,Position Coach - Offense,Wide Receivers Coach,11,0,69,0.419,0.504,0.49,0.5,0.099
-Justin Peelle,Tampa Bay Buccaneers,Position Coach - Offense,Tight Ends Coach,14,0,69,0.419,0.506,0.482,0.554,0.089
-Drew Petzing,Detroit Lions,Offensive Coordinator,Offensive Coordinator,12,4,69,0.418,0.632,0.552,0.797,0.085
-Jeff Ulbrich,Atlanta Falcons,Defensive Coordinator,Defensive Coordinator,10,5,68,0.418,0.484,0.545,0.435,0.127
-Scottie Montgomery,Detroit Lions,Position Coach - Offense,Wide Receivers Coach,8,0,68,0.418,0.526,0.53,0.371,0.062
-Tony Sorrentino,Arizona Cardinals,Position Coach - Offense,Wide Receivers Coach,6,0,68,0.418,0.497,0.489,0.726,0.069
-Jacques Cesaire,Cleveland Browns,Position Coach - Defense,Defensive Line Coach,7,0,68,0.417,0.516,0.471,0.25,0.098
-Chuka Ndulue,Miami Dolphins,Position Coach - Defense,Defensive Line Coach,1,0,68,0.417,0.491,,,0.076
-Ken Dorsey,Dallas Cowboys,Specialist Coach,Pass Game Specialist,13,3,68,0.417,0.542,0.526,0.688,0.029
-Mike Mickens,Baltimore Ravens,Specialist Coordinator,Defensive Passing Game Coordinator,1,0,67,0.417,0.488,,,0.081
-Scott Tolzien,New Orleans Saints,Position Coach - Offense,Quarterbacks Coach,4,0,67,0.417,0.479,0.459,0.75,0.088
-Patrick Graham,Pittsburgh Steelers,Defensive Coordinator,Defensive Coordinator,16,8,67,0.416,0.576,0.484,0.855,0.129
-Derek Warehime,Minnesota Vikings,Position Coach - Offense,Offensive Line Coach,1,0,67,0.416,0.574,,,0.06
-Scott Peters,Cincinnati Bengals,Position Coach - Offense,Offensive Line Coach,7,0,67,0.415,0.631,0.44,0.95,0.093
-Patrick Toney,Atlanta Falcons,Specialist Coordinator,Defensive Passing Game Coordinator,4,0,66,0.415,0.491,0.489,0.62,0.067
-Zac Etheridge,Arizona Cardinals,Position Coach - Defense,Defensive Backs Coach,1,0,66,0.415,0.513,,,0.071
-Dennis Johnson,New York Giants,Position Coach - Defense,Defensive Line Coach,3,0,66,0.415,0.505,0.504,0.483,0.068
-A.C. Carter,Carolina Panthers,Position Coach - Defense,Defensive Line Coach,4,0,66,0.414,0.535,0.509,0.217,0.07
-Rod Wilson,Arizona Cardinals,Position Coach - Defense,Linebackers Coach,3,0,66,0.414,0.517,0.508,0.403,0.072
-Kris Kocurek,San Francisco 49ers,Position Coach - Defense,Defensive Line Coach,16,0,65,0.414,0.524,0.523,0.717,0.043
-Rod Wright,Houston Texans,Specialist Coordinator,Defensive Run Game Coordinator,4,0,65,0.414,0.53,0.583,0.107,0.05
-Tony Sparano Jr.,Indianapolis Colts,Position Coach - Offense,Offensive Line Coach,12,0,65,0.414,0.447,0.567,0.25,0.037
-Addison Lynch,New York Giants,Position Coach - Defense,Defensive Backs Coach,4,0,65,0.413,0.507,0.508,0.274,0.068
-Keenan McCardell,Minnesota Vikings,Position Coach - Offense,Wide Receivers Coach,11,0,65,0.413,0.54,0.5,0.435,0.045
-Jake Peetz,Seattle Seahawks,Specialist Coordinator,Offensive Passing Game Coordinator,7,0,65,0.413,0.517,0.544,0.761,0.043
-Matt Merritt,Arizona Cardinals,Position Coach - Offense,Running Backs Coach,1,0,64,0.413,0.497,,,0.064
-Prentice Gill,Baltimore Ravens,Position Coach - Offense,Wide Receivers Coach,1,0,64,0.413,0.516,,,0.07
-Michael Hunter,Los Angeles Rams,Position Coach - Defense,Defensive Backs Coach,1,0,64,0.413,0.489,,,0.046
-Seth Ryan,New York Jets,Specialist Coordinator,Offensive Passing Game Coordinator,6,0,64,0.412,0.534,0.449,0.37,0.088
-Chris Beake,Los Angeles Rams,Position Coach - Defense,Defensive Backs Coach,7,0,64,0.412,0.491,0.524,0.694,0.059
-Luke Stocker,Tennessee Titans,Position Coach - Offense,Tight Ends Coach,3,0,63,0.412,0.519,0.464,0.482,0.071
-James Campen,Pittsburgh Steelers,Position Coach - Offense,Offensive Line Coach,14,0,63,0.412,0.553,,,0.012
-Alec Osborne,Arizona Cardinals,Position Coach - Defense,Defensive Line Coach,1,0,63,0.412,0.512,,,0.057
-Pete Kwiatkowski,Arizona Cardinals,Position Coach - Defense,Defensive Line Coach,1,0,63,0.412,0.512,,,0.057
-Tom Donatell,Washington Commanders,Position Coach - Defense,Defensive Backs Coach,6,0,63,0.411,0.488,0.496,0.79,0.048
-Dan Campbell,Detroit Lions,Head Coach,Head Coach,15,6,62,0.411,0.574,0.463,0.609,0.042
-Mike LaFleur,Arizona Cardinals,Head Coach,Head Coach,10,6,62,0.411,0.37,0.47,0.078,0.119
-DeMarcus Covington,Green Bay Packers,Specialist Coordinator,Defensive Run Game Coordinator,8,1,62,0.411,0.499,0.449,0.75,0.034
-Matt Burke,Houston Texans,Defensive Coordinator,Defensive Coordinator,14,6,62,0.411,0.518,0.636,0.306,-0
-Dan Quinn,Washington Commanders,Head Coach,Head Coach,14,14,62,0.411,0.499,0.436,0.578,0.043
-Jeremiah Washburn,Philadelphia Eagles,Position Coach - Defense,Defensive Line Coach,13,0,62,0.411,0.498,0.504,0.017,0.027
-Matt Jones,Atlanta Falcons,Position Coach - Offense,Offensive Line Coach,2,0,61,0.41,0.492,,,0.068
-Duce Staley,Cleveland Browns,Position Coach - Offense,Running Backs Coach,14,0,61,0.41,0.49,0.464,0.982,0.051
-Ronnie Regula,Cincinnati Bengals,Position Coach - Defense,Linebackers Coach,1,0,61,0.41,0.538,,,0.042
-Austin Clark,Miami Dolphins,Position Coach - Defense,Defensive Line Coach,7,0,61,0.41,0.488,0.503,0.75,0.044
-Vic Fangio,Philadelphia Eagles,Defensive Coordinator,Defensive Coordinator,15,15,61,0.409,0.438,0.591,0.113,-0.012
-Tanzel Smart,Tennessee Titans,Position Coach - Defense,Defensive Line Coach,1,0,60,0.409,0.515,,,0.043
-Ron Gould,Los Angeles Rams,Position Coach - Offense,Running Backs Coach,4,0,60,0.409,0.497,0.562,0.625,0.037
-Andy Heck,Kansas City Chiefs,Position Coach - Offense,Offensive Line Coach,16,0,60,0.409,0.36,0.545,0.017,-0.017
-John Benton,Seattle Seahawks,Position Coach - Offense,Offensive Line Coach,15,0,60,0.409,0.568,0.501,0.75,0.082
-Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,Offensive Coordinator,13,8,60,0.409,0.392,0.602,0.109,0.094
-Brendan Daly,Kansas City Chiefs,Position Coach - Defense,Linebackers Coach,15,0,59,0.409,0.483,0.488,0.726,0.007
-Billy Davis,Houston Texans,Position Coach - Defense,Linebackers Coach,12,3,59,0.409,0.51,0.483,0.597,0.075
-Jesse Minter,Baltimore Ravens,Head Coach,Head Coach,5,3,59,0.408,0.447,0.487,0.172,0.055
-Adam Fuller,Los Angeles Chargers,Position Coach - Defense,Defensive Backs Coach,2,0,59,0.408,0.476,0.492,0.306,0.045
-Klint Kubiak,Las Vegas Raiders,Head Coach,Head Coach,8,4,59,0.408,0.467,0.41,0.516,0.067
-Bush Hamdan,Miami Dolphins,Position Coach - Offense,Quarterbacks Coach,2,0,59,0.407,0.465,,,0.044
-Marion Hobby,Indianapolis Colts,Position Coach - Defense,Defensive Line Coach,9,0,58,0.407,0.487,,,0.042
-Isaac Williams,Tennessee Titans,Position Coach - Offense,Offensive Line Coach,5,0,58,0.407,0.437,0.517,0.117,0.023
-Robert Kugler,Pittsburgh Steelers,Position Coach - Offense,Tight Ends Coach,5,0,58,0.407,0.5,0.513,0.696,0.091
-Julian Campenni,Los Angeles Chargers,Position Coach - Defense,Defensive Line Coach,1,0,58,0.407,0.473,,,0.046
-Tim Kelly,New York Giants,Position Coach - Offense,Tight Ends Coach,10,5,58,0.407,0.468,0.467,0.911,0.084
-Jim Harbaugh,Los Angeles Chargers,Head Coach,Head Coach,7,7,57,0.407,0.385,0.527,0.297,-0.02
-Zak Kuhr,New England Patriots,Defensive Coordinator,Defensive Coordinator,5,1,57,0.406,0.501,0.583,0.565,-0.013
-Shane Steichen,Indianapolis Colts,Head Coach,Head Coach,11,8,57,0.406,0.428,0.523,0.328,0.07
-Robert Livingston,Denver Broncos,Specialist Coordinator,Defensive Passing Game Coordinator,9,0,57,0.406,0.51,,,0.017
-Steve Clinkscale,Los Angeles Chargers,Specialist Coordinator,Defensive Passing Game Coordinator,3,0,57,0.405,0.466,0.524,0.26,0.032
-Mark Brunell,Detroit Lions,Position Coach - Offense,Quarterbacks Coach,6,0,56,0.405,0.462,0.513,0.635,-0.002
-DJ Mangas,Buffalo Bills,Position Coach - Offense,Wide Receivers Coach,1,0,56,0.405,0.478,,,0.039
-Jay Valai,Buffalo Bills,Position Coach - Defense,Defensive Backs Coach,1,0,56,0.405,0.505,,,0.03
-Brian Daboll,Tennessee Titans,Offensive Coordinator,Offensive Coordinator,14,11,56,0.405,0.467,0.397,0.203,0.114
-Edgar Bennett,Jacksonville Jaguars,Position Coach - Offense,Wide Receivers Coach,16,3,56,0.405,0.506,0.513,0.306,-0.009
-Raheem Morris,San Francisco 49ers,Defensive Coordinator,Defensive Coordinator,16,8,56,0.403,0.574,0.477,0.758,0.018
-Jeff Blasko,Cleveland Browns,Specialist Coordinator,Offensive Run Game Coordinator,9,0,55,0.403,0.476,0.4,0.265,-0.016
-JJ Clark,Dallas Cowboys,Position Coach - Defense,Linebackers Coach,1,0,55,0.403,0.555,,,0.005
-Chidera Uzo–Diribe,Dallas Cowboys,Position Coach - Defense,Linebackers Coach,1,0,55,0.403,0.555,,,0.005
-Scott Symons,Dallas Cowboys,Position Coach - Defense,Linebackers Coach,1,0,55,0.403,0.555,,,0.005
-John Egorugwu,Buffalo Bills,Position Coach - Defense,Linebackers Coach,5,0,55,0.403,0.499,0.493,0.952,0.035
-Tiquan Underwood,Houston Texans,Position Coach - Offense,Wide Receivers Coach,3,0,54,0.403,0.536,0.504,0.565,0.023
-Christian Jones,Cleveland Browns,Position Coach - Offense,Wide Receivers Coach,2,0,54,0.402,0.496,0.479,0.532,0.021
-Frisman Jackson,Seattle Seahawks,Position Coach - Offense,Wide Receivers Coach,8,0,54,0.402,0.518,0.527,0.274,0.007
-Ricky Manning Jr.,Atlanta Falcons,Position Coach - Defense,Defensive Backs Coach,4,0,54,0.402,0.507,,,0.022
-Ken Norton Jr.,Washington Commanders,Position Coach - Defense,Linebackers Coach,14,7,54,0.402,0.484,0.497,0.855,0.018
-Nick Jones,Atlanta Falcons,Position Coach - Offense,Offensive Line Coach,2,0,53,0.402,0.482,0.475,0.55,-0.025
-Domata Peko,Pittsburgh Steelers,Position Coach - Defense,Defensive Line Coach,1,0,53,0.402,0.476,,,0.014
-Tyke Tolbert,Miami Dolphins,Position Coach - Offense,Wide Receivers Coach,16,0,53,0.402,0.455,0.482,0.79,0.054
-Eric Studesville,Chicago Bears,Position Coach - Offense,Running Backs Coach,16,1,53,0.401,0.49,0.515,0.482,0.025
-Jake Moreland,Arizona Cardinals,Position Coach - Offense,Tight Ends Coach,6,0,53,0.401,0.493,0.48,0.589,0.02
-George Warhop,Cleveland Browns,Position Coach - Offense,Offensive Line Coach,14,0,53,0.401,0.583,0.319,0.883,0.051
-Israel Woolfork,Baltimore Ravens,Position Coach - Offense,Quarterbacks Coach,4,0,52,0.401,0.476,0.568,0.712,-0.006
-Harland Bower,Baltimore Ravens,Position Coach - Defense,Linebackers Coach,1,0,52,0.401,0.49,,,0.013
-John Wozniak,Cleveland Browns,Position Coach - Offense,Wide Receivers Coach,1,0,52,0.401,0.495,,,0.017
-Todd Downing,New England Patriots,Position Coach - Offense,Wide Receivers Coach,16,3,52,0.401,0.491,0.514,0.468,0.009
-Brian Callahan,New York Giants,Specialist Coordinator,Offensive Passing Game Coordinator,11,7,52,0.4,0.479,0.446,0.891,0.048
-Ryan Downard,Miami Dolphins,Specialist Coordinator,Defensive Passing Game Coordinator,8,0,51,0.4,0.453,0.512,0.34,0.015
-Justin Hill,Cincinnati Bengals,Position Coach - Offense,Running Backs Coach,6,0,51,0.4,0.525,0.515,0.232,-0.002
-Kelvin Sheppard,Detroit Lions,Defensive Coordinator,Defensive Coordinator,6,2,51,0.4,0.495,0.539,0.339,-0.048
-Jordan Traylor,Minnesota Vikings,Position Coach - Offense,Quarterbacks Coach,1,0,51,0.4,0.558,,,0.003
-Zack Grossi,Baltimore Ravens,Position Coach - Offense,Tight Ends Coach,3,0,51,0.4,0.515,0.501,0.339,0.02
-Eric Dickerson,Philadelphia Eagles,Position Coach - Offense,Tight Ends Coach,1,0,50,0.4,0.497,,,0.002
-Karl Scott,Seattle Seahawks,Specialist Coordinator,Defensive Passing Game Coordinator,6,0,50,0.399,0.523,0.531,0.74,-0.011
-Shane Waldron,Jacksonville Jaguars,Specialist Coordinator,Offensive Passing Game Coordinator,10,4,50,0.399,0.52,0.526,0.63,-0.017
-Chad Morton,Jacksonville Jaguars,Position Coach - Offense,Running Backs Coach,8,0,50,0.399,0.5,0.522,0.875,0.002
-Brian Young,New Orleans Saints,Position Coach - Defense,Defensive Line Coach,4,0,50,0.399,0.514,0.481,0.417,0.011
-Nic McKissic–Luke,New York Jets,Position Coach - Offense,Running Backs Coach,2,0,50,0.399,0.539,0.465,0.411,0.013
-Rick Dennison,Las Vegas Raiders,Position Coach - Offense,Offensive Line Coach,12,6,49,0.399,0.471,0.367,0.517,0.036
-Dave Canales,Carolina Panthers,Head Coach,Head Coach,11,4,49,0.398,0.512,0.534,0.234,0.053
-Andre Coleman,Washington Commanders,Position Coach - Offense,Wide Receivers Coach,1,0,49,0.398,0.495,,,0.012
-Sean Spence,Los Angeles Chargers,Position Coach - Defense,Linebackers Coach,1,0,49,0.398,0.47,,,0.005
-Dylan Roney,Los Angeles Chargers,Position Coach - Defense,Linebackers Coach,1,0,49,0.398,0.47,,,0.005
-Matt Feeney,Arizona Cardinals,Position Coach - Defense,Linebackers Coach,3,0,48,0.398,0.509,0.497,0.403,-0.007
-Tim Atkins,Tampa Bay Buccaneers,Position Coach - Defense,Defensive Backs Coach,4,0,48,0.398,0.468,,,-0.008
-Bobby Slowik,Miami Dolphins,Offensive Coordinator,Offensive Coordinator,6,3,48,0.397,0.375,0.465,0.391,0.035
-John Van Dam,Jacksonville Jaguars,Specialist Coach,Pass Game Specialist,4,0,48,0.397,0.489,0.517,0.438,-0.017
-Marquand Manuel,Tennessee Titans,Position Coach - Defense,Defensive Backs Coach,9,2,48,0.397,0.512,0.503,0.468,0.002
-Zac Taylor,Cincinnati Bengals,Head Coach,Head Coach,14,9,47,0.397,0.606,0.407,0.766,0.005
-Robbie Picazo,Chicago Bears,Position Coach - Offense,Quarterbacks Coach,1,0,47,0.397,0.47,,,0.008
-Justin Outten,Seattle Seahawks,Specialist Coordinator,Offensive Run Game Coordinator,8,1,47,0.397,0.523,0.553,0.206,-0.013
-Jason Simmons,Pittsburgh Steelers,Specialist Coordinator,Defensive Passing Game Coordinator,9,0,47,0.397,0.514,0.48,0.82,0.016
-Drew Terrell,Buffalo Bills,Position Coach - Offense,Wide Receivers Coach,7,0,47,0.396,0.475,0.515,0.597,0.018
-Greg Austin,Philadelphia Eagles,Position Coach - Offense,Offensive Line Coach,6,0,47,0.396,0.494,0.534,0.45,-0.023
-Tyson Prince,Seattle Seahawks,Position Coach - Offense,Quarterbacks Coach,2,0,46,0.396,0.537,,,-0.011
-Chris Harris,New York Jets,Specialist Coordinator,Defensive Passing Game Coordinator,10,0,46,0.396,0.51,0.442,0.38,0.019
-C. J. Ah You,Pittsburgh Steelers,Position Coach - Defense,Linebackers Coach,1,0,46,0.396,0.475,,,-0.003
-Dalton Hilliard,Tennessee Titans,Position Coach - Defense,Defensive Backs Coach,1,0,46,0.396,0.511,,,-0.01
-Dennis Allen,Chicago Bears,Defensive Coordinator,Defensive Coordinator,16,16,46,0.396,0.574,0.474,0.887,0.035
-Jeff Kastl,Tampa Bay Buccaneers,Position Coach - Offense,Tight Ends Coach,2,0,45,0.396,0.497,0.471,0.554,-0.001
-Bobby Johnson,Cleveland Browns,Position Coach - Offense,Offensive Line Coach,16,0,45,0.396,0.586,0.326,0.883,0.084
-Brandon Staley,New Orleans Saints,Defensive Coordinator,Defensive Coordinator,9,6,45,0.395,0.458,0.542,0.145,0.001
-Keith Williams,New Orleans Saints,Position Coach - Offense,Wide Receivers Coach,8,0,45,0.395,0.507,0.491,0.887,-0.014
-Bernie Parmalee,Carolina Panthers,Position Coach - Offense,Running Backs Coach,13,0,45,0.395,0.523,0.48,0.946,0.006
-Ben Bolling,New York Jets,Position Coach - Defense,Linebackers Coach,2,0,44,0.394,0.514,0.509,0.242,-0.003
-Joe Coniglio,Los Angeles Rams,Position Coach - Defense,Linebackers Coach,4,0,44,0.394,0.489,0.542,0.113,-0.027
-Derron Montgomery,Minnesota Vikings,Position Coach - Offense,Wide Receivers Coach,1,0,44,0.394,0.533,,,-0.022
-Chase Haslett,New Orleans Saints,Position Coach - Offense,Tight Ends Coach,4,0,44,0.394,0.516,0.514,0.125,-0.032
-Spencer Whipple,Jacksonville Jaguars,Position Coach - Offense,Quarterbacks Coach,7,0,44,0.394,0.543,0.413,0.25,-0.015
-Shawn Flaherty,Baltimore Ravens,Position Coach - Offense,Offensive Line Coach,4,0,44,0.394,0.397,,,-0.054
-Joe Bleymaier,Kansas City Chiefs,Specialist Coordinator,Offensive Passing Game Coordinator,8,0,43,0.393,0.534,0.511,0.413,-0.068
-David Shaw,Detroit Lions,Specialist Coach,Pass Game Specialist,2,0,43,0.393,0.529,0.526,0.562,-0.061
-Matt O'Donnell,Baltimore Ravens,Position Coach - Defense,Linebackers Coach,2,0,43,0.393,0.486,0.512,0.532,-0.019
-Sam Siefkes,Green Bay Packers,Position Coach - Defense,Linebackers Coach,4,0,43,0.393,0.48,,,-0.028
-Cristian Garcia,Arizona Cardinals,Position Coach - Defense,Defensive Backs Coach,3,0,43,0.392,0.503,0.486,0.726,-0.026
-Danny Breyer,Cleveland Browns,Specialist Coordinator,Offensive Passing Game Coordinator,2,0,42,0.392,0.473,,,0.017
-Justin Hood,Atlanta Falcons,Position Coach - Defense,Defensive Backs Coach,3,0,42,0.392,0.501,0.495,0.5,-0.036
-Mike Bercovici,Carolina Panthers,Specialist Coordinator,Offensive Passing Game Coordinator,2,0,42,0.392,0.569,0.461,0.543,-0.01
-Chenzo Funari,Minnesota Vikings,Position Coach - Defense,Defensive Backs Coach,1,0,42,0.392,0.461,,,-0.011
-Todd Wash,Carolina Panthers,Defensive Coordinator,Defensive Coordinator,16,6,42,0.391,0.501,0.471,0.468,-0.008
-Cory Undlin,Houston Texans,Specialist Coordinator,Defensive Passing Game Coordinator,15,1,41,0.39,0.515,0.525,0.3,-0.035
-Roy Anderson,Philadelphia Eagles,Position Coach - Defense,Defensive Backs Coach,14,0,41,0.39,0.487,0.497,0.21,-0.027
-Nick Holz,Las Vegas Raiders,Specialist Coordinator,Offensive Passing Game Coordinator,6,2,41,0.39,0.458,0.379,0.935,0.049
-Reggie Wayne,Indianapolis Colts,Position Coach - Offense,Wide Receivers Coach,5,0,41,0.39,0.483,0.485,0.177,-0.026
-Max McCaffrey,Los Angeles Chargers,Position Coach - Offense,Running Backs Coach,1,0,41,0.389,0.45,,,-0.046
-Keith Carter,Minnesota Vikings,Position Coach - Offense,Offensive Line Coach,12,0,41,0.389,0.564,0.498,0.65,-0.038
-Curtis Modkins,Minnesota Vikings,Specialist Coordinator,Offensive Run Game Coordinator,16,3,40,0.389,0.481,0.444,0.5,-0.031
-Josh Bynes,Seattle Seahawks,Position Coach - Defense,Linebackers Coach,1,0,40,0.389,0.475,,,-0.034
-Bruce Gradkowski,Detroit Lions,Position Coach - Offense,Wide Receivers Coach,1,0,40,0.389,0.515,,,-0.053
-Ryan Smith,Dallas Cowboys,Position Coach - Defense,Defensive Backs Coach,4,0,40,0.389,0.554,0.53,0.242,-0.051
-Grant Newsome,New York Giants,Position Coach - Offense,Offensive Line Coach,1,0,40,0.389,0.444,,,-0.047
-Derrick LeBlanc,Jacksonville Jaguars,Position Coach - Defense,Defensive Line Coach,5,0,39,0.388,0.474,0.509,0.517,-0.036
-Aaron Moorehead,Philadelphia Eagles,Position Coach - Offense,Wide Receivers Coach,7,0,39,0.388,0.496,0.521,0.145,-0.049
-Adam Gase,Los Angeles Chargers,Specialist Coach,Pass Game Specialist,11,8,39,0.388,0.446,,,-0.007
-Skip Peete,Tampa Bay Buccaneers,Position Coach - Offense,Running Backs Coach,15,0,39,0.388,0.498,0.474,0.161,-0.041
-Ben Sirmans,Green Bay Packers,Position Coach - Offense,Running Backs Coach,15,0,39,0.388,0.503,0.521,0.018,-0.041
-Mike Siravo,Minnesota Vikings,Position Coach - Defense,Linebackers Coach,7,0,38,0.388,0.463,0.487,0.145,-0.024
-Jeremy Garrett,Chicago Bears,Position Coach - Defense,Defensive Line Coach,5,0,38,0.387,0.482,0.5,0.883,-0.042
-John Morton,Denver Broncos,Specialist Coordinator,Offensive Passing Game Coordinator,11,2,38,0.387,0.477,0.496,0.717,-0.081
-Stephen Bravo–Brown,Dallas Cowboys,Position Coach - Offense,Wide Receivers Coach,2,0,38,0.387,0.492,0.488,0.758,-0.048
-Robert Blanton,New Orleans Saints,Position Coach - Defense,Defensive Backs Coach,1,0,38,0.387,0.51,,,-0.041
-Renaldo Hill,Carolina Panthers,Position Coach - Defense,Defensive Backs Coach,8,2,38,0.387,0.515,0.48,0.919,-0.034
-David Girardi,Kansas City Chiefs,Position Coach - Offense,Quarterbacks Coach,6,0,37,0.387,0.499,0.566,0.404,-0.098
-Joe Gilbert,Carolina Panthers,Position Coach - Offense,Offensive Line Coach,13,0,37,0.386,0.462,0.548,0.217,-0.084
-Matt Applebaum,Miami Dolphins,Position Coach - Offense,Offensive Line Coach,2,0,37,0.386,0.419,,,-0.028
-Jim Dray,Chicago Bears,Position Coach - Offense,Tight Ends Coach,5,0,37,0.386,0.487,0.511,0.161,-0.047
-Mathieu Araujo,Jacksonville Jaguars,Specialist Coordinator,Defensive Passing Game Coordinator,5,0,37,0.386,0.538,0.488,0.9,-0.055
-Matt Robinson,Las Vegas Raiders,Position Coach - Defense,Defensive Backs Coach,3,0,36,0.386,0.519,0.457,0.565,-0.044
-Brian Allen,Los Angeles Rams,Position Coach - Offense,Offensive Line Coach,1,0,36,0.385,0.46,,,-0.114
-Mack Brown,Seattle Seahawks,Position Coach - Offense,Tight Ends Coach,3,0,36,0.385,0.511,0.53,0.268,-0.066
-Kevin O'Connell,Minnesota Vikings,Head Coach,Head Coach,11,8,36,0.385,0.53,0.454,0.641,-0.051
-Rob Boras,Buffalo Bills,Specialist Coordinator,Offensive Run Game Coordinator,16,2,36,0.385,0.539,0.547,0.676,-0.044
-James Bettcher,Indianapolis Colts,Position Coach - Defense,Linebackers Coach,13,5,35,0.385,0.478,0.496,0.694,-0.069
-Darnell Stapleton,Washington Commanders,Position Coach - Offense,Offensive Line Coach,3,0,35,0.385,0.535,0.451,0.717,-0.009
-Thad Bogardus,Minnesota Vikings,Position Coach - Defense,Linebackers Coach,7,0,35,0.384,0.462,0.486,0.145,-0.036
-Zach Orr,Seattle Seahawks,Position Coach - Defense,Linebackers Coach,6,2,35,0.384,0.463,0.484,0.371,-0.145
-Ejiro Evero,Carolina Panthers,Defensive Coordinator,Defensive Coordinator,10,5,35,0.384,0.502,0.472,0.468,0.006
-Sanjay Lal,Los Angeles Chargers,Position Coach - Offense,Wide Receivers Coach,15,0,35,0.384,0.455,0.508,0.016,-0.072
-Kyle Shurmur,Buffalo Bills,Position Coach - Offense,Quarterbacks Coach,1,0,34,0.383,0.461,,,-0.075
-Chris Morgan,Denver Broncos,Position Coach - Offense,Offensive Line Coach,15,0,34,0.383,0.483,0.62,0.583,-0.151
-Barrett Ruud,Atlanta Falcons,Position Coach - Defense,Linebackers Coach,3,0,34,0.383,0.503,0.496,0.081,-0.075
-Grady Brown,New Orleans Saints,Position Coach - Defense,Defensive Backs Coach,6,0,34,0.383,0.51,0.479,0.339,-0.045
-Mike McCarthy,Pittsburgh Steelers,Head Coach,Head Coach,14,14,34,0.383,0.449,,,-0.123
-Terrance Jamison,Buffalo Bills,Position Coach - Defense,Defensive Line Coach,1,0,33,0.382,0.498,,,-0.074
-Dave Borgonzi,Tennessee Titans,Position Coach - Defense,Linebackers Coach,9,0,33,0.382,0.498,0.471,0.919,-0.073
-Jordan Kovacs,Cincinnati Bengals,Position Coach - Defense,Defensive Backs Coach,5,0,33,0.382,0.529,0.497,0.435,-0.075
-Kevin Patullo,Miami Dolphins,Specialist Coordinator,Offensive Passing Game Coordinator,11,1,33,0.382,0.4,0.483,0.326,-0.1
-Zach Yenser,Miami Dolphins,Position Coach - Offense,Offensive Line Coach,6,0,33,0.382,0.418,0.456,0.283,-0.04
-Ronald Curry,Denver Broncos,Position Coach - Offense,Wide Receivers Coach,9,0,32,0.382,0.479,0.503,0.21,-0.091
-Greg Williams,Los Angeles Rams,Position Coach - Defense,Linebackers Coach,16,0,32,0.382,0.486,0.532,0.113,-0.064
-Matt Edwards,Jacksonville Jaguars,Position Coach - Defense,Defensive Line Coach,3,0,32,0.382,0.47,0.501,0.517,-0.071
-Michael Byrne,Seattle Seahawks,Position Coach - Offense,Tight Ends Coach,1,0,32,0.381,0.509,,,-0.085
-Jonathan Decoster,New England Patriots,Position Coach - Offense,Offensive Line Coach,1,0,32,0.381,0.451,,,-0.12
-Tyler Tettleton,Jacksonville Jaguars,Position Coach - Offense,Wide Receivers Coach,5,0,32,0.381,0.5,0.506,0.306,-0.07
-Ryan Nielsen,Minnesota Vikings,Specialist Coordinator,Defensive Run Game Coordinator,9,3,31,0.381,0.532,,,-0.091
-Chris Kuper,Philadelphia Eagles,Position Coach - Offense,Offensive Line Coach,10,0,31,0.38,0.49,0.534,0.45,-0.063
-Ron Middleton,Miami Dolphins,Position Coach - Offense,Tight Ends Coach,10,0,31,0.38,0.447,,,-0.07
-Cameron Davis,New York Jets,Position Coach - Defense,Defensive Line Coach,5,0,31,0.38,0.505,0.482,0.35,-0.087
-Luke Getsy,Green Bay Packers,Position Coach - Offense,Quarterbacks Coach,9,3,31,0.38,0.467,,,-0.047
-Ralph Street,Cleveland Browns,Position Coach - Defense,Defensive Line Coach,1,0,30,0.38,0.499,,,-0.071
-Jonathan Gannon,Green Bay Packers,Defensive Coordinator,Defensive Coordinator,9,6,30,0.379,0.513,0.453,0.629,-0.016
-Robert Muschamp,Dallas Cowboys,Position Coach - Defense,Defensive Backs Coach,1,0,30,0.379,0.549,,,-0.095
-Robert Woods,Los Angeles Rams,Position Coach - Offense,Wide Receivers Coach,1,0,30,0.379,0.488,,,-0.098
-Rob Calabrese,Los Angeles Rams,Position Coach - Offense,Wide Receivers Coach,4,0,30,0.379,0.492,,,-0.06
-Tanner Engstrand,Atlanta Falcons,Specialist Coordinator,Offensive Passing Game Coordinator,5,1,29,0.378,0.424,0.483,0.196,-0.09
-Willie Taggart,New York Giants,Position Coach - Offense,Running Backs Coach,4,0,29,0.378,0.459,0.457,0.304,-0.088
-Frank Bush,New York Giants,Position Coach - Defense,Linebackers Coach,15,0,29,0.378,0.491,0.486,0.435,-0.075
-Ryan Slowik,New York Jets,Position Coach - Defense,Defensive Backs Coach,6,0,29,0.378,0.497,0.463,0.887,-0.092
-Thomas Brown,New England Patriots,Specialist Coordinator,Offensive Passing Game Coordinator,6,1,29,0.378,0.484,0.521,0.5,-0.069
-Mike Bajakian,Cleveland Browns,Position Coach - Offense,Quarterbacks Coach,5,0,29,0.378,0.583,,,-0.047
-Jimmy Lake,Los Angeles Rams,Specialist Coordinator,Defensive Passing Game Coordinator,3,1,28,0.378,0.515,,,-0.097
-Marcus Brady,Baltimore Ravens,Specialist Coordinator,Offensive Passing Game Coordinator,7,1,28,0.378,0.492,0.5,0.239,-0.102
-Chris O'Leary,Los Angeles Chargers,Defensive Coordinator,Defensive Coordinator,2,1,28,0.377,0.433,,,-0.105
-Carmen Bricillo,Tennessee Titans,Position Coach - Offense,Offensive Line Coach,6,0,28,0.377,0.429,0.506,0.117,-0.059
-Ephraim Banda,Cleveland Browns,Specialist Coordinator,Defensive Passing Game Coordinator,4,0,28,0.377,0.503,0.48,0.58,-0.071
-Doug Marrone,New England Patriots,Position Coach - Offense,Offensive Line Coach,11,6,27,0.377,0.455,0.582,0.35,-0.078
-Terry Bradden,Kansas City Chiefs,Position Coach - Defense,Defensive Line Coach,5,0,27,0.376,0.475,,,-0.097
-Joe Danna,Buffalo Bills,Position Coach - Defense,Defensive Backs Coach,15,0,27,0.376,0.493,0.502,0.597,-0.089
-Pat McPherson,Carolina Panthers,Position Coach - Offense,Tight Ends Coach,16,0,27,0.375,0.517,0.479,0.839,-0.081
-Giff Smith,Los Angeles Rams,Specialist Coordinator,Defensive Run Game Coordinator,14,0,27,0.375,0.514,0.525,0.679,-0.116
-Marcus West,Tampa Bay Buccaneers,Position Coach - Defense,Defensive Line Coach,5,0,26,0.375,0.467,0.488,0.15,-0.105
-Declan Doyle,Baltimore Ravens,Offensive Coordinator,Offensive Coordinator,4,2,26,0.375,0.475,0.534,0.297,-0.071
-Charles Burks,Cincinnati Bengals,Position Coach - Defense,Defensive Backs Coach,6,0,26,0.375,0.526,0.494,0.435,-0.104
-Jahmile Addae,Miami Dolphins,Position Coach - Defense,Defensive Backs Coach,3,0,26,0.375,0.474,0.494,0.661,-0.107
-Jesse Madden,Washington Commanders,Position Coach - Offense,Running Backs Coach,1,0,26,0.375,0.488,,,-0.091
-Conor Riley,Dallas Cowboys,Position Coach - Offense,Offensive Line Coach,2,0,26,0.375,0.509,0.406,0.617,-0.015
-Zak Kromer,Los Angeles Rams,Position Coach - Offense,Offensive Line Coach,4,0,25,0.375,0.467,0.615,0.383,-0.044
-Mayur Chaudhari,Carolina Panthers,Position Coach - Defense,Linebackers Coach,2,0,25,0.374,0.521,0.493,0.048,-0.107
-Derrick Ansley,Dallas Cowboys,Specialist Coordinator,Defensive Passing Game Coordinator,6,1,25,0.374,0.456,0.519,0.02,-0.101
-Bill Callahan,Atlanta Falcons,Specialist Coordinator,Offensive Run Game Coordinator,14,2,25,0.373,0.415,,,-0.145
-Brian Duker,New York Jets,Defensive Coordinator,Defensive Coordinator,5,1,25,0.373,0.499,0.37,0.597,-0.041
-Lunda Wells,Dallas Cowboys,Position Coach - Offense,Tight Ends Coach,14,0,24,0.373,0.489,0.5,0.375,-0.115
-Bryan McClendon,Tampa Bay Buccaneers,Position Coach - Offense,Wide Receivers Coach,3,0,24,0.373,0.489,0.464,0.403,-0.1
-Kenyon Jackson,Las Vegas Raiders,Position Coach - Defense,Defensive Line Coach,3,0,24,0.372,0.517,0.465,0.317,-0.094
-T. J. Yates,Tampa Bay Buccaneers,Specialist Coordinator,Offensive Passing Game Coordinator,7,0,24,0.372,0.459,0.468,0.109,-0.105
-Bo Davis,New Orleans Saints,Position Coach - Defense,Defensive Line Coach,5,0,24,0.372,0.503,0.466,0.417,-0.103
-Tony Oden,Tennessee Titans,Specialist Coordinator,Defensive Passing Game Coordinator,12,0,23,0.372,0.443,0.45,0.42,-0.075
-Andre Curtis,Kansas City Chiefs,Position Coach - Defense,Defensive Backs Coach,15,0,23,0.372,0.472,0.479,0.629,-0.12
-Joe Barry,Miami Dolphins,Specialist Coordinator,Defensive Run Game Coordinator,15,5,23,0.372,0.443,0.454,0.179,-0.116
-Danny Etling,Washington Commanders,Position Coach - Offense,Quarterbacks Coach,1,0,23,0.372,0.553,,,-0.108
-Dan Williams,Kansas City Chiefs,Position Coach - Offense,Quarterbacks Coach,2,0,23,0.371,0.495,0.561,0.404,-0.14
-Adam Henry,Pittsburgh Steelers,Position Coach - Offense,Wide Receivers Coach,12,0,23,0.371,0.488,0.503,0.081,-0.112
-Anthony Weaver,Baltimore Ravens,Defensive Coordinator,Defensive Coordinator,15,4,22,0.371,0.469,0.454,0.532,-0.101
-Connor Senger,Arizona Cardinals,Specialist Coach,Pass Game Specialist,3,0,22,0.37,0.483,0.496,0.063,-0.129
-Deshea Townsend,Detroit Lions,Specialist Coordinator,Defensive Passing Game Coordinator,11,0,22,0.37,0.509,0.524,0.14,-0.118
-Sean Duggan,Miami Dolphins,Defensive Coordinator,Defensive Coordinator,2,1,22,0.37,0.406,0.433,0.242,-0.074
-Isaac Shewmaker,Denver Broncos,Position Coach - Defense,Linebackers Coach,2,0,21,0.37,0.484,0.489,0.339,-0.106
-Jeff Schmedding,Denver Broncos,Position Coach - Defense,Linebackers Coach,2,0,21,0.37,0.484,0.489,0.339,-0.106
-Tyler Santucci,Baltimore Ravens,Position Coach - Defense,Linebackers Coach,2,0,21,0.37,0.476,0.496,0.532,-0.119
-Scott McCurley,Pittsburgh Steelers,Position Coach - Defense,Linebackers Coach,11,0,21,0.37,0.464,0.484,0.468,-0.116
-Danny Barrett,Houston Texans,Position Coach - Offense,Running Backs Coach,11,0,21,0.37,0.522,0.492,0.518,-0.121
-Mike Hiestand,Los Angeles Chargers,Specialist Coach,Run Game Specialist,2,0,21,0.37,0.436,,,-0.122
-Dalmin Gibson,Minnesota Vikings,Position Coach - Defense,Linebackers Coach,1,0,20,0.369,0.455,,,-0.105
-Larry Foote,Tampa Bay Buccaneers,Specialist Coordinator,Defensive Run Game Coordinator,12,0,20,0.369,0.501,0.465,0.464,-0.123
-James Casey,Cincinnati Bengals,Specialist Coordinator,Offensive Run Game Coordinator,8,0,20,0.369,0.581,0.5,0.324,-0.131
-Derrick Foster,Dallas Cowboys,Position Coach - Offense,Running Backs Coach,6,0,20,0.369,0.484,0.493,0.804,-0.121
-Shane Day,Los Angeles Chargers,Offensive Coordinator,Offensive Coordinator,13,1,20,0.369,0.347,0.469,0.266,-0.118
-Kelly Skipper,Buffalo Bills,Position Coach - Offense,Running Backs Coach,16,0,20,0.368,0.464,0.499,0.268,-0.131
-Jay Rodgers,New Orleans Saints,Position Coach - Defense,Defensive Line Coach,14,0,19,0.367,0.501,,,-0.123
-Jordan Reid,Atlanta Falcons,Position Coach - Offense,Quarterbacks Coach,1,0,19,0.367,0.547,,,-0.165
-Justin Hinds,Seattle Seahawks,Position Coach - Defense,Defensive Line Coach,5,0,19,0.367,0.47,0.491,0.05,-0.139
-Joe Kasper,Philadelphia Eagles,Specialist Coordinator,Defensive Passing Game Coordinator,4,0,19,0.367,0.461,0.526,0.1,-0.146
-John Timu,Atlanta Falcons,Position Coach - Defense,Linebackers Coach,2,0,19,0.367,0.497,,,-0.138
-Scott Huff,Los Angeles Rams,Position Coach - Offense,Tight Ends Coach,3,0,18,0.366,0.48,0.539,0.661,-0.132
-Jerry Montgomery,Cincinnati Bengals,Specialist Coordinator,Defensive Run Game Coordinator,12,0,18,0.366,0.492,0.475,0.25,-0.123
-Dave Ragone,Los Angeles Rams,Position Coach - Offense,Quarterbacks Coach,13,3,18,0.366,0.513,0.346,0.288,-0.137
-Demeitre Brim,Dallas Cowboys,Position Coach - Defense,Defensive Line Coach,1,0,18,0.366,0.545,,,-0.157
-Anthony Lynn,Washington Commanders,Position Coach - Offense,Running Backs Coach,15,5,18,0.366,0.486,0.47,0.196,-0.112
-Ryan Cordell,Minnesota Vikings,Position Coach - Offense,Tight Ends Coach,5,0,17,0.365,0.515,0.462,0.875,-0.145
-Matt Giordano,Chicago Bears,Position Coach - Defense,Defensive Backs Coach,2,0,17,0.365,0.477,0.506,0.532,-0.138
-Kevin Stefanski,Atlanta Falcons,Head Coach,Head Coach,16,8,17,0.365,0.431,0.475,0.484,-0.085
-Alex Van Pelt,Atlanta Falcons,Position Coach - Offense,Quarterbacks Coach,15,5,17,0.365,0.551,,,-0.117
-Kevin Koger,Atlanta Falcons,Position Coach - Offense,Tight Ends Coach,6,0,17,0.364,0.462,0.475,0.054,-0.147
-Matt Pees,New York Giants,Position Coach - Defense,Linebackers Coach,2,0,17,0.364,0.484,0.478,0.435,-0.142
-Ramon Chinyoung,Pittsburgh Steelers,Position Coach - Offense,Running Backs Coach,2,0,16,0.364,0.481,0.456,0.554,-0.111
-Eddie Gordon,Green Bay Packers,Position Coach - Offense,Offensive Line Coach,3,0,16,0.364,0.483,0.384,0.483,-0.077
-Ronell Williams,Las Vegas Raiders,Position Coach - Defense,Linebackers Coach,2,0,16,0.363,0.513,,,-0.138
-James Ferentz,Houston Texans,Position Coach - Offense,Tight Ends Coach,3,0,16,0.363,0.527,0.494,0.232,-0.106
-Kevin Koch,Chicago Bears,Position Coach - Defense,Linebackers Coach,2,0,16,0.363,0.48,0.512,0.21,-0.144
-DeShawn Shead,Miami Dolphins,Position Coach - Defense,Defensive Backs Coach,5,0,15,0.362,0.469,0.489,0.661,-0.155
-Jim O'Neil,Detroit Lions,Position Coach - Defense,Defensive Backs Coach,9,3,15,0.362,0.51,,,-0.168
-Adam Gristick,New Orleans Saints,Position Coach - Defense,Linebackers Coach,2,0,15,0.362,0.502,0.478,0.177,-0.145
-Peter Sirmon,New Orleans Saints,Position Coach - Defense,Linebackers Coach,2,0,15,0.362,0.502,0.478,0.177,-0.145
-Ben McDaniels,Houston Texans,Specialist Coordinator,Offensive Passing Game Coordinator,5,0,15,0.362,0.521,0.478,0.457,-0.136
-Matt Baker,Cleveland Browns,Position Coach - Offense,Quarterbacks Coach,1,0,14,0.361,0.575,,,-0.121
-Rob Leonard,Las Vegas Raiders,Defensive Coordinator,Defensive Coordinator,10,1,14,0.361,0.368,0.515,0.048,-0.153
-Joe Woods,Las Vegas Raiders,Specialist Coordinator,Defensive Passing Game Coordinator,16,7,14,0.361,0.445,0.479,0.06,-0.18
-Shawn Jefferson,New York Jets,Position Coach - Offense,Wide Receivers Coach,14,0,14,0.361,0.518,0.449,0.661,-0.16
-John Dunn,Green Bay Packers,Position Coach - Offense,Tight Ends Coach,7,0,14,0.361,0.488,0.514,0.089,-0.15
-Frank Reich,New York Jets,Offensive Coordinator,Offensive Coordinator,14,11,14,0.361,0.496,,,-0.119
-Lou Esposito,Baltimore Ravens,Position Coach - Defense,Defensive Line Coach,1,0,13,0.36,0.478,,,-0.167
-Lou Anarumo,Indianapolis Colts,Defensive Coordinator,Defensive Coordinator,14,8,13,0.359,0.44,0.468,0.371,-0.143
-Luke Butkus,Green Bay Packers,Position Coach - Offense,Offensive Line Coach,11,0,13,0.359,0.48,0.384,0.483,-0.106
-Mike Pellegrino,Philadelphia Eagles,Position Coach - Defense,Defensive Backs Coach,8,0,13,0.358,0.473,0.48,0.21,-0.163
-Dennard Wilson,New York Giants,Defensive Coordinator,Defensive Coordinator,10,3,13,0.358,0.455,0.446,0.403,-0.104
-T. J. Paganetti,New Orleans Saints,Specialist Coordinator,Offensive Run Game Coordinator,6,0,12,0.357,0.494,0.482,0.147,-0.16
-Lemuel Jeanpierre,Miami Dolphins,Position Coach - Offense,Tight Ends Coach,9,0,12,0.357,0.439,0.461,0.446,-0.15
-David Raih,Washington Commanders,Specialist Coordinator,Offensive Passing Game Coordinator,8,0,12,0.356,0.461,0.449,0.283,-0.171
-Terry Joseph,New Orleans Saints,Specialist Coordinator,Defensive Passing Game Coordinator,2,0,12,0.356,0.477,0.501,0.18,-0.171
-Evan Rothstein,Denver Broncos,Position Coach - Offense,Quarterbacks Coach,4,0,12,0.354,0.608,0.511,0.019,-0.264
-Zac Robinson,Tampa Bay Buccaneers,Offensive Coordinator,Offensive Coordinator,8,3,11,0.353,0.403,0.515,0.141,-0.197
-Doug Belk,Denver Broncos,Position Coach - Defense,Defensive Backs Coach,1,0,11,0.353,0.48,,,-0.195
-Teryl Austin,Arizona Cardinals,Defensive Coordinator,Defensive Coordinator,12,9,11,0.353,0.381,0.445,0.081,-0.214
-Nick Caley,Houston Texans,Offensive Coordinator,Offensive Coordinator,10,2,11,0.353,0.508,0.457,0.328,-0.201
-Travis Smith,Las Vegas Raiders,Position Coach - Defense,Defensive Line Coach,9,0,11,0.352,0.508,0.455,0.317,-0.18
-Alex Tanney,Indianapolis Colts,Specialist Coordinator,Offensive Passing Game Coordinator,4,0,11,0.352,0.427,0.491,0.022,-0.194
-Ryan Wendell,Los Angeles Rams,Position Coach - Offense,Offensive Line Coach,7,0,10,0.351,0.458,0.602,0.383,-0.138
-Tony Dews,New England Patriots,Position Coach - Offense,Running Backs Coach,9,0,10,0.35,0.473,0.51,0.125,-0.213
-Richard Smith,Chicago Bears,Position Coach - Defense,Linebackers Coach,16,2,10,0.349,0.476,0.502,0.21,-0.188
-Nathaniel Hackett,Arizona Cardinals,Offensive Coordinator,Offensive Coordinator,13,11,10,0.349,0.342,,,-0.175
-Jeff Hafley,Miami Dolphins,Head Coach,Head Coach,10,3,10,0.348,0.353,0.398,0.203,-0.181
-Nick Hardwick,Los Angeles Chargers,Position Coach - Offense,Offensive Line Coach,3,0,9,0.347,0.372,0.453,0.15,-0.198
-Charlie Bullen,New York Giants,Specialist Coordinator,Defensive Run Game Coordinator,13,0,9,0.346,0.464,0.452,0.321,-0.2
-Brandon Lynch,Cleveland Browns,Specialist Coach,Pass Game Specialist,7,0,9,0.346,0.468,0.439,0.312,-0.2
-Robert Saleh,Tennessee Titans,Head Coach,Head Coach,13,10,9,0.345,0.34,0.421,0.016,-0.147
-Al Golden,Cincinnati Bengals,Defensive Coordinator,Defensive Coordinator,8,2,9,0.345,0.448,0.42,0.21,-0.171
-Ryan Mahaffey,Philadelphia Eagles,Specialist Coordinator,Offensive Run Game Coordinator,5,0,8,0.345,0.431,0.513,0.088,-0.188
-Tom Arth,Pittsburgh Steelers,Position Coach - Offense,Quarterbacks Coach,5,0,8,0.344,0.606,0.509,0.058,-0.232
-Joe Cullen,Kansas City Chiefs,Position Coach - Defense,Defensive Line Coach,16,1,8,0.344,0.464,0.48,0.583,-0.199
-Brendan Nugent,New Orleans Saints,Position Coach - Offense,Offensive Line Coach,10,0,8,0.343,0.457,0.53,0.317,-0.256
-Shaun Sarrett,Jacksonville Jaguars,Position Coach - Offense,Offensive Line Coach,9,0,8,0.342,0.417,0.51,0.183,-0.233
-Vince Oghobaase,Green Bay Packers,Position Coach - Defense,Defensive Line Coach,5,0,8,0.342,0.463,0.5,0.383,-0.238
-Kellen Moore,New Orleans Saints,Head Coach,Head Coach,9,8,7,0.342,0.403,0.372,0.109,-0.228
-Chandler Whitmer,Tampa Bay Buccaneers,Position Coach - Offense,Quarterbacks Coach,2,0,7,0.341,0.589,,,-0.252
-Chandler Henley,Los Angeles Chargers,Position Coach - Offense,Tight Ends Coach,6,0,7,0.34,0.44,0.496,0.018,-0.214
-Gus Bradley,Tennessee Titans,Defensive Coordinator,Defensive Coordinator,15,15,7,0.34,0.377,,,-0.175
-P. J. Volker,Baltimore Ravens,Position Coach - Defense,Defensive Backs Coach,1,0,6,0.34,0.472,,,-0.258
-Miles Taylor,Baltimore Ravens,Position Coach - Defense,Defensive Backs Coach,1,0,6,0.34,0.472,,,-0.258
-Marcus Dixon,Dallas Cowboys,Position Coach - Defense,Defensive Line Coach,6,0,6,0.34,0.536,0.505,0.117,-0.248
-Patrick Hill,Minnesota Vikings,Position Coach - Defense,Defensive Line Coach,4,0,6,0.339,0.441,0.469,0.183,-0.236
-Denzel Martin,Los Angeles Chargers,Position Coach - Defense,Linebackers Coach,7,0,6,0.336,0.445,0.457,0.5,-0.237
-Jemal Singleton,Philadelphia Eagles,Position Coach - Offense,Running Backs Coach,11,0,6,0.333,0.474,0.508,0.089,-0.277
-Tim Berbenich,Pittsburgh Steelers,Position Coach - Offense,Quarterbacks Coach,6,0,5,0.332,0.602,0.506,0.058,-0.273
-Ben Wilkerson,Las Vegas Raiders,Position Coach - Offense,Offensive Line Coach,12,0,5,0.332,0.452,0.346,0.517,-0.151
-Mike McDaniel,Los Angeles Chargers,Offensive Coordinator,Offensive Coordinator,12,6,5,0.331,0.336,0.455,0.266,-0.23
-Bo Hardegree,Buffalo Bills,Position Coach - Offense,Quarterbacks Coach,8,0,5,0.33,0.438,0.423,0.327,-0.304
-Logan Kilgore,Denver Broncos,Position Coach - Offense,Quarterbacks Coach,1,0,5,0.33,0.604,,,-0.304
-Christian Parker,Dallas Cowboys,Defensive Coordinator,Defensive Coordinator,6,1,5,0.33,0.331,0.378,0.016,-0.247
-Brian Schottenheimer,Dallas Cowboys,Head Coach,Head Coach,14,11,4,0.33,0.43,0.371,0.141,-0.265
-Joe Whitt Jr.,Pittsburgh Steelers,Position Coach - Defense,Defensive Backs Coach,15,2,4,0.33,0.456,0.472,0.081,-0.253
-Butch Barry,Los Angeles Chargers,Position Coach - Offense,Offensive Line Coach,8,0,4,0.329,0.365,0.44,0.15,-0.276
-Sean Mannion,Philadelphia Eagles,Offensive Coordinator,Offensive Coordinator,2,1,4,0.329,0.352,0.505,0.047,-0.319
-DeAndre Smith,Indianapolis Colts,Position Coach - Offense,Running Backs Coach,5,0,4,0.326,0.454,0.458,0.339,-0.293
-Chris Cook,Arizona Cardinals,Position Coach - Offense,Offensive Line Coach,4,0,3,0.325,0.383,0.383,0.083,-0.268
-Nathaniel Willingham,New York Jets,Position Coach - Defense,Linebackers Coach,3,0,3,0.324,0.483,0.467,0.242,-0.316
-Tyler Scudder,Philadelphia Eagles,Position Coach - Defense,Linebackers Coach,2,0,3,0.323,0.462,,,-0.333
-D. J. Williams,Washington Commanders,Position Coach - Offense,Quarterbacks Coach,2,0,3,0.322,0.53,0.449,0.212,-0.333
-Mike Bloomgren,New York Giants,Position Coach - Offense,Offensive Line Coach,2,0,3,0.322,0.421,0.473,0.417,-0.277
-Doug Nussmeier,New Orleans Saints,Offensive Coordinator,Offensive Coordinator,9,2,2,0.321,0.464,0.373,0.453,-0.284
-Cole Popovich,Houston Texans,Specialist Coordinator,Offensive Run Game Coordinator,5,0,2,0.321,0.513,0.493,0.029,-0.349
-Aaron Glenn,New York Jets,Head Coach,Head Coach,13,6,2,0.32,0.397,0.365,0.047,-0.229
-Josh McCown,Minnesota Vikings,Specialist Coordinator,Offensive Passing Game Coordinator,4,0,2,0.32,0.464,0.495,0.065,-0.32
-Justin Frye,Arizona Cardinals,Position Coach - Offense,Offensive Line Coach,2,0,2,0.308,0.375,0.38,0.083,-0.346
-Brian Angelichio,Pittsburgh Steelers,Offensive Coordinator,Offensive Coordinator,15,1,2,0.305,0.38,0.436,0.234,-0.403
-Clint Hurtt,Philadelphia Eagles,Position Coach - Defense,Defensive Line Coach,9,2,1,0.303,0.456,,,-0.397
-Nick Rallis,Arizona Cardinals,Defensive Coordinator,Defensive Coordinator,6,4,1,0.303,0.367,0.43,0.081,-0.353
-Wes Phillips,Minnesota Vikings,Offensive Coordinator,Offensive Coordinator,16,5,1,0.301,0.392,0.351,0.078,-0.418
-Mike Elston,Los Angeles Chargers,Specialist Coordinator,Defensive Run Game Coordinator,3,0,1,0.295,0.426,0.484,0.036,-0.455
-Chad O'Shea,Kansas City Chiefs,Position Coach - Offense,Wide Receivers Coach,16,1,1,0.293,0.47,0.467,0.048,-0.445
-Jerome Henderson,Indianapolis Colts,Position Coach - Defense,Defensive Backs Coach,16,0,0,0.288,0.442,0.479,0.113,-0.499
-Zach Azzanni,Las Vegas Raiders,Position Coach - Offense,Wide Receivers Coach,10,0,0,0.284,0.42,0.431,0.113,-0.495
-Tommy Rees,Atlanta Falcons,Offensive Coordinator,Offensive Coordinator,3,2,0,0.276,0.343,0.418,0.172,-0.458
+Andy Reid,Kansas City Chiefs,Head Coach,Head Coach,16,16,100,0.587,0.673,0.558,0.891,0.577
+Joe Brady,Buffalo Bills,Head Coach,Head Coach,7,5,100,0.572,0.686,0.643,0.953,0.633
+Ben Johnson,Chicago Bears,Head Coach,Head Coach,13,5,100,0.561,0.714,0.634,0.984,0.652
+Brian Flores,Minnesota Vikings,Defensive Coordinator,Defensive Coordinator,14,7,99,0.557,0.725,0.699,0.984,0.613
+Eric Bieniemy,Kansas City Chiefs,Offensive Coordinator,Offensive Coordinator,13,7,99,0.548,0.647,0.524,0.766,0.505
+Adam Stenavich,Green Bay Packers,Offensive Coordinator,Offensive Coordinator,10,5,99,0.536,0.616,0.702,0.734,0.428
+Aden Durde,Seattle Seahawks,Defensive Coordinator,Defensive Coordinator,7,3,99,0.523,0.662,0.751,0.919,0.451
+Kyle DeVan,Chicago Bears,Position Coach - Offense,Offensive Line Coach,2,0,99,0.514,0.634,0.649,0.95,0.39
+Marc Lubick,Buffalo Bills,Specialist Coach,Pass Game Specialist,11,0,98,0.509,0.545,0.559,0.938,0.437
+Sean McVay,Los Angeles Rams,Head Coach,Head Coach,16,13,98,0.503,0.617,0.655,0.859,0.34
+Leonard Hankerson,San Francisco 49ers,Specialist Coordinator,Offensive Passing Game Coordinator,5,0,98,0.502,0.704,0.586,0.978,0.389
+Nick Sirianni,Philadelphia Eagles,Head Coach,Head Coach,14,9,98,0.499,0.48,0.61,0.453,0.317
+Klay Kubiak,San Francisco 49ers,Offensive Coordinator,Offensive Coordinator,5,2,98,0.494,0.761,0.63,0.953,0.303
+Jason Vrable,Green Bay Packers,Specialist Coordinator,Offensive Passing Game Coordinator,7,0,98,0.493,0.583,,,0.326
+Al Netter,New York Jets,Position Coach - Offense,Offensive Line Coach,1,0,97,0.491,0.715,,,0.429
+Klayton Adams,Dallas Cowboys,Offensive Coordinator,Offensive Coordinator,7,2,97,0.487,0.697,0.636,0.922,0.387
+Mike Macdonald,Seattle Seahawks,Head Coach,Head Coach,9,5,97,0.485,0.617,0.716,0.828,0.356
+Kyle Shanahan,San Francisco 49ers,Head Coach,Head Coach,16,16,97,0.484,0.693,0.579,0.922,0.277
+Todd Monken,Cleveland Browns,Head Coach,Head Coach,8,8,97,0.483,0.558,0.439,0.734,0.301
+Karl Dunbar,New York Jets,Position Coach - Defense,Defensive Line Coach,14,0,96,0.482,0.554,0.523,0.383,0.361
+Travis Switzer,Cleveland Browns,Offensive Coordinator,Offensive Coordinator,3,1,96,0.482,0.49,0.307,0.453,0.421
+Cameron Clemmons,San Francisco 49ers,Position Coach - Offense,Tight Ends Coach,6,0,96,0.481,0.58,0.572,0.804,0.374
+Shea Tierney,Tennessee Titans,Position Coach - Offense,Quarterbacks Coach,6,0,96,0.48,0.414,0.542,0.942,0.441
+Chris Foerster,San Francisco 49ers,Position Coach - Offense,Offensive Line Coach,12,0,96,0.479,0.62,0.636,0.883,0.249
+Daronte Jones,Washington Commanders,Defensive Coordinator,Defensive Coordinator,10,1,95,0.476,0.527,0.39,0.629,0.373
+Dan Roushar,Chicago Bears,Position Coach - Offense,Offensive Line Coach,12,0,95,0.475,0.617,0.633,0.95,0.232
+Daniel Bullocks,Green Bay Packers,Position Coach - Defense,Defensive Backs Coach,11,0,95,0.474,0.52,0.528,0.984,0.305
+Kevin Wilkins,Jacksonville Jaguars,Position Coach - Defense,Linebackers Coach,2,0,95,0.473,0.525,0.529,0.887,0.305
+Dan Pitcher,Cincinnati Bengals,Offensive Coordinator,Offensive Coordinator,8,3,95,0.472,0.726,0.52,0.859,0.264
+Gerald Alexander,Minnesota Vikings,Specialist Coordinator,Defensive Passing Game Coordinator,7,0,95,0.471,0.626,0.542,0.98,0.285
+Chris Partridge,Seattle Seahawks,Specialist Coordinator,Defensive Run Game Coordinator,3,0,94,0.47,0.598,0.601,0.964,0.255
+Bobby Turner,San Francisco 49ers,Position Coach - Offense,Running Backs Coach,14,0,94,0.469,0.57,0.563,0.661,0.29
+Tem Lukabu,Jacksonville Jaguars,Position Coach - Defense,Linebackers Coach,5,0,94,0.468,0.524,0.528,0.887,0.298
+Anthony Campanile,Jacksonville Jaguars,Defensive Coordinator,Defensive Coordinator,7,2,94,0.467,0.713,0.563,0.952,0.362
+Tom Melvin,Kansas City Chiefs,Position Coach - Offense,Tight Ends Coach,16,0,94,0.466,0.544,0.534,0.732,0.267
+Troy Walters,Cincinnati Bengals,Position Coach - Offense,Wide Receivers Coach,7,0,93,0.465,0.563,0.521,0.952,0.277
+Joe Graves,San Francisco 49ers,Specialist Coordinator,Offensive Run Game Coordinator,2,0,93,0.465,0.682,,,0.24
+DeMeco Ryans,Houston Texans,Head Coach,Head Coach,9,6,93,0.463,0.519,0.629,0.266,0.181
+Brian Fleury,Seattle Seahawks,Offensive Coordinator,Offensive Coordinator,7,1,93,0.462,0.543,0.641,0.516,0.186
+John Harbaugh,New York Giants,Head Coach,Head Coach,16,16,93,0.46,0.467,0.476,0.359,0.139
+Jeff Howard,Seattle Seahawks,Position Coach - Defense,Defensive Backs Coach,7,0,92,0.46,0.512,0.539,0.726,0.259
+Dave Merritt,Kansas City Chiefs,Position Coach - Defense,Defensive Backs Coach,16,0,92,0.458,0.523,0.531,0.597,0.238
+"Pete Carmichael, Jr.",Buffalo Bills,Offensive Coordinator,Offensive Coordinator,14,14,92,0.458,0.674,,,0.11
+Frank Okam,Houston Texans,Position Coach - Defense,Defensive Line Coach,5,0,92,0.457,0.537,0.516,0.783,0.256
+Stephen Adegoke,Houston Texans,Position Coach - Defense,Defensive Backs Coach,4,0,92,0.456,0.536,0.521,0.532,0.251
+Rob Grosso,Green Bay Packers,Position Coach - Offense,Wide Receivers Coach,1,0,91,0.456,0.525,,,0.251
+Vinny DePalma,New England Patriots,Position Coach - Defense,Linebackers Coach,1,0,91,0.456,0.52,,,0.249
+Noah Pauley,Green Bay Packers,Position Coach - Offense,Wide Receivers Coach,1,0,91,0.456,0.525,,,0.251
+Mike Moon,Cincinnati Bengals,Position Coach - Defense,Defensive Line Coach,1,0,91,0.455,0.563,,,0.248
+Connor Lewis,Green Bay Packers,Specialist Coach,Pass Game Specialist,5,0,91,0.455,0.526,0.542,0.812,0.233
+Will Harriger,Carolina Panthers,Position Coach - Offense,Quarterbacks Coach,6,0,91,0.455,0.374,0.513,0.981,0.279
+Michael Hodges,Cincinnati Bengals,Position Coach - Defense,Linebackers Coach,7,0,90,0.453,0.562,0.521,0.726,0.238
+Austin King,Denver Broncos,Position Coach - Offense,Tight Ends Coach,6,0,90,0.453,0.51,0.553,0.375,0.212
+Vance Joseph,Denver Broncos,Defensive Coordinator,Defensive Coordinator,14,11,90,0.452,0.557,0.615,0.758,0.206
+Liam Coen,Jacksonville Jaguars,Head Coach,Head Coach,7,4,90,0.452,0.602,0.578,0.797,0.191
+Mike Rutenberg,Cleveland Browns,Defensive Coordinator,Defensive Coordinator,12,1,90,0.452,0.555,0.565,0.726,0.229
+Tashard Choice,Detroit Lions,Position Coach - Offense,Running Backs Coach,2,0,89,0.451,0.551,0.55,0.839,0.206
+George Edwards,Tampa Bay Buccaneers,Specialist Coordinator,Defensive Passing Game Coordinator,12,7,89,0.45,0.564,,,0.213
+Roman Sapolu,San Francisco 49ers,Position Coach - Offense,Offensive Line Coach,1,0,89,0.45,0.61,,,0.156
+Chris Shula,Los Angeles Rams,Defensive Coordinator,Defensive Coordinator,9,3,89,0.449,0.619,0.591,0.79,0.16
+Harold Goodwin,Carolina Panthers,Specialist Coordinator,Offensive Run Game Coordinator,14,5,89,0.449,0.636,0.464,0.971,0.242
+Steve Shimko,Dallas Cowboys,Position Coach - Offense,Quarterbacks Coach,3,0,89,0.448,0.477,0.454,0.673,0.207
+Justin Hamilton,New England Patriots,Position Coach - Defense,Defensive Backs Coach,3,0,88,0.448,0.514,0.559,0.21,0.202
+Kevin Carberry,Tampa Bay Buccaneers,Specialist Coordinator,Offensive Run Game Coordinator,8,0,88,0.447,0.467,0.5,0.794,0.179
+Austin Gund,Buffalo Bills,Position Coach - Offense,Offensive Line Coach,2,0,88,0.446,0.511,0.568,0.683,0.139
+Steve Heiden,New York Jets,Position Coach - Offense,Offensive Line Coach,9,0,88,0.444,0.693,0.447,0.983,0.21
+Brad Kragthorpe,Cincinnati Bengals,Position Coach - Offense,Quarterbacks Coach,6,0,88,0.443,0.465,0.523,0.788,0.178
+Davis Koetter,Cincinnati Bengals,Position Coach - Offense,Wide Receivers Coach,1,0,87,0.443,0.554,,,0.192
+Shaun Dion Hamilton,Detroit Lions,Position Coach - Defense,Linebackers Coach,4,0,87,0.442,0.544,0.551,0.5,0.161
+Nate Ollie,Atlanta Falcons,Position Coach - Defense,Defensive Line Coach,8,0,87,0.442,0.524,0.507,0.917,0.184
+Jerry Schuplinski,Houston Texans,Position Coach - Offense,Quarterbacks Coach,8,0,87,0.442,0.453,,,0.163
+Matt LaFleur,Green Bay Packers,Head Coach,Head Coach,15,10,87,0.442,0.538,0.565,0.547,0.149
+Press Taylor,Chicago Bears,Offensive Coordinator,Offensive Coordinator,8,4,86,0.441,0.62,0.567,0.891,0.205
+Jerry Gray,San Francisco 49ers,Specialist Coordinator,Defensive Passing Game Coordinator,13,3,86,0.441,0.592,,,0.187
+Hank Fraley,Detroit Lions,Specialist Coordinator,Offensive Run Game Coordinator,12,0,86,0.441,0.62,0.571,0.676,0.102
+Antwaan Randle El,Chicago Bears,Position Coach - Offense,Wide Receivers Coach,6,0,86,0.441,0.517,0.529,0.887,0.185
+J. T. Barrett,Chicago Bears,Position Coach - Offense,Quarterbacks Coach,4,0,86,0.44,0.514,0.438,0.481,0.192
+Clint McMillan,New England Patriots,Position Coach - Defense,Defensive Line Coach,3,0,86,0.439,0.512,0.526,0.95,0.181
+Mike Caldwell,Tampa Bay Buccaneers,Position Coach - Defense,Linebackers Coach,16,2,85,0.439,0.501,0.518,0.565,0.222
+Robert Prince,Atlanta Falcons,Position Coach - Offense,Wide Receivers Coach,13,0,85,0.439,0.486,0.5,0.726,0.147
+Mike Smith (OLB coach),New England Patriots,Position Coach - Defense,Linebackers Coach,9,0,85,0.439,0.511,0.52,0.984,0.176
+Ray Brown,San Francisco 49ers,Position Coach - Defense,Defensive Backs Coach,2,0,85,0.438,0.554,0.528,0.952,0.174
+Jim Leonhard,Buffalo Bills,Defensive Coordinator,Defensive Coordinator,3,1,85,0.438,0.532,0.498,0.694,0.177
+Eric Henderson,Washington Commanders,Specialist Coordinator,Defensive Run Game Coordinator,8,0,84,0.438,0.514,,,0.171
+Michael Pitre,Atlanta Falcons,Position Coach - Offense,Running Backs Coach,6,0,84,0.437,0.488,0.504,0.482,0.166
+Andrew Mitchell,Tampa Bay Buccaneers,Position Coach - Offense,Offensive Line Coach,1,0,84,0.437,0.584,,,0.218
+Brian Picucci,Jacksonville Jaguars,Specialist Coordinator,Offensive Run Game Coordinator,3,0,84,0.437,0.565,0.552,0.912,0.153
+Mike Kafka,Detroit Lions,Specialist Coordinator,Offensive Passing Game Coordinator,8,3,84,0.437,0.633,,,0.22
+Bobby April III,Buffalo Bills,Position Coach - Defense,Linebackers Coach,4,0,83,0.436,0.522,,,0.176
+Matt Nagy,New York Giants,Offensive Coordinator,Offensive Coordinator,14,10,83,0.436,0.513,0.47,0.797,0.022
+Josh McDaniels,New England Patriots,Offensive Coordinator,Offensive Coordinator,15,15,83,0.436,0.501,0.627,0.547,0.079
+Wendel Davis,Miami Dolphins,Position Coach - Defense,Linebackers Coach,1,0,83,0.435,0.492,,,0.166
+Al Washington,Miami Dolphins,Position Coach - Defense,Linebackers Coach,1,0,83,0.435,0.492,,,0.166
+Kyle Valero,New Orleans Saints,Position Coach - Offense,Wide Receivers Coach,8,0,83,0.435,0.532,0.509,0.855,0.173
+Junior Adams,Dallas Cowboys,Position Coach - Offense,Wide Receivers Coach,2,0,82,0.435,0.525,0.521,0.79,0.168
+Al Harris,Chicago Bears,Specialist Coordinator,Defensive Passing Game Coordinator,12,0,82,0.435,0.582,0.498,0.94,0.148
+Luke Steckel,Las Vegas Raiders,Position Coach - Offense,Tight Ends Coach,7,0,82,0.435,0.483,0.455,0.982,0.163
+Chris Watt,Indianapolis Colts,Position Coach - Offense,Offensive Line Coach,4,0,82,0.435,0.445,0.593,0.217,0.101
+Steve Spagnuolo,Kansas City Chiefs,Defensive Coordinator,Defensive Coordinator,14,13,82,0.435,0.655,0.509,0.887,0.118
+Zach Strief,Denver Broncos,Specialist Coordinator,Offensive Run Game Coordinator,6,0,81,0.434,0.51,0.547,0.5,0.142
+Jahri Evans,Pittsburgh Steelers,Position Coach - Offense,Offensive Line Coach,2,0,81,0.434,0.561,0.556,0.75,0.162
+Nathan Scheelhaase,Los Angeles Rams,Offensive Coordinator,Offensive Coordinator,2,1,81,0.434,0.547,0.729,0.641,0.009
+Scott Booker,New England Patriots,Position Coach - Defense,Defensive Backs Coach,6,0,81,0.434,0.507,0.547,0.21,0.136
+John Egorugwu,Buffalo Bills,Position Coach - Defense,Linebackers Coach,5,0,81,0.434,0.523,0.508,0.952,0.177
+Mike Vrabel,New England Patriots,Head Coach,Head Coach,12,9,80,0.434,0.527,0.631,0.672,0.091
+Tom Manning,Indianapolis Colts,Position Coach - Offense,Tight Ends Coach,5,0,80,0.433,0.49,0.505,0.768,0.164
+Brian Natkin,New York Jets,Position Coach - Offense,Offensive Line Coach,6,0,80,0.433,0.69,0.443,0.983,0.18
+Josh Grizzard,Philadelphia Eagles,Specialist Coordinator,Offensive Passing Game Coordinator,5,1,80,0.433,0.408,0.543,0.152,0.098
+Jordan Salkin,Cincinnati Bengals,Position Coach - Offense,Quarterbacks Coach,2,0,80,0.432,0.461,0.52,0.788,0.145
+Greg Scruggs,San Francisco 49ers,Position Coach - Defense,Defensive Line Coach,3,0,80,0.432,0.551,0.538,0.683,0.15
+Quinshon Odom,Seattle Seahawks,Position Coach - Offense,Offensive Line Coach,1,0,79,0.432,0.578,,,0.15
+Ashton Grant,New England Patriots,Position Coach - Offense,Quarterbacks Coach,2,0,79,0.431,0.529,0.402,0.404,0.158
+Rod Wright,Houston Texans,Specialist Coordinator,Defensive Run Game Coordinator,4,0,79,0.431,0.529,0.609,0.25,0.104
+Keary Colbert,Baltimore Ravens,Position Coach - Offense,Wide Receivers Coach,4,0,79,0.43,0.521,0.502,0.694,0.153
+Anthony Perkins,Jacksonville Jaguars,Position Coach - Defense,Defensive Backs Coach,2,0,78,0.43,0.506,0.509,0.855,0.137
+Drew Lascari,Jacksonville Jaguars,Position Coach - Defense,Defensive Backs Coach,2,0,78,0.43,0.506,0.509,0.855,0.137
+Justin Rascati,Cincinnati Bengals,Specialist Coordinator,Offensive Passing Game Coordinator,5,0,78,0.43,0.643,0.512,0.804,0.096
+Vic Fangio,Philadelphia Eagles,Defensive Coordinator,Defensive Coordinator,15,15,78,0.43,0.432,0.615,0.435,0.056
+Sean Payton,Denver Broncos,Head Coach,Head Coach,15,15,78,0.43,0.48,0.633,0.391,0.044
+Donald D'Alesio,New York Giants,Specialist Coordinator,Defensive Passing Game Coordinator,5,0,78,0.429,0.473,0.5,0.14,0.127
+Rashad Johnson,Tampa Bay Buccaneers,Position Coach - Defense,Defensive Backs Coach,2,0,77,0.429,0.492,0.494,0.823,0.141
+Grant Udinski,Jacksonville Jaguars,Offensive Coordinator,Offensive Coordinator,3,2,77,0.429,0.572,0.608,0.672,0.114
+Mick Lombardi,San Francisco 49ers,Position Coach - Offense,Quarterbacks Coach,8,2,77,0.429,0.415,0.488,0.904,0.11
+DeMarco Murray,Kansas City Chiefs,Position Coach - Offense,Running Backs Coach,1,0,77,0.429,0.53,,,0.145
+Lou Ayeni,Denver Broncos,Position Coach - Offense,Running Backs Coach,4,0,77,0.428,0.501,0.523,0.804,0.131
+Richard Angulo,Jacksonville Jaguars,Position Coach - Offense,Tight Ends Coach,12,0,77,0.428,0.523,0.535,0.589,0.118
+Darryl Tapp,Washington Commanders,Position Coach - Defense,Defensive Line Coach,6,0,76,0.428,0.496,0.503,0.483,0.119
+Chris Hewitt,Indianapolis Colts,Specialist Coordinator,Defensive Passing Game Coordinator,13,0,76,0.427,0.467,0.518,0.42,0.116
+Steve Oliver,Detroit Lions,Position Coach - Offense,Tight Ends Coach,4,0,76,0.427,0.53,0.553,0.161,0.028
+Chad Hall,New York Giants,Position Coach - Offense,Wide Receivers Coach,8,0,76,0.426,0.483,0.491,0.371,0.153
+Michael Wilhoite,Denver Broncos,Position Coach - Defense,Defensive Line Coach,5,0,76,0.426,0.508,,,0.121
+Drew Petzing,Detroit Lions,Offensive Coordinator,Offensive Coordinator,12,4,75,0.426,0.681,0.577,0.828,0.124
+Kalon Humphries,Indianapolis Colts,Position Coach - Defense,Defensive Line Coach,1,0,75,0.425,0.493,,,0.125
+Scottie Montgomery,Detroit Lions,Position Coach - Offense,Wide Receivers Coach,8,0,75,0.425,0.537,0.552,0.403,0.089
+Robert Livingston,Denver Broncos,Specialist Coordinator,Defensive Passing Game Coordinator,9,0,75,0.425,0.529,,,0.09
+Wes Welker,Washington Commanders,Position Coach - Offense,Tight Ends Coach,7,0,75,0.424,0.5,,,0.111
+Matt Burke,Houston Texans,Defensive Coordinator,Defensive Coordinator,14,6,74,0.424,0.54,0.69,0.5,0.034
+Bobby Babich,Green Bay Packers,Specialist Coordinator,Defensive Passing Game Coordinator,12,2,74,0.423,0.515,0.511,0.34,0.121
+Michael McCarthy,Cincinnati Bengals,Position Coach - Offense,Offensive Line Coach,2,0,74,0.423,0.619,0.432,0.917,0.155
+Corey Matthaei,Kansas City Chiefs,Position Coach - Offense,Offensive Line Coach,12,0,74,0.423,0.371,0.552,0.017,0.018
+George Banko,Washington Commanders,Position Coach - Defense,Linebackers Coach,1,0,74,0.422,0.495,,,0.111
+Shane Toub,Washington Commanders,Position Coach - Offense,Offensive Line Coach,1,0,74,0.422,0.543,,,0.119
+Andrew Janocko,Las Vegas Raiders,Offensive Coordinator,Offensive Coordinator,10,1,73,0.422,0.493,0.278,0.578,0.26
+Aaron Whitecotton,Tennessee Titans,Position Coach - Defense,Defensive Line Coach,10,0,73,0.421,0.512,0.502,0.55,0.119
+Dino Vasso,Houston Texans,Position Coach - Defense,Defensive Backs Coach,7,0,73,0.421,0.519,0.501,0.532,0.102
+Kacy Rodgers,Detroit Lions,Specialist Coordinator,Defensive Run Game Coordinator,16,4,73,0.421,0.518,0.564,0.393,0.087
+Davis Webb,Denver Broncos,Offensive Coordinator,Offensive Coordinator,4,1,73,0.421,0.51,0.536,0.609,0.091
+Jacques Cesaire,Cleveland Browns,Position Coach - Defense,Defensive Line Coach,7,0,72,0.421,0.52,0.48,0.283,0.115
+William Gay,Washington Commanders,Position Coach - Defense,Defensive Backs Coach,3,0,72,0.42,0.494,0.489,0.79,0.101
+Dwayne Ledford,Baltimore Ravens,Specialist Coordinator,Offensive Run Game Coordinator,6,0,72,0.42,0.498,0.503,0.618,0.098
+Jason Tarver,Cleveland Browns,Specialist Coordinator,Defensive Run Game Coordinator,10,3,72,0.42,0.534,0.51,0.536,0.124
+Dan Shamash,Los Angeles Rams,Position Coach - Offense,Tight Ends Coach,3,0,72,0.42,0.509,0.579,0.661,0.083
+Rod Wilson,Arizona Cardinals,Position Coach - Defense,Linebackers Coach,3,0,71,0.419,0.51,0.506,0.468,0.1
+Ladell Betts,Miami Dolphins,Position Coach - Offense,Running Backs Coach,2,0,71,0.419,0.455,0.487,0.625,0.111
+K. J. Wright,San Francisco 49ers,Position Coach - Defense,Linebackers Coach,1,0,71,0.419,0.546,,,0.099
+Mark Brunell,Detroit Lions,Position Coach - Offense,Quarterbacks Coach,6,0,71,0.419,0.462,0.509,0.75,0.059
+Matt House,Kansas City Chiefs,Position Coach - Defense,Linebackers Coach,5,0,71,0.419,0.505,,,0.08
+Todd Bowles,Tampa Bay Buccaneers,Head Coach,Head Coach,16,15,71,0.419,0.518,0.438,0.703,0.074
+John Pagano,Washington Commanders,Position Coach - Defense,Linebackers Coach,9,5,70,0.418,0.498,,,0.134
+David Blough,Washington Commanders,Offensive Coordinator,Offensive Coordinator,3,1,70,0.418,0.451,0.512,0.484,0.123
+Bobby King,Philadelphia Eagles,Position Coach - Defense,Linebackers Coach,15,0,70,0.418,0.487,0.526,0.016,0.082
+Patrick Toney,Atlanta Falcons,Specialist Coordinator,Defensive Passing Game Coordinator,4,0,70,0.418,0.488,0.513,0.58,0.08
+Ken Dorsey,Dallas Cowboys,Specialist Coach,Pass Game Specialist,13,3,70,0.418,0.54,0.524,0.688,0.027
+Justin Peelle,Tampa Bay Buccaneers,Position Coach - Offense,Tight Ends Coach,14,0,69,0.418,0.501,0.479,0.554,0.09
+Bobby Engram,Washington Commanders,Position Coach - Offense,Wide Receivers Coach,11,0,69,0.418,0.498,0.483,0.532,0.098
+Jamel Mutunga,Dallas Cowboys,Position Coach - Offense,Running Backs Coach,1,0,69,0.417,0.517,,,0.093
+Tom Donatell,Washington Commanders,Position Coach - Defense,Defensive Backs Coach,6,0,69,0.417,0.492,0.488,0.79,0.083
+Jesse Minter,Baltimore Ravens,Head Coach,Head Coach,5,3,69,0.417,0.449,0.495,0.172,0.087
+Alfredo Roberts,New York Jets,Position Coach - Offense,Tight Ends Coach,15,0,68,0.416,0.546,0.449,0.875,0.096
+Michael Hunter,Los Angeles Rams,Position Coach - Defense,Defensive Backs Coach,1,0,68,0.416,0.502,,,0.065
+Bill Musgrave,New York Jets,Position Coach - Offense,Quarterbacks Coach,10,6,68,0.416,0.475,0.524,0.827,0.205
+Pat Meyer,Buffalo Bills,Position Coach - Offense,Offensive Line Coach,12,0,68,0.416,0.506,0.568,0.683,0.102
+Patrick Graham,Pittsburgh Steelers,Defensive Coordinator,Defensive Coordinator,16,8,68,0.416,0.611,0.489,0.823,0.164
+Justin Hill,Cincinnati Bengals,Position Coach - Offense,Running Backs Coach,6,0,68,0.416,0.539,0.516,0.411,0.068
+Chuka Ndulue,Miami Dolphins,Position Coach - Defense,Defensive Line Coach,1,0,67,0.416,0.482,,,0.078
+Jonathan Krause,Miami Dolphins,Position Coach - Offense,Wide Receivers Coach,2,0,67,0.416,0.452,0.481,0.758,0.081
+Jason Houghtaling,New England Patriots,Position Coach - Offense,Offensive Line Coach,5,0,67,0.415,0.474,,,0.092
+Greg Lewis,Tennessee Titans,Position Coach - Offense,Wide Receivers Coach,11,0,67,0.415,0.509,0.449,0.823,0.073
+Jake Peetz,Seattle Seahawks,Specialist Coordinator,Offensive Passing Game Coordinator,7,0,67,0.415,0.529,0.565,0.761,0.052
+Tim Kelly,New York Giants,Position Coach - Offense,Tight Ends Coach,10,5,66,0.415,0.482,0.468,0.946,0.142
+Chris Beake,Los Angeles Rams,Position Coach - Defense,Defensive Backs Coach,7,0,66,0.415,0.503,0.539,0.758,0.073
+Derek Warehime,Minnesota Vikings,Position Coach - Offense,Offensive Line Coach,1,0,66,0.414,0.571,,,0.067
+Johnny Holland,San Francisco 49ers,Specialist Coordinator,Defensive Run Game Coordinator,12,0,66,0.414,0.573,0.511,0.464,0.045
+Scott Peters,Cincinnati Bengals,Position Coach - Offense,Offensive Line Coach,7,0,66,0.414,0.61,0.432,0.917,0.069
+Jim Bob Cooter,Indianapolis Colts,Offensive Coordinator,Offensive Coordinator,13,8,65,0.414,0.36,0.631,0.141,0.135
+Omar Young,Las Vegas Raiders,Position Coach - Offense,Running Backs Coach,2,0,65,0.414,0.474,,,0.082
+Ronnie Regula,Cincinnati Bengals,Position Coach - Defense,Linebackers Coach,1,0,65,0.414,0.542,,,0.064
+Domata Peko,Pittsburgh Steelers,Position Coach - Defense,Defensive Line Coach,1,0,65,0.413,0.487,,,0.063
+Larry Foote,Tampa Bay Buccaneers,Specialist Coordinator,Defensive Run Game Coordinator,12,0,65,0.413,0.541,0.466,0.679,0.062
+Andy Heck,Kansas City Chiefs,Position Coach - Offense,Offensive Line Coach,16,0,65,0.413,0.367,0.546,0.017,-0.018
+Austin Clark,Miami Dolphins,Position Coach - Defense,Defensive Line Coach,7,0,64,0.412,0.48,0.496,0.75,0.06
+Tony Sorrentino,Arizona Cardinals,Position Coach - Offense,Wide Receivers Coach,6,0,64,0.411,0.488,0.492,0.565,0.047
+Steve Clinkscale,Los Angeles Chargers,Specialist Coordinator,Defensive Passing Game Coordinator,3,0,64,0.411,0.447,0.523,0.46,0.058
+Kris Kocurek,San Francisco 49ers,Position Coach - Defense,Defensive Line Coach,16,0,64,0.411,0.538,0.524,0.683,0.033
+Matt Merritt,Arizona Cardinals,Position Coach - Offense,Running Backs Coach,1,0,64,0.411,0.49,,,0.063
+Marion Hobby,Indianapolis Colts,Position Coach - Defense,Defensive Line Coach,9,0,63,0.411,0.486,,,0.068
+Dennis Johnson,New York Giants,Position Coach - Defense,Defensive Line Coach,3,0,63,0.411,0.498,0.492,0.45,0.056
+Prentice Gill,Baltimore Ravens,Position Coach - Offense,Wide Receivers Coach,1,0,63,0.411,0.511,,,0.07
+Chad Morton,Jacksonville Jaguars,Position Coach - Offense,Running Backs Coach,8,0,63,0.411,0.516,0.517,0.946,0.051
+Dan Campbell,Detroit Lions,Head Coach,Head Coach,15,6,63,0.41,0.577,0.477,0.609,0.043
+Mario Jeberaeel,Las Vegas Raiders,Specialist Coordinator,Offensive Run Game Coordinator,3,0,62,0.41,0.477,,,0.163
+Ryan Nielsen,Minnesota Vikings,Specialist Coordinator,Defensive Run Game Coordinator,9,3,62,0.41,0.586,,,0.021
+Keenan McCardell,Minnesota Vikings,Position Coach - Offense,Wide Receivers Coach,11,0,62,0.409,0.53,0.493,0.435,0.038
+Eddie Faulkner,Baltimore Ravens,Position Coach - Offense,Running Backs Coach,8,0,62,0.409,0.51,0.511,0.054,0.061
+Dan Quinn,Washington Commanders,Head Coach,Head Coach,14,14,62,0.409,0.492,0.429,0.578,0.029
+Zac Etheridge,Arizona Cardinals,Position Coach - Defense,Defensive Backs Coach,1,0,62,0.409,0.504,,,0.049
+Bush Hamdan,Miami Dolphins,Position Coach - Offense,Quarterbacks Coach,2,0,61,0.409,0.436,,,0.054
+Mike LaFleur,Arizona Cardinals,Head Coach,Head Coach,10,6,61,0.408,0.372,0.477,0.078,0.123
+Klint Kubiak,Las Vegas Raiders,Head Coach,Head Coach,8,4,61,0.408,0.463,0.405,0.516,0.074
+Joe Bleymaier,Kansas City Chiefs,Specialist Coordinator,Offensive Passing Game Coordinator,8,0,61,0.408,0.552,0.493,0.457,-0.03
+James Campen,Pittsburgh Steelers,Position Coach - Offense,Offensive Line Coach,14,0,61,0.408,0.544,,,0.012
+Shane Steichen,Indianapolis Colts,Head Coach,Head Coach,11,8,60,0.408,0.425,0.53,0.328,0.082
+Christian Jones,Cleveland Browns,Position Coach - Offense,Wide Receivers Coach,2,0,60,0.407,0.503,0.459,0.629,0.055
+Matt Feeney,Arizona Cardinals,Position Coach - Defense,Linebackers Coach,3,0,60,0.407,0.503,0.497,0.468,0.038
+Luke Stocker,Tennessee Titans,Position Coach - Offense,Tight Ends Coach,3,0,60,0.407,0.508,0.46,0.411,0.057
+Chase Haslett,New Orleans Saints,Position Coach - Offense,Tight Ends Coach,4,0,60,0.407,0.515,0.509,0.196,0.026
+Zak Kuhr,New England Patriots,Defensive Coordinator,Defensive Coordinator,5,1,59,0.407,0.501,0.613,0.565,-0.022
+Brad Idzik,Carolina Panthers,Offensive Coordinator,Offensive Coordinator,8,3,59,0.407,0.658,0.425,0.703,0.162
+Brian Allen,Los Angeles Rams,Position Coach - Offense,Offensive Line Coach,1,0,59,0.406,0.505,,,-0.03
+JJ Clark,Dallas Cowboys,Position Coach - Defense,Linebackers Coach,1,0,58,0.406,0.545,,,0.029
+John Wozniak,Cleveland Browns,Position Coach - Offense,Wide Receivers Coach,1,0,58,0.406,0.502,,,0.051
+Chidera Uzo–Diribe,Dallas Cowboys,Position Coach - Defense,Linebackers Coach,1,0,58,0.406,0.545,,,0.029
+Scott Symons,Dallas Cowboys,Position Coach - Defense,Linebackers Coach,1,0,58,0.406,0.545,,,0.029
+Rob Moore,Carolina Panthers,Position Coach - Offense,Wide Receivers Coach,13,0,58,0.406,0.544,0.475,0.919,0.06
+Jake Moreland,Arizona Cardinals,Position Coach - Offense,Tight Ends Coach,6,0,58,0.406,0.489,0.488,0.625,0.053
+Joe Coniglio,Los Angeles Rams,Position Coach - Defense,Linebackers Coach,4,0,58,0.406,0.497,0.554,0.21,0.023
+Alec Osborne,Arizona Cardinals,Position Coach - Defense,Defensive Line Coach,1,0,57,0.405,0.503,,,0.037
+Pete Kwiatkowski,Arizona Cardinals,Position Coach - Defense,Defensive Line Coach,1,0,57,0.405,0.503,,,0.037
+Jim Harbaugh,Los Angeles Chargers,Head Coach,Head Coach,7,7,57,0.405,0.377,0.525,0.297,-0.018
+Tony Sparano Jr.,Indianapolis Colts,Position Coach - Offense,Offensive Line Coach,12,0,57,0.405,0.436,0.576,0.217,0.025
+Ken Norton Jr.,Washington Commanders,Position Coach - Defense,Linebackers Coach,14,7,57,0.405,0.488,0.485,0.823,0.043
+Jeremiah Washburn,Philadelphia Eagles,Position Coach - Defense,Defensive Line Coach,13,0,57,0.404,0.477,0.517,0.017,-0.002
+Raheem Morris,San Francisco 49ers,Defensive Coordinator,Defensive Coordinator,16,8,56,0.404,0.598,0.465,0.661,0.007
+Ron Gould,Los Angeles Rams,Position Coach - Offense,Running Backs Coach,4,0,56,0.404,0.501,0.576,0.589,0.018
+Harland Bower,Baltimore Ravens,Position Coach - Defense,Linebackers Coach,1,0,56,0.404,0.487,,,0.031
+Scott Tolzien,New Orleans Saints,Position Coach - Offense,Quarterbacks Coach,4,0,56,0.404,0.487,0.415,0.635,0.04
+Isaac Williams,Tennessee Titans,Position Coach - Offense,Offensive Line Coach,5,0,56,0.403,0.451,0.53,0.183,0.014
+David Shaw,Detroit Lions,Specialist Coach,Pass Game Specialist,2,0,56,0.403,0.536,0.535,0.562,-0.036
+Ben Bolling,New York Jets,Position Coach - Defense,Linebackers Coach,2,0,55,0.402,0.518,0.483,0.403,0.039
+Matt Robinson,Las Vegas Raiders,Position Coach - Defense,Defensive Backs Coach,3,0,55,0.402,0.515,0.463,0.629,0.026
+Robert Kugler,Pittsburgh Steelers,Position Coach - Offense,Tight Ends Coach,5,0,55,0.402,0.497,0.493,0.696,0.071
+Justin Outten,Seattle Seahawks,Specialist Coordinator,Offensive Run Game Coordinator,8,1,55,0.402,0.514,0.579,0.324,0.011
+Dave Canales,Carolina Panthers,Head Coach,Head Coach,11,4,55,0.402,0.522,0.531,0.234,0.073
+Adam Fuller,Los Angeles Chargers,Position Coach - Defense,Defensive Backs Coach,2,0,54,0.402,0.46,0.493,0.371,0.021
+Dalton Hilliard,Tennessee Titans,Position Coach - Defense,Defensive Backs Coach,1,0,54,0.402,0.501,,,0.021
+Mike Mickens,Baltimore Ravens,Specialist Coordinator,Defensive Passing Game Coordinator,1,0,54,0.402,0.48,,,0.029
+John Van Dam,Jacksonville Jaguars,Specialist Coach,Pass Game Specialist,4,0,54,0.402,0.5,0.523,0.438,0.007
+Greg Austin,Philadelphia Eagles,Position Coach - Offense,Offensive Line Coach,6,0,54,0.401,0.489,0.549,0.45,-0.008
+Ricky Manning Jr.,Atlanta Falcons,Position Coach - Defense,Defensive Backs Coach,4,0,53,0.401,0.505,,,0.021
+Kelvin Sheppard,Detroit Lions,Defensive Coordinator,Defensive Coordinator,6,2,53,0.401,0.493,0.553,0.339,-0.048
+A.C. Carter,Carolina Panthers,Position Coach - Defense,Defensive Line Coach,4,0,53,0.401,0.53,0.503,0.117,0.026
+Tanzel Smart,Tennessee Titans,Position Coach - Defense,Defensive Line Coach,1,0,53,0.401,0.5,,,0.013
+Eric Studesville,Chicago Bears,Position Coach - Offense,Running Backs Coach,16,1,53,0.401,0.499,0.52,0.446,0.034
+Cato June,Indianapolis Colts,Position Coach - Defense,Linebackers Coach,5,0,53,0.4,0.48,0.507,0.661,0.014
+Seth Ryan,New York Jets,Specialist Coordinator,Offensive Passing Game Coordinator,6,0,52,0.4,0.518,0.404,0.283,0.066
+Shawn Flaherty,Baltimore Ravens,Position Coach - Offense,Offensive Line Coach,4,0,52,0.4,0.398,,,-0.024
+Chris O'Leary,Los Angeles Chargers,Defensive Coordinator,Defensive Coordinator,2,1,52,0.4,0.427,,,-0.011
+Billy Davis,Houston Texans,Position Coach - Defense,Linebackers Coach,12,3,52,0.4,0.512,0.495,0.532,0.041
+Cory Undlin,Houston Texans,Specialist Coordinator,Defensive Passing Game Coordinator,15,1,52,0.4,0.521,0.567,0.5,-0.02
+Tyson Prince,Seattle Seahawks,Position Coach - Offense,Quarterbacks Coach,2,0,51,0.4,0.525,,,0.01
+Andre Coleman,Washington Commanders,Position Coach - Offense,Wide Receivers Coach,1,0,51,0.4,0.49,,,0.023
+Edgar Bennett,Jacksonville Jaguars,Position Coach - Offense,Wide Receivers Coach,16,3,51,0.399,0.505,0.519,0.306,-0.037
+Jordan Traylor,Minnesota Vikings,Position Coach - Offense,Quarterbacks Coach,1,0,51,0.399,0.532,,,0.009
+Brendan Daly,Kansas City Chiefs,Position Coach - Defense,Linebackers Coach,15,0,51,0.399,0.492,0.486,0.758,-0.034
+Karl Scott,Seattle Seahawks,Specialist Coordinator,Defensive Passing Game Coordinator,6,0,50,0.399,0.56,0.577,0.82,-0.015
+Julian Campenni,Los Angeles Chargers,Position Coach - Defense,Defensive Line Coach,1,0,50,0.398,0.459,,,0.017
+Matt Applebaum,Miami Dolphins,Position Coach - Offense,Offensive Line Coach,2,0,50,0.398,0.427,,,0.024
+Brian Callahan,New York Giants,Specialist Coordinator,Offensive Passing Game Coordinator,11,7,50,0.398,0.507,0.452,0.935,0.035
+Dennis Allen,Chicago Bears,Defensive Coordinator,Defensive Coordinator,16,16,50,0.398,0.601,0.473,0.855,0.045
+Jeff Blasko,Cleveland Browns,Specialist Coordinator,Offensive Run Game Coordinator,9,0,50,0.398,0.457,0.372,0.206,-0.026
+Israel Woolfork,Baltimore Ravens,Position Coach - Offense,Quarterbacks Coach,4,0,49,0.398,0.453,0.601,0.712,-0.014
+Tiquan Underwood,Houston Texans,Position Coach - Offense,Wide Receivers Coach,3,0,49,0.398,0.535,0.5,0.597,0.009
+Drew Terrell,Buffalo Bills,Position Coach - Offense,Wide Receivers Coach,7,0,49,0.398,0.487,0.518,0.5,0.038
+DJ Mangas,Buffalo Bills,Position Coach - Offense,Wide Receivers Coach,1,0,49,0.397,0.484,,,0.01
+Zack Grossi,Baltimore Ravens,Position Coach - Offense,Tight Ends Coach,3,0,49,0.397,0.505,0.49,0.464,0.017
+Bill Callahan,Atlanta Falcons,Specialist Coordinator,Offensive Run Game Coordinator,14,2,48,0.397,0.407,,,-0.042
+Marquand Manuel,Tennessee Titans,Position Coach - Defense,Defensive Backs Coach,9,2,48,0.397,0.5,0.49,0.565,0.017
+Tyke Tolbert,Miami Dolphins,Position Coach - Offense,Wide Receivers Coach,16,0,48,0.397,0.448,0.479,0.758,0.051
+Chris Morgan,Denver Broncos,Position Coach - Offense,Offensive Line Coach,15,0,48,0.397,0.493,0.653,0.617,-0.094
+Adam Gase,Los Angeles Chargers,Specialist Coach,Pass Game Specialist,11,8,48,0.397,0.435,,,0.029
+Todd Downing,New England Patriots,Position Coach - Offense,Wide Receivers Coach,16,3,47,0.396,0.49,0.532,0.468,0.011
+Keith Carter,Minnesota Vikings,Position Coach - Offense,Offensive Line Coach,12,0,47,0.396,0.565,0.502,0.65,0.013
+Zac Taylor,Cincinnati Bengals,Head Coach,Head Coach,14,9,47,0.396,0.605,0.407,0.766,0.009
+Robbie Picazo,Chicago Bears,Position Coach - Offense,Quarterbacks Coach,1,0,47,0.396,0.492,,,0.001
+Nic McKissic–Luke,New York Jets,Position Coach - Offense,Running Backs Coach,2,0,47,0.396,0.535,0.453,0.375,0.006
+Ryan Downard,Miami Dolphins,Specialist Coordinator,Defensive Passing Game Coordinator,8,0,47,0.395,0.415,0.481,0.22,0.011
+Eric Dickerson,Philadelphia Eagles,Position Coach - Offense,Tight Ends Coach,1,0,46,0.395,0.482,,,-0.01
+Jeff Kastl,Tampa Bay Buccaneers,Position Coach - Offense,Tight Ends Coach,2,0,46,0.395,0.491,0.468,0.554,-0.003
+Shane Waldron,Jacksonville Jaguars,Specialist Coordinator,Offensive Passing Game Coordinator,10,4,46,0.395,0.533,0.544,0.587,-0.042
+Brandon Staley,New Orleans Saints,Defensive Coordinator,Defensive Coordinator,9,6,46,0.394,0.445,0.551,0.177,-0.003
+Rick Dennison,Las Vegas Raiders,Position Coach - Offense,Offensive Line Coach,12,6,46,0.394,0.47,0.385,0.517,0.026
+Frisman Jackson,Seattle Seahawks,Position Coach - Offense,Wide Receivers Coach,8,0,45,0.394,0.509,0.541,0.339,-0.023
+Reggie Wayne,Indianapolis Colts,Position Coach - Offense,Wide Receivers Coach,5,0,45,0.394,0.47,0.497,0.177,-0.006
+Ben Sirmans,Green Bay Packers,Position Coach - Offense,Running Backs Coach,15,0,45,0.394,0.494,0.532,0.018,-0.02
+Bobby Slowik,Miami Dolphins,Offensive Coordinator,Offensive Coordinator,6,3,45,0.394,0.332,0.458,0.391,0.042
+Greg Williams,Los Angeles Rams,Position Coach - Defense,Linebackers Coach,16,0,45,0.393,0.493,0.544,0.21,-0.008
+John Benton,Seattle Seahawks,Position Coach - Offense,Offensive Line Coach,15,0,44,0.393,0.566,0.498,0.783,0.037
+Stephen Bravo–Brown,Dallas Cowboys,Position Coach - Offense,Wide Receivers Coach,2,0,44,0.393,0.504,0.495,0.79,-0.018
+Zak Kromer,Los Angeles Rams,Position Coach - Offense,Offensive Line Coach,4,0,44,0.393,0.509,0.623,0.583,0.012
+Brian Daboll,Tennessee Titans,Offensive Coordinator,Offensive Coordinator,14,11,44,0.393,0.441,0.372,0.109,0.082
+Derron Montgomery,Minnesota Vikings,Position Coach - Offense,Wide Receivers Coach,1,0,43,0.393,0.524,,,-0.02
+Sean Spence,Los Angeles Chargers,Position Coach - Defense,Linebackers Coach,1,0,43,0.393,0.455,,,-0.015
+Dylan Roney,Los Angeles Chargers,Position Coach - Defense,Linebackers Coach,1,0,43,0.393,0.455,,,-0.015
+Robert Blanton,New Orleans Saints,Position Coach - Defense,Defensive Backs Coach,1,0,43,0.393,0.508,,,-0.011
+Derrick LeBlanc,Jacksonville Jaguars,Position Coach - Defense,Defensive Line Coach,5,0,43,0.393,0.489,0.505,0.583,-0.006
+George Warhop,Cleveland Browns,Position Coach - Offense,Offensive Line Coach,14,0,43,0.393,0.572,0.321,0.85,0.029
+Matt Jones,Atlanta Falcons,Position Coach - Offense,Offensive Line Coach,2,0,43,0.392,0.462,,,0.004
+Keith Williams,New Orleans Saints,Position Coach - Offense,Wide Receivers Coach,8,0,42,0.392,0.51,0.484,0.855,-0.016
+Matt O'Donnell,Baltimore Ravens,Position Coach - Defense,Linebackers Coach,2,0,42,0.392,0.482,0.504,0.597,-0.016
+Ryan Smith,Dallas Cowboys,Position Coach - Defense,Defensive Backs Coach,4,0,42,0.392,0.539,0.522,0.177,-0.029
+Cristian Garcia,Arizona Cardinals,Position Coach - Defense,Defensive Backs Coach,3,0,42,0.392,0.496,0.482,0.661,-0.024
+Barrett Ruud,Atlanta Falcons,Position Coach - Defense,Linebackers Coach,3,0,42,0.392,0.499,0.502,0.177,-0.034
+Tim Atkins,Tampa Bay Buccaneers,Position Coach - Defense,Defensive Backs Coach,4,0,41,0.392,0.472,,,-0.032
+Bernie Parmalee,Carolina Panthers,Position Coach - Offense,Running Backs Coach,13,0,41,0.392,0.538,0.465,0.982,0.003
+Mike Bercovici,Carolina Panthers,Specialist Coordinator,Offensive Passing Game Coordinator,2,0,41,0.391,0.595,0.45,0.543,0.002
+Aaron Moorehead,Philadelphia Eagles,Position Coach - Offense,Wide Receivers Coach,7,0,41,0.391,0.479,0.516,0.21,-0.036
+Justin Hood,Atlanta Falcons,Position Coach - Defense,Defensive Backs Coach,3,0,41,0.391,0.498,0.493,0.468,-0.037
+Jay Valai,Buffalo Bills,Position Coach - Defense,Defensive Backs Coach,1,0,40,0.391,0.499,,,-0.026
+Bruce Gradkowski,Detroit Lions,Position Coach - Offense,Wide Receivers Coach,1,0,40,0.391,0.522,,,-0.049
+Carmen Bricillo,Tennessee Titans,Position Coach - Offense,Offensive Line Coach,6,0,40,0.39,0.449,0.522,0.183,-0.007
+Rob Boras,Buffalo Bills,Specialist Coordinator,Offensive Run Game Coordinator,16,2,40,0.39,0.585,0.564,0.735,-0.022
+Jeremy Garrett,Chicago Bears,Position Coach - Defense,Defensive Line Coach,5,0,40,0.39,0.496,0.498,0.883,-0.023
+Brian Young,New Orleans Saints,Position Coach - Defense,Defensive Line Coach,4,0,40,0.39,0.507,0.48,0.417,-0.019
+Mack Brown,Seattle Seahawks,Position Coach - Offense,Tight Ends Coach,3,0,39,0.39,0.507,0.544,0.304,-0.039
+David Girardi,Kansas City Chiefs,Position Coach - Offense,Quarterbacks Coach,6,0,39,0.389,0.528,0.581,0.365,-0.092
+Declan Doyle,Baltimore Ravens,Offensive Coordinator,Offensive Coordinator,4,2,39,0.389,0.469,0.553,0.422,0.004
+Grady Brown,New Orleans Saints,Position Coach - Defense,Defensive Backs Coach,6,0,39,0.389,0.507,0.479,0.435,-0.019
+Jason Simmons,Pittsburgh Steelers,Specialist Coordinator,Defensive Passing Game Coordinator,9,0,39,0.389,0.551,0.476,0.78,0.023
+Renaldo Hill,Carolina Panthers,Position Coach - Defense,Defensive Backs Coach,8,2,38,0.389,0.526,0.47,0.919,-0.014
+James Bettcher,Indianapolis Colts,Position Coach - Defense,Linebackers Coach,13,5,38,0.389,0.473,0.499,0.661,-0.05
+Tyler Santucci,Baltimore Ravens,Position Coach - Defense,Linebackers Coach,2,0,38,0.388,0.479,0.492,0.597,-0.04
+Grant Newsome,New York Giants,Position Coach - Offense,Offensive Line Coach,1,0,38,0.388,0.443,,,-0.035
+Jeff Ulbrich,Atlanta Falcons,Defensive Coordinator,Defensive Coordinator,10,5,38,0.388,0.458,0.538,0.371,0.022
+Jim Dray,Chicago Bears,Position Coach - Offense,Tight Ends Coach,5,0,38,0.388,0.491,0.521,0.125,-0.037
+Duce Staley,Cleveland Browns,Position Coach - Offense,Running Backs Coach,14,0,37,0.388,0.493,0.443,0.911,-0.031
+John Morton,Denver Broncos,Specialist Coordinator,Offensive Passing Game Coordinator,11,2,37,0.387,0.488,0.499,0.717,-0.087
+Mathieu Araujo,Jacksonville Jaguars,Specialist Coordinator,Defensive Passing Game Coordinator,5,0,37,0.387,0.599,0.492,0.9,-0.052
+Zach Yenser,Miami Dolphins,Position Coach - Offense,Offensive Line Coach,6,0,37,0.387,0.419,0.46,0.317,-0.042
+Matt Edwards,Jacksonville Jaguars,Position Coach - Defense,Defensive Line Coach,3,0,37,0.387,0.485,0.497,0.583,-0.039
+Sanjay Lal,Los Angeles Chargers,Position Coach - Offense,Wide Receivers Coach,15,0,36,0.387,0.431,0.512,0.016,-0.066
+DeMarcus Covington,Green Bay Packers,Specialist Coordinator,Defensive Run Game Coordinator,8,1,36,0.387,0.504,0.455,0.821,-0.078
+Chenzo Funari,Minnesota Vikings,Position Coach - Defense,Defensive Backs Coach,1,0,36,0.386,0.467,,,-0.033
+Josh Bynes,Seattle Seahawks,Position Coach - Defense,Linebackers Coach,1,0,36,0.386,0.476,,,-0.049
+Darnell Stapleton,Washington Commanders,Position Coach - Offense,Offensive Line Coach,3,0,36,0.386,0.529,0.462,0.717,-0.004
+Joe Gilbert,Carolina Panthers,Position Coach - Offense,Offensive Line Coach,13,0,35,0.386,0.475,0.535,0.25,-0.06
+Curtis Modkins,Minnesota Vikings,Specialist Coordinator,Offensive Run Game Coordinator,16,3,35,0.385,0.452,0.423,0.441,-0.024
+Mike Siravo,Minnesota Vikings,Position Coach - Defense,Linebackers Coach,7,0,35,0.385,0.466,0.49,0.081,-0.036
+Kevin O'Connell,Minnesota Vikings,Head Coach,Head Coach,11,8,35,0.385,0.528,0.457,0.641,-0.046
+Nick Jones,Atlanta Falcons,Position Coach - Offense,Offensive Line Coach,2,0,35,0.385,0.45,0.475,0.383,-0.102
+Zach Orr,Seattle Seahawks,Position Coach - Defense,Linebackers Coach,6,2,35,0.385,0.461,0.495,0.339,-0.182
+Terrance Jamison,Buffalo Bills,Position Coach - Defense,Defensive Line Coach,1,0,34,0.385,0.495,,,-0.064
+Spencer Whipple,Jacksonville Jaguars,Position Coach - Offense,Quarterbacks Coach,7,0,34,0.385,0.551,0.403,0.288,-0.051
+Chris Kuper,Philadelphia Eagles,Position Coach - Offense,Offensive Line Coach,10,0,34,0.384,0.485,0.545,0.45,-0.046
+Ephraim Banda,Cleveland Browns,Specialist Coordinator,Defensive Passing Game Coordinator,4,0,34,0.384,0.519,0.481,0.7,-0.045
+Michael Byrne,Seattle Seahawks,Position Coach - Offense,Tight Ends Coach,1,0,33,0.384,0.503,,,-0.075
+Max McCaffrey,Los Angeles Chargers,Position Coach - Offense,Running Backs Coach,1,0,33,0.384,0.431,,,-0.069
+Adam Henry,Pittsburgh Steelers,Position Coach - Offense,Wide Receivers Coach,12,0,33,0.384,0.482,0.49,0.145,-0.063
+Thomas Brown,New England Patriots,Specialist Coordinator,Offensive Passing Game Coordinator,6,1,33,0.383,0.489,0.554,0.63,-0.038
+Ryan Slowik,New York Jets,Position Coach - Defense,Defensive Backs Coach,6,0,33,0.383,0.506,0.448,0.887,-0.065
+Kevin Patullo,Miami Dolphins,Specialist Coordinator,Offensive Passing Game Coordinator,11,1,33,0.383,0.364,0.46,0.326,-0.11
+Mike McCarthy,Pittsburgh Steelers,Head Coach,Head Coach,14,14,32,0.382,0.45,,,-0.123
+Danny Breyer,Cleveland Browns,Specialist Coordinator,Offensive Passing Game Coordinator,2,0,32,0.382,0.469,,,0.019
+Ralph Street,Cleveland Browns,Position Coach - Defense,Defensive Line Coach,1,0,32,0.382,0.5,,,-0.063
+Thad Bogardus,Minnesota Vikings,Position Coach - Defense,Linebackers Coach,7,0,32,0.382,0.465,0.489,0.081,-0.051
+Robert Woods,Los Angeles Rams,Position Coach - Offense,Wide Receivers Coach,1,0,32,0.381,0.488,,,-0.093
+Jahmile Addae,Miami Dolphins,Position Coach - Defense,Defensive Backs Coach,3,0,32,0.381,0.464,0.481,0.694,-0.075
+Bobby Johnson,Cleveland Browns,Position Coach - Offense,Offensive Line Coach,16,0,31,0.381,0.573,0.322,0.85,0.037
+Jonathan Decoster,New England Patriots,Position Coach - Offense,Offensive Line Coach,1,0,31,0.381,0.45,,,-0.118
+Sam Siefkes,Green Bay Packers,Position Coach - Defense,Linebackers Coach,4,0,31,0.38,0.476,,,-0.071
+Dave Borgonzi,Tennessee Titans,Position Coach - Defense,Linebackers Coach,9,0,31,0.38,0.49,0.465,0.855,-0.077
+Terry Bradden,Kansas City Chiefs,Position Coach - Defense,Defensive Line Coach,5,0,31,0.38,0.487,,,-0.077
+Danny Barrett,Houston Texans,Position Coach - Offense,Running Backs Coach,11,0,30,0.379,0.526,0.492,0.554,-0.076
+Willie Taggart,New York Giants,Position Coach - Offense,Running Backs Coach,4,0,30,0.379,0.456,0.458,0.232,-0.086
+Cameron Davis,New York Jets,Position Coach - Defense,Defensive Line Coach,5,0,30,0.379,0.504,0.468,0.383,-0.081
+Joe Woods,Las Vegas Raiders,Specialist Coordinator,Defensive Passing Game Coordinator,16,7,30,0.378,0.385,0.483,0.06,-0.12
+Shane Day,Los Angeles Chargers,Offensive Coordinator,Offensive Coordinator,13,1,30,0.378,0.304,0.455,0.359,-0.073
+Ron Middleton,Miami Dolphins,Position Coach - Offense,Tight Ends Coach,10,0,29,0.378,0.434,,,-0.072
+Luke Getsy,Green Bay Packers,Position Coach - Offense,Quarterbacks Coach,9,3,29,0.378,0.471,,,-0.056
+Tyler Tettleton,Jacksonville Jaguars,Position Coach - Offense,Wide Receivers Coach,5,0,29,0.377,0.5,0.514,0.306,-0.084
+John Timu,Atlanta Falcons,Position Coach - Defense,Linebackers Coach,2,0,29,0.377,0.492,,,-0.095
+Addison Lynch,New York Giants,Position Coach - Defense,Defensive Backs Coach,4,0,29,0.377,0.482,0.499,0.016,-0.082
+Anthony Lynn,Washington Commanders,Position Coach - Offense,Running Backs Coach,15,5,29,0.377,0.479,0.466,0.196,-0.067
+Kelly Skipper,Buffalo Bills,Position Coach - Offense,Running Backs Coach,16,0,28,0.376,0.471,0.502,0.339,-0.099
+Jimmy Lake,Los Angeles Rams,Specialist Coordinator,Defensive Passing Game Coordinator,3,1,28,0.376,0.546,,,-0.106
+Marcus West,Tampa Bay Buccaneers,Position Coach - Defense,Defensive Line Coach,5,0,28,0.376,0.464,0.483,0.217,-0.101
+Evan Rothstein,Denver Broncos,Position Coach - Offense,Quarterbacks Coach,4,0,28,0.376,0.608,0.519,0.058,-0.161
+Kyle Shurmur,Buffalo Bills,Position Coach - Offense,Quarterbacks Coach,1,0,28,0.376,0.517,,,-0.115
+Jordan Kovacs,Cincinnati Bengals,Position Coach - Defense,Defensive Backs Coach,5,0,27,0.376,0.523,0.493,0.306,-0.102
+Tanner Engstrand,Atlanta Falcons,Specialist Coordinator,Offensive Passing Game Coordinator,5,1,27,0.375,0.39,0.478,0.196,-0.116
+Mike Bajakian,Cleveland Browns,Position Coach - Offense,Quarterbacks Coach,5,0,27,0.375,0.595,,,-0.046
+Deshea Townsend,Detroit Lions,Specialist Coordinator,Defensive Passing Game Coordinator,11,0,27,0.375,0.491,0.536,0.18,-0.11
+Lunda Wells,Dallas Cowboys,Position Coach - Offense,Tight Ends Coach,14,0,27,0.375,0.494,0.505,0.339,-0.105
+Rob Calabrese,Los Angeles Rams,Position Coach - Offense,Wide Receivers Coach,4,0,26,0.375,0.49,,,-0.078
+Jesse Madden,Washington Commanders,Position Coach - Offense,Running Backs Coach,1,0,26,0.375,0.476,,,-0.091
+Matt Pees,New York Giants,Position Coach - Defense,Linebackers Coach,2,0,26,0.374,0.48,0.471,0.371,-0.1
+Charles Burks,Cincinnati Bengals,Position Coach - Defense,Defensive Backs Coach,6,0,26,0.374,0.522,0.491,0.306,-0.105
+Mayur Chaudhari,Carolina Panthers,Position Coach - Defense,Linebackers Coach,2,0,26,0.374,0.515,0.492,0.048,-0.102
+Skip Peete,Tampa Bay Buccaneers,Position Coach - Offense,Running Backs Coach,15,0,26,0.374,0.48,0.47,0.161,-0.099
+Derrick Ansley,Dallas Cowboys,Specialist Coordinator,Defensive Passing Game Coordinator,6,1,25,0.374,0.371,0.46,0.02,-0.086
+Joe Kasper,Philadelphia Eagles,Specialist Coordinator,Defensive Passing Game Coordinator,4,0,25,0.373,0.431,0.527,0.38,-0.135
+Lou Esposito,Baltimore Ravens,Position Coach - Defense,Defensive Line Coach,1,0,25,0.373,0.471,,,-0.11
+Frank Bush,New York Giants,Position Coach - Defense,Linebackers Coach,15,0,25,0.373,0.481,0.471,0.371,-0.091
+Joe Danna,Buffalo Bills,Position Coach - Defense,Defensive Backs Coach,15,0,25,0.373,0.491,0.495,0.403,-0.097
+Derrick Foster,Dallas Cowboys,Position Coach - Offense,Running Backs Coach,6,0,24,0.373,0.494,0.493,0.768,-0.103
+Robert Muschamp,Dallas Cowboys,Position Coach - Defense,Defensive Backs Coach,1,0,24,0.373,0.529,,,-0.117
+Matt Giordano,Chicago Bears,Position Coach - Defense,Defensive Backs Coach,2,0,24,0.372,0.486,0.5,0.5,-0.106
+Nick Holz,Las Vegas Raiders,Specialist Coordinator,Offensive Passing Game Coordinator,6,2,24,0.372,0.474,0.35,0.848,0.009
+Mike Hiestand,Los Angeles Chargers,Specialist Coach,Run Game Specialist,2,0,24,0.372,0.419,,,-0.111
+Justin Hinds,Seattle Seahawks,Position Coach - Defense,Defensive Line Coach,5,0,23,0.372,0.468,0.519,0.05,-0.118
+Danny Etling,Washington Commanders,Position Coach - Offense,Quarterbacks Coach,1,0,23,0.371,0.55,,,-0.118
+Ryan Cordell,Minnesota Vikings,Position Coach - Offense,Tight Ends Coach,5,0,23,0.371,0.513,0.452,0.911,-0.118
+Marcus Brady,Baltimore Ravens,Specialist Coordinator,Offensive Passing Game Coordinator,7,1,23,0.371,0.462,0.504,0.239,-0.137
+Connor Senger,Arizona Cardinals,Specialist Coach,Pass Game Specialist,3,0,23,0.37,0.466,0.493,0.063,-0.127
+Doug Marrone,New England Patriots,Position Coach - Offense,Offensive Line Coach,11,6,23,0.37,0.452,0.569,0.35,-0.1
+Andre Curtis,Kansas City Chiefs,Position Coach - Defense,Defensive Backs Coach,15,0,22,0.37,0.481,0.48,0.597,-0.133
+Eddie Gordon,Green Bay Packers,Position Coach - Offense,Offensive Line Coach,3,0,22,0.369,0.481,0.404,0.483,-0.05
+Bo Davis,New Orleans Saints,Position Coach - Defense,Defensive Line Coach,5,0,22,0.369,0.497,0.467,0.417,-0.11
+Doug Belk,Denver Broncos,Position Coach - Defense,Defensive Backs Coach,1,0,22,0.369,0.479,,,-0.127
+C. J. Ah You,Pittsburgh Steelers,Position Coach - Defense,Linebackers Coach,1,0,22,0.369,0.467,,,-0.116
+Ronell Williams,Las Vegas Raiders,Position Coach - Defense,Linebackers Coach,2,0,21,0.369,0.498,,,-0.115
+Jonathan Gannon,Green Bay Packers,Defensive Coordinator,Defensive Coordinator,9,6,21,0.369,0.516,0.439,0.597,-0.053
+David Raih,Washington Commanders,Specialist Coordinator,Offensive Passing Game Coordinator,8,0,21,0.369,0.443,0.461,0.37,-0.122
+Pat McPherson,Carolina Panthers,Position Coach - Offense,Tight Ends Coach,16,0,21,0.368,0.525,0.465,0.839,-0.106
+Scott Huff,Los Angeles Rams,Position Coach - Offense,Tight Ends Coach,3,0,21,0.368,0.484,0.549,0.661,-0.134
+Joe Barry,Miami Dolphins,Specialist Coordinator,Defensive Run Game Coordinator,15,5,20,0.368,0.399,0.45,0.179,-0.122
+James Casey,Cincinnati Bengals,Specialist Coordinator,Offensive Run Game Coordinator,8,0,20,0.368,0.609,0.493,0.382,-0.131
+Teryl Austin,Arizona Cardinals,Defensive Coordinator,Defensive Coordinator,12,9,20,0.368,0.347,0.431,0.081,-0.153
+Kenyon Jackson,Las Vegas Raiders,Position Coach - Defense,Defensive Line Coach,3,0,20,0.368,0.499,0.46,0.25,-0.112
+Anthony Weaver,Baltimore Ravens,Defensive Coordinator,Defensive Coordinator,15,4,20,0.368,0.457,0.444,0.532,-0.11
+Roy Anderson,Philadelphia Eagles,Position Coach - Defense,Defensive Backs Coach,14,0,20,0.367,0.464,0.489,0.274,-0.121
+Bryan McClendon,Tampa Bay Buccaneers,Position Coach - Offense,Wide Receivers Coach,3,0,19,0.367,0.477,0.462,0.242,-0.125
+Shawn Jefferson,New York Jets,Position Coach - Offense,Wide Receivers Coach,14,0,19,0.367,0.521,0.434,0.661,-0.123
+Jordan Reid,Atlanta Falcons,Position Coach - Offense,Quarterbacks Coach,1,0,19,0.367,0.546,,,-0.156
+Todd Wash,Carolina Panthers,Defensive Coordinator,Defensive Coordinator,16,6,19,0.367,0.483,0.454,0.274,-0.106
+Jim O'Neil,Detroit Lions,Position Coach - Defense,Defensive Backs Coach,9,3,19,0.367,0.509,,,-0.146
+Terry Joseph,New Orleans Saints,Specialist Coordinator,Defensive Passing Game Coordinator,2,0,18,0.366,0.454,0.5,0.26,-0.126
+Alex Van Pelt,Atlanta Falcons,Position Coach - Offense,Quarterbacks Coach,15,5,18,0.366,0.553,,,-0.093
+Dan Williams,Kansas City Chiefs,Position Coach - Offense,Quarterbacks Coach,2,0,18,0.365,0.52,0.573,0.365,-0.168
+Chris Harris,New York Jets,Specialist Coordinator,Defensive Passing Game Coordinator,10,0,18,0.365,0.483,0.418,0.1,-0.093
+DeShawn Shead,Miami Dolphins,Position Coach - Defense,Defensive Backs Coach,5,0,18,0.364,0.457,0.475,0.694,-0.142
+Ejiro Evero,Carolina Panthers,Defensive Coordinator,Defensive Coordinator,10,5,17,0.364,0.488,0.458,0.274,-0.065
+Dave Ragone,Los Angeles Rams,Position Coach - Offense,Quarterbacks Coach,13,3,17,0.364,0.519,0.348,0.327,-0.149
+Zac Robinson,Tampa Bay Buccaneers,Offensive Coordinator,Offensive Coordinator,8,3,17,0.364,0.379,0.526,0.172,-0.162
+Rob Leonard,Las Vegas Raiders,Defensive Coordinator,Defensive Coordinator,10,1,17,0.363,0.316,0.522,0.048,-0.145
+Kevin Koch,Chicago Bears,Position Coach - Defense,Linebackers Coach,2,0,17,0.363,0.483,0.503,0.306,-0.137
+James Ferentz,Houston Texans,Position Coach - Offense,Tight Ends Coach,3,0,17,0.363,0.521,0.495,0.268,-0.111
+Kevin Koger,Atlanta Falcons,Position Coach - Offense,Tight Ends Coach,6,0,16,0.362,0.451,0.478,0.054,-0.159
+Kevin Stefanski,Atlanta Falcons,Head Coach,Head Coach,16,8,16,0.362,0.431,0.474,0.484,-0.094
+Ryan Wendell,Los Angeles Rams,Position Coach - Offense,Offensive Line Coach,7,0,16,0.362,0.495,0.603,0.583,-0.113
+Matt Baker,Cleveland Browns,Position Coach - Offense,Quarterbacks Coach,1,0,16,0.362,0.588,,,-0.109
+T. J. Yates,Tampa Bay Buccaneers,Specialist Coordinator,Offensive Passing Game Coordinator,7,0,16,0.362,0.41,0.485,0.109,-0.168
+Giff Smith,Los Angeles Rams,Specialist Coordinator,Defensive Run Game Coordinator,14,0,15,0.362,0.535,0.528,0.607,-0.178
+Ben McDaniels,Houston Texans,Specialist Coordinator,Offensive Passing Game Coordinator,5,0,15,0.361,0.518,0.476,0.413,-0.112
+Demeitre Brim,Dallas Cowboys,Position Coach - Defense,Defensive Line Coach,1,0,15,0.361,0.522,,,-0.179
+P. J. Volker,Baltimore Ravens,Position Coach - Defense,Defensive Backs Coach,1,0,14,0.36,0.464,,,-0.173
+Miles Taylor,Baltimore Ravens,Position Coach - Defense,Defensive Backs Coach,1,0,14,0.36,0.464,,,-0.173
+Dalmin Gibson,Minnesota Vikings,Position Coach - Defense,Linebackers Coach,1,0,14,0.36,0.453,,,-0.149
+Tony Oden,Tennessee Titans,Specialist Coordinator,Defensive Passing Game Coordinator,12,0,14,0.36,0.396,0.433,0.3,-0.1
+Ronald Curry,Denver Broncos,Position Coach - Offense,Wide Receivers Coach,9,0,14,0.36,0.465,0.5,0.081,-0.179
+Adam Gristick,New Orleans Saints,Position Coach - Defense,Linebackers Coach,2,0,14,0.359,0.491,0.473,0.113,-0.16
+Peter Sirmon,New Orleans Saints,Position Coach - Defense,Linebackers Coach,2,0,14,0.359,0.491,0.473,0.113,-0.16
+Charlie Bullen,New York Giants,Specialist Coordinator,Defensive Run Game Coordinator,13,0,14,0.358,0.448,0.444,0.321,-0.138
+T. J. Paganetti,New Orleans Saints,Specialist Coordinator,Offensive Run Game Coordinator,6,0,13,0.358,0.472,0.449,0.147,-0.133
+Mike Pellegrino,Philadelphia Eagles,Position Coach - Defense,Defensive Backs Coach,8,0,13,0.357,0.459,0.485,0.274,-0.162
+Lemuel Jeanpierre,Miami Dolphins,Position Coach - Offense,Tight Ends Coach,9,0,13,0.356,0.426,0.458,0.518,-0.142
+Tony Dews,New England Patriots,Position Coach - Offense,Running Backs Coach,9,0,13,0.356,0.467,0.52,0.125,-0.191
+Jay Rodgers,New Orleans Saints,Position Coach - Defense,Defensive Line Coach,14,0,13,0.355,0.49,,,-0.169
+Isaac Shewmaker,Denver Broncos,Position Coach - Defense,Linebackers Coach,2,0,12,0.354,0.473,0.483,0.274,-0.178
+Jeff Schmedding,Denver Broncos,Position Coach - Defense,Linebackers Coach,2,0,12,0.354,0.473,0.483,0.274,-0.178
+John Dunn,Green Bay Packers,Position Coach - Offense,Tight Ends Coach,7,0,12,0.352,0.474,0.508,0.089,-0.191
+Lou Anarumo,Indianapolis Colts,Defensive Coordinator,Defensive Coordinator,14,8,12,0.352,0.417,0.455,0.306,-0.165
+Christian Parker,Dallas Cowboys,Defensive Coordinator,Defensive Coordinator,6,1,12,0.351,0.27,0.331,0.016,-0.149
+Scott McCurley,Pittsburgh Steelers,Position Coach - Defense,Linebackers Coach,11,0,11,0.35,0.457,0.47,0.145,-0.2
+Conor Riley,Dallas Cowboys,Position Coach - Offense,Offensive Line Coach,2,0,11,0.35,0.485,0.355,0.55,-0.114
+Travis Smith,Las Vegas Raiders,Position Coach - Defense,Defensive Line Coach,9,0,11,0.349,0.491,0.449,0.25,-0.181
+Luke Butkus,Green Bay Packers,Position Coach - Offense,Offensive Line Coach,11,0,11,0.348,0.468,0.393,0.483,-0.16
+Chandler Henley,Los Angeles Chargers,Position Coach - Offense,Tight Ends Coach,6,0,11,0.348,0.417,0.495,0.018,-0.195
+Robert Saleh,Tennessee Titans,Head Coach,Head Coach,13,10,11,0.348,0.338,0.422,0.016,-0.136
+Frank Reich,New York Jets,Offensive Coordinator,Offensive Coordinator,14,11,10,0.348,0.481,,,-0.157
+Logan Kilgore,Denver Broncos,Position Coach - Offense,Quarterbacks Coach,1,0,10,0.347,0.6,,,-0.233
+Joe Cullen,Kansas City Chiefs,Position Coach - Defense,Defensive Line Coach,16,1,10,0.346,0.475,0.475,0.65,-0.185
+Jeff Hafley,Miami Dolphins,Head Coach,Head Coach,10,3,10,0.346,0.344,0.395,0.203,-0.195
+Jerry Montgomery,Cincinnati Bengals,Specialist Coordinator,Defensive Run Game Coordinator,12,0,10,0.346,0.452,0.45,0.107,-0.192
+Kellen Moore,New Orleans Saints,Head Coach,Head Coach,9,8,9,0.346,0.404,0.375,0.109,-0.229
+Alex Tanney,Indianapolis Colts,Specialist Coordinator,Offensive Passing Game Coordinator,4,0,9,0.346,0.359,0.532,0.022,-0.238
+Patrick Hill,Minnesota Vikings,Position Coach - Defense,Defensive Line Coach,4,0,9,0.345,0.446,0.468,0.15,-0.211
+Nick Caley,Houston Texans,Offensive Coordinator,Offensive Coordinator,10,2,9,0.345,0.504,0.45,0.266,-0.24
+Richard Smith,Chicago Bears,Position Coach - Defense,Linebackers Coach,16,2,9,0.345,0.476,0.495,0.306,-0.191
+Sean Duggan,Miami Dolphins,Defensive Coordinator,Defensive Coordinator,2,1,8,0.345,0.359,0.39,0.21,-0.168
+Nathaniel Willingham,New York Jets,Position Coach - Defense,Linebackers Coach,3,0,8,0.344,0.487,0.446,0.403,-0.23
+Ramon Chinyoung,Pittsburgh Steelers,Position Coach - Offense,Running Backs Coach,2,0,8,0.343,0.464,0.448,0.518,-0.218
+Chandler Whitmer,Tampa Bay Buccaneers,Position Coach - Offense,Quarterbacks Coach,2,0,8,0.342,0.588,,,-0.253
+Brandon Lynch,Cleveland Browns,Specialist Coach,Pass Game Specialist,7,0,8,0.342,0.466,0.429,0.188,-0.214
+Sean Mannion,Philadelphia Eagles,Offensive Coordinator,Offensive Coordinator,2,1,8,0.34,0.314,0.505,0.078,-0.275
+Marcus Dixon,Dallas Cowboys,Position Coach - Defense,Defensive Line Coach,6,0,7,0.34,0.513,0.491,0.083,-0.255
+Mike McDaniel,Los Angeles Chargers,Offensive Coordinator,Offensive Coordinator,12,6,7,0.339,0.291,0.441,0.359,-0.197
+Brian Duker,New York Jets,Defensive Coordinator,Defensive Coordinator,5,1,7,0.339,0.48,0.305,0.403,-0.145
+Vince Oghobaase,Green Bay Packers,Position Coach - Defense,Defensive Line Coach,5,0,7,0.339,0.456,0.484,0.35,-0.251
+Cole Popovich,Houston Texans,Specialist Coordinator,Offensive Run Game Coordinator,5,0,7,0.338,0.486,0.493,0.029,-0.267
+Nathaniel Hackett,Arizona Cardinals,Offensive Coordinator,Offensive Coordinator,13,11,6,0.337,0.299,,,-0.22
+Brendan Nugent,New Orleans Saints,Position Coach - Offense,Offensive Line Coach,10,0,6,0.336,0.447,0.511,0.283,-0.269
+Gus Bradley,Tennessee Titans,Defensive Coordinator,Defensive Coordinator,15,15,6,0.335,0.322,,,-0.178
+D. J. Williams,Washington Commanders,Position Coach - Offense,Quarterbacks Coach,2,0,6,0.335,0.53,0.506,0.212,-0.293
+Jemal Singleton,Philadelphia Eagles,Position Coach - Offense,Running Backs Coach,11,0,6,0.335,0.452,0.494,0.089,-0.271
+Dennard Wilson,New York Giants,Defensive Coordinator,Defensive Coordinator,10,3,5,0.335,0.428,0.419,0.242,-0.176
+Tom Arth,Pittsburgh Steelers,Position Coach - Offense,Quarterbacks Coach,5,0,5,0.335,0.65,0.498,0.019,-0.275
+Nick Hardwick,Los Angeles Chargers,Position Coach - Offense,Offensive Line Coach,3,0,5,0.334,0.359,0.41,0.15,-0.256
+Brian Schottenheimer,Dallas Cowboys,Head Coach,Head Coach,14,11,5,0.332,0.427,0.371,0.141,-0.271
+Tyler Scudder,Philadelphia Eagles,Position Coach - Defense,Linebackers Coach,2,0,5,0.331,0.442,,,-0.309
+Bo Hardegree,Buffalo Bills,Position Coach - Offense,Quarterbacks Coach,8,0,5,0.331,0.495,0.448,0.25,-0.306
+Ben Wilkerson,Las Vegas Raiders,Position Coach - Offense,Offensive Line Coach,12,0,4,0.329,0.449,0.363,0.517,-0.156
+Joe Whitt Jr.,Pittsburgh Steelers,Position Coach - Defense,Defensive Backs Coach,15,2,4,0.329,0.452,0.466,0.113,-0.244
+Al Golden,Cincinnati Bengals,Defensive Coordinator,Defensive Coordinator,8,2,4,0.329,0.419,0.389,0.113,-0.22
+Josh McCown,Minnesota Vikings,Specialist Coordinator,Offensive Passing Game Coordinator,4,0,4,0.327,0.414,0.444,0.065,-0.264
+Ryan Mahaffey,Philadelphia Eagles,Specialist Coordinator,Offensive Run Game Coordinator,5,0,4,0.327,0.364,0.497,0.088,-0.279
+Chris Cook,Arizona Cardinals,Position Coach - Offense,Offensive Line Coach,4,0,3,0.327,0.395,0.404,0.117,-0.253
+Denzel Martin,Los Angeles Chargers,Position Coach - Defense,Linebackers Coach,7,0,3,0.326,0.425,0.447,0.435,-0.285
+Justin Frye,Arizona Cardinals,Position Coach - Offense,Offensive Line Coach,2,0,3,0.325,0.391,0.401,0.117,-0.29
+Shaun Sarrett,Jacksonville Jaguars,Position Coach - Offense,Offensive Line Coach,9,0,3,0.324,0.38,0.478,0.083,-0.312
+Mike Bloomgren,New York Giants,Position Coach - Offense,Offensive Line Coach,2,0,3,0.324,0.418,0.446,0.417,-0.261
+Tim Berbenich,Pittsburgh Steelers,Position Coach - Offense,Quarterbacks Coach,6,0,2,0.322,0.645,0.492,0.019,-0.319
+DeAndre Smith,Indianapolis Colts,Position Coach - Offense,Running Backs Coach,5,0,2,0.319,0.434,0.454,0.268,-0.327
+Doug Nussmeier,New Orleans Saints,Offensive Coordinator,Offensive Coordinator,9,2,2,0.313,0.448,0.337,0.328,-0.305
+Brian Angelichio,Pittsburgh Steelers,Offensive Coordinator,Offensive Coordinator,15,1,2,0.312,0.352,0.422,0.234,-0.372
+Aaron Glenn,New York Jets,Head Coach,Head Coach,13,6,2,0.312,0.399,0.351,0.047,-0.247
+Butch Barry,Los Angeles Chargers,Position Coach - Offense,Offensive Line Coach,8,0,2,0.309,0.35,0.395,0.15,-0.343
+Nick Rallis,Arizona Cardinals,Defensive Coordinator,Defensive Coordinator,6,4,1,0.307,0.33,0.413,0.081,-0.315
+Wes Phillips,Minnesota Vikings,Offensive Coordinator,Offensive Coordinator,16,5,1,0.305,0.356,0.319,0.047,-0.396
+Mike Elston,Los Angeles Chargers,Specialist Coordinator,Defensive Run Game Coordinator,3,0,1,0.305,0.379,0.492,0.036,-0.426
+Chad O'Shea,Kansas City Chiefs,Position Coach - Offense,Wide Receivers Coach,16,1,1,0.299,0.468,0.466,0.048,-0.392
+Zach Azzanni,Las Vegas Raiders,Position Coach - Offense,Wide Receivers Coach,10,0,1,0.299,0.416,0.412,0.113,-0.427
+Jerome Henderson,Indianapolis Colts,Position Coach - Defense,Defensive Backs Coach,16,0,0,0.296,0.425,0.468,0.048,-0.472
+Clint Hurtt,Philadelphia Eagles,Position Coach - Defense,Defensive Line Coach,9,2,0,0.293,0.426,,,-0.446
+Tommy Rees,Atlanta Falcons,Offensive Coordinator,Offensive Coordinator,3,2,0,0.279,0.317,0.413,0.297,-0.424

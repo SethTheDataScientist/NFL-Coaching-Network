@@ -68,6 +68,9 @@ regular_done <- !anyNA(now$result[now$game_type == "REG"])
 season_done <- any(now$game_type == "SB" & !is.na(now$result))
 if (!season_done) note(season, " is not finished (", sum(!is.na(now$result)), " games played), so scores are provisional. Rerun after the Super Bowl.")
 
+step("Reading success rates from play-by-play")
+epa <- use_plain_success(epa, load_success(epa, at("pipeline/cache/success_rate.rds")))
+
 # 2. Staffs ----------------------------------------------------------------------------
 # Teams rewrite their Wikipedia staff pages for next year right after the regular season, so the
 # saved staff is locked from then on.
@@ -113,6 +116,10 @@ if (nrow(unscored)) note("Head coaches with no value (name differs from the head
 
 step("Scoring candidates")
 candidates <- score_candidates(pairs, closeness)
+# The composite as it was before the expectation fix, for comparison
+before_fix <- score_pairs(net, closeness, codes, hc, build_role_values(suppressMessages(build_teams_epa_oe(epa, war, scheme, before_fix = TRUE))),
+                          build_position_values(build_position_group_oe(war, before_fix = TRUE)), season) %>% score_candidates(closeness)
+candidates <- candidates %>% left_join(before_fix %>% select(from_coach_id, CompositeBeforeFix = CompositeValue), by = "from_coach_id")
 filtered <- filter_candidates(candidates, season)
 
 step("Forecasting next season (rebuilds every past season; about 40 seconds)")

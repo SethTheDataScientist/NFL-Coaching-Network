@@ -1,20 +1,25 @@
 test,measure,n,correlation,low,high
-Next season's score: All coaches,composite,3725,0.045,0.007,0.081
-Next season's score: All coaches,forecast,3725,0.135,0.093,0.179
-Next season's score: Head coaches and coordinators,composite,854,0.198,0.128,0.262
-Next season's score: Head coaches and coordinators,forecast,854,0.262,0.187,0.327
-Next season's unit performance: head coaches and coordinators,composite,943,0.257,0.197,0.313
-Next season's unit performance: head coaches and coordinators,record,943,0.223,0.154,0.286
-Next season's unit performance: head coaches and coordinators,forecast,943,0.447,0.388,0.503
-New coordinators: first-season score,composite,304,0.166,0.044,0.286
-New coordinators: first-season score,best,304,0.164,0.04,0.285
-New coordinators: first-season score,network,304,0.068,-0.051,0.186
-New coordinators: first-season score,record,304,0.161,0.043,0.28
-"New head coaches, first 3 seasons: win rate",composite,81,0.248,0.055,0.429
-"New head coaches, first 3 seasons: win rate",best,81,0.253,0.069,0.421
-"New head coaches, first 3 seasons: win rate",network,81,0.022,-0.158,0.244
-"New head coaches, first 3 seasons: win rate",record,81,0.285,0.068,0.486
-"New head coaches, first 3 seasons: point margin vs team before",composite,81,0.176,-0.013,0.358
-"New head coaches, first 3 seasons: point margin vs team before",best,81,0.177,-0.028,0.367
-"New head coaches, first 3 seasons: point margin vs team before",network,81,-0,-0.18,0.235
-"New head coaches, first 3 seasons: point margin vs team before",record,81,0.232,0.027,0.419
+Next season's score: All coaches,composite,3725,0.065,0.027,0.1
+Next season's score: All coaches,forecast,3725,0.176,0.133,0.219
+Next season's score: Head coaches and coordinators,composite,854,0.217,0.15,0.283
+Next season's score: Head coaches and coordinators,forecast,854,0.325,0.257,0.385
+Next season's unit performance: head coaches and coordinators,composite,943,0.254,0.195,0.312
+Next season's unit performance: head coaches and coordinators,record,943,0.225,0.156,0.289
+Next season's unit performance: head coaches and coordinators,forecast,943,0.461,0.403,0.516
+New coordinators: first-season score,composite,304,0.155,0.039,0.277
+New coordinators: first-season score,coordinator_score,304,0.159,0.037,0.281
+New coordinators: first-season score,best,304,0.14,0.022,0.259
+New coordinators: first-season score,network,304,0.074,-0.044,0.19
+New coordinators: first-season score,record,304,0.16,0.047,0.281
+New coordinators: points vs expected,composite,304,0.05,-0.063,0.151
+New coordinators: points vs expected,coordinator_score,304,0.102,-0.013,0.204
+New coordinators: points vs expected,network,304,-0.049,-0.161,0.053
+New coordinators: points vs expected,record,304,0.094,-0.008,0.194
+"New head coaches, first 3 seasons: win rate",composite,81,0.247,0.051,0.43
+"New head coaches, first 3 seasons: win rate",best,81,0.243,0.044,0.416
+"New head coaches, first 3 seasons: win rate",network,81,0.03,-0.145,0.244
+"New head coaches, first 3 seasons: win rate",record,81,0.303,0.092,0.504
+"New head coaches, first 3 seasons: point margin vs team before",composite,81,0.16,-0.035,0.349
+"New head coaches, first 3 seasons: point margin vs team before",best,81,0.155,-0.057,0.353
+"New head coaches, first 3 seasons: point margin vs team before",network,81,-0.003,-0.183,0.228
+"New head coaches, first 3 seasons: point margin vs team before",record,81,0.238,0.042,0.426

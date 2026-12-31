@@ -1,5 +1,5 @@
 # Regression test: the pipeline, run on the January 2026 inputs, should reproduce the outputs
-# committed then. Uses the committed versions from git, so it still works after an update.
+# committed then (with the original expectations, `before_fix = TRUE`). Uses the committed versions from git, so it still works after an update.
 #   Rscript pipeline/tests/check_against_2025.R
 suppressPackageStartupMessages({library(tidyverse); library(readxl); library(igraph)})
 options(readr.show_col_types = FALSE)
@@ -15,10 +15,10 @@ report <- function(what, a, b) cat(sprintf("%-46s n=%-6d cor=%.5f  max diff=%.4g
                                            cor(a, b, use = "complete.obs"), max(abs(a - b), na.rm = TRUE)))
 
 epa <- readRDS(old(paste0(data_dir, "EPA_data.rds"))); war <- readRDS(old(paste0(data_dir, "IndivWARData.rds")))
-teams <- build_teams_epa_oe(epa, war, readRDS(old(paste0(data_dir, "scheme_df.rds"))))
+teams <- build_teams_epa_oe(epa, war, readRDS(old(paste0(data_dir, "scheme_df.rds"))), before_fix = TRUE)
 t0 <- readRDS(old(paste0(data_dir, "teams_epa_oe.rds"))) %>% ungroup() %>% inner_join(teams, by = c("season", "posteam"), suffix = c("", ".new"))
 for (m in setdiff(names(teams), c("season", "posteam"))) report(paste("team", m), t0[[m]], t0[[paste0(m, ".new")]])
-pos <- build_position_group_oe(war)
+pos <- build_position_group_oe(war, before_fix = TRUE)
 p0 <- readRDS(old(paste0(data_dir, "position_group_oe.rds"))) %>% ungroup() %>% inner_join(pos, by = c("season", "team_name", "pos_group"), suffix = c("", ".new"))
 for (m in c("WAR", "WAR_oe", "Ratio", "TeamValue")) report(paste("position", m), p0[[m]], p0[[paste0(m, ".new")]])
 

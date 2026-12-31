@@ -6,6 +6,8 @@
 #  Range      = Bayesian, and set by the team they would join. Nothing known about a coach beforehand
 #               (record, previous job, experience, ties) has improved it, so it is the same for every
 #               candidate at an opening. backtest_hiring.R rechecks this.
+#  Success    = chance an OC or DC lasts (or becomes a head coach) and beats expectations over three years.
+#               It depends on the head coach they would work for, not on anything known about the candidate.
 
 HIRES_FROM <- 2002; OUT_YEARS <- 6          # coaches stay in the pool this long after leaving the NFL
 HIRE_DECAY <- 0.93                          # weight of a hiring cycle relative to the one after it
@@ -83,7 +85,7 @@ hiring_data <- function(staff, codes, games, season) {
   ties <- staffs %>% filter(Name %in% bosses$boss | Name %in% jobs$Name[jobs$year == season & jobs$group %in% c("OC", "DC")]) %>%
     rename(boss = Name) %>% inner_join(staffs, by = c("tie_year", "Code"), relationship = "many-to-many") %>%
     filter(boss != Name) %>% select(boss, Name, tie_year)
-  list(jobs = jobs, history = history, hires = hires, bosses = bosses, ties = ties, season = season)
+  list(jobs = jobs, history = history, hires = hires, bosses = bosses, ties = ties, season = season, ratings = team_ratings(games))
 }
 
 # Logistic regression with ridge penalty (columns on a common scale)
@@ -184,13 +186,81 @@ range_history <- function(h, openings) h$hires %>% rename(role = job) %>%
   inner_join(openings %>% select(year, Code, role, situation, performance), by = c("year", "Code", "role")) %>%
   filter(!is.na(performance)) %>% mutate(across(c(results, last_result), ~ coalesce(.x, 0)), from = coalesce(from, "No NFL history"))
 
+# Three-year success for coordinators ------------------------------------------------------
+# Opponent-adjusted offense, defense and overall strength each season: points scored and allowed (`points`)
+# and what betting lines expected, mostly late in the season (`market`)
+team_ratings <- function(games) {
+  rate <- function(d, home, away, w) {
+    teams <- sort(unique(c(d$home_team, d$away_team))); n <- length(teams); w <- c(w, w)
+    rows <- function(o, p, field) { m <- matrix(0, length(o), 2 * n + 2); i <- seq_along(o); m[, 1] <- 1; m[, 2] <- field
+      m[cbind(i, 2 + match(o, teams))] <- 1; m[cbind(i, 2 + n + match(p, teams))] <- -1; m }
+    X <- rbind(rows(d$home_team, d$away_team, .5), rows(d$away_team, d$home_team, -.5))
+    b <- solve(crossprod(X * sqrt(w)) + diag(c(0, 0, rep(.5, 2 * n)) + 1e-8), crossprod(X * w, c(home, away)))
+    tibble(Code = teams, Offense = b[2 + 1:n], Defense = b[2 + n + 1:n]) %>% mutate(Both = Offense + Defense) %>%
+      pivot_longer(-Code, names_to = "side") }
+  games %>% filter(game_type == "REG", !is.na(result), !is.na(spread_line), !is.na(total_line)) %>%
+    mutate(across(c(home_team, away_team), ~ recode(.x, OAK = "LV", SD = "LAC", STL = "LA"))) %>% group_by(year = season) %>%
+    group_modify(~ full_join(rate(.x, .x$home_score, .x$away_score, rep(1, nrow(.x))) %>% rename(points = value),
+                             rate(.x, (.x$total_line + .x$spread_line) / 2, (.x$total_line - .x$spread_line) / 2, .8^(max(.x$week) - .x$week)) %>%
+                               rename(market = value), by = c("Code", "side"))) %>%
+    group_by(year, side) %>% mutate(across(c(points, market), ~ as.numeric(scale(.x)))) %>% ungroup()
+}
+
+# Result in the `k`th season after an opening, compared with what the team's previous season predicted
+above_expected <- function(h, k) {
+  h$ratings %>% transmute(year = year + 1, Code, side, points_before = points, market_before = market) %>%
+    inner_join(h$ratings %>% transmute(year = year - k + 1, Code, side, points), by = c("year", "Code", "side")) %>%
+    group_by(side) %>% mutate(over = residuals(lm(points ~ points_before + market_before))) %>% ungroup() %>% select(year, Code, side, over)
+}
+
+# Each head coach before a season: their teams' results against expectations (pulled toward average),
+# seasons as a head coach, and whether they came up on the same side of the ball as the job
+BOSS_SHRINK <- 2; SUCCESS_YEARS <- 3
+boss_features <- function(h, d) {
+  led <- h$jobs %>% filter(group == "Head coach") %>% select(boss = Name, led_year = year, Code) %>%
+    left_join(above_expected(h, 1) %>% filter(side == "Both") %>% select(led_year = year, Code, over), by = c("led_year", "Code")) %>% select(-Code)
+  before <- h$jobs %>% filter(group != "Head coach") %>% select(boss = Name, job_year = year, job_side = side)
+  key <- d %>% distinct(year, boss)
+  record <- key %>% inner_join(led, by = "boss", relationship = "many-to-many") %>% filter(led_year < year) %>%
+    mutate(w = DECAY^(year - 1 - led_year) * !is.na(over)) %>% group_by(year, boss) %>%
+    summarise(boss_record = sum(w * coalesce(over, 0)) / (sum(w) + BOSS_SHRINK), boss_seasons = n(), .groups = "drop")
+  sides <- key %>% inner_join(before, by = "boss", relationship = "many-to-many") %>% filter(job_year < year) %>%
+    group_by(year, boss) %>% summarise(Offense = mean(job_side == "Offense", na.rm = TRUE), Defense = mean(job_side == "Defense", na.rm = TRUE), .groups = "drop")
+  d %>% left_join(record, by = c("year", "boss")) %>% left_join(sides, by = c("year", "boss")) %>%
+    mutate(across(c(boss_record, boss_seasons), ~ coalesce(.x, 0)), boss_same_side = as.numeric(coalesce(if_else(side == "Offense", Offense, Defense), 0) > .5)) %>%
+    select(-Offense, -Defense)
+}
+# `d`: year, Code (NA when the team is unknown), role, boss
+success_features <- function(h, d) {
+  d %>% mutate(side = if_else(role == "Offensive Coordinator", "Offense", "Defense")) %>%
+    left_join(h$ratings %>% transmute(year = year + 1, Code, side, points, market), by = c("year", "Code", "side")) %>%
+    mutate(across(c(points, market), ~ coalesce(.x, 0))) %>% boss_features(h, .)
+}
+success_matrix <- function(d, boss = TRUE) cbind(oc = d$role == "Offensive Coordinator", points = d$points, market = d$market,
+  if (boss) cbind(record = d$boss_record, seasons = log1p(d$boss_seasons), same_side = d$boss_same_side)) * 1
+
+success_history <- function(h) {
+  d <- h$hires %>% filter(job != "Head Coach", !is.na(from), year <= h$season - SUCCESS_YEARS + 1) %>% select(year, Name, Code, role = job) %>%
+    inner_join(h$bosses, by = c("year", "Code")) %>% success_features(h, .)
+  held <- h$jobs %>% filter(group %in% c("OC", "DC")) %>% select(year, Code, Name, side)
+  promoted <- h$jobs %>% filter(group == "Head coach", !interim) %>% select(Name, hc_year = year)
+  years <- map_dfr(seq_len(SUCCESS_YEARS), ~ held %>% mutate(year = year - .x + 1, k = .x) %>% inner_join(above_expected(h, .x), by = c("year", "Code", "side"))) %>%
+    group_by(year, Code, Name, side) %>% summarise(over = mean(over), lasted = any(k == SUCCESS_YEARS), .groups = "drop")
+  moved_up <- d %>% select(year, Name) %>% inner_join(promoted, by = "Name", relationship = "many-to-many") %>%
+    filter(hc_year > year, hc_year < year + SUCCESS_YEARS) %>% distinct(year, Name) %>% mutate(moved_up = TRUE)
+  d %>% inner_join(years, by = c("year", "Code", "Name", "side")) %>% left_join(moved_up, by = c("year", "Name")) %>%
+    mutate(moved_up = coalesce(moved_up, FALSE), success = as.numeric((lasted | moved_up) & over > 0))
+}
+fit_success <- function(d, boss = TRUE) fit_logit(success_matrix(d, boss), d$success, rep(1, nrow(d)), penalty = 10)
+predict_success <- function(m, d, boss = TRUE) predict_logit(m, success_matrix(d, boss))
+
 # Tables --------------------------------------------------------------------------------------
 TOP_LISTED <- 60; FITS_LISTED <- 12; HOPEFUL_HEAD_COACHES <- 15
 
 run_hiring <- function(h, openings) {
   rows <- set_names(map(names(NEW_JOBS), ~ hiring_rows(h, .x)), names(NEW_JOBS))
   list(any = map(rows, ~ fit_hiring(.x, "any", h$season + 1)), team = map(rows[-1], ~ fit_hiring(.x, "team", h$season + 1)),
-       range = fit_range(range_history(h, openings)), openings = openings)
+       range = fit_range(range_history(h, openings)), success = fit_success(success_history(h)), openings = openings)
 }
 
 hiring_tables <- function(h, m) {
@@ -216,15 +286,21 @@ hiring_tables <- function(h, m) {
     left_join(next_year %>% select(Code, role, situation), by = c("Code", "role"))
   # A new head coach's team is unknown, so no range for those
   ranges <- predict_range(m$range, mutate(fits, situation = coalesce(situation, 0))); ranges[is.na(fits$situation), ] <- NA
+  success <- function(d) r3(predict_success(m$success, success_features(h, d)))
+  fits$success <- success(fits %>% select(year, Code, role, boss))
   coordinator_fits <- fits %>% transmute(team = Code, head_coach = boss, if_hired_as_head_coach = new_boss, job = role, rank, Name, last_team = old_code,
-      last_season = last, last_job = group, seasons_together = tie, on_staff_now = here, share_of_likelihood = r3(share)) %>%
+      last_season = last, last_job = group, seasons_together = tie, on_staff_now = here, share_of_likelihood = r3(share), three_year_success = success) %>%
     bind_cols(ranges %>% transmute(likely_finish = likely, best_of_half = best50, worst_of_half = worst50)) %>%
     arrange(if_hired_as_head_coach, team, head_coach, job, rank)
 
-  open <- bind_cols(next_year, predict_range(m$range, next_year))
+  open <- bind_cols(next_year, predict_range(m$range, next_year)) %>%
+    left_join(h$bosses %>% filter(year == h$season) %>% select(Code, boss), by = "Code")
+  coordinator <- open$role != "Head Coach" & !is.na(open$boss)
+  open$success <- NA_real_; open$success[coordinator] <- success(open[coordinator, c("year", "Code", "role", "boss")])
   list(new_job_candidates = candidates, coordinator_fits = coordinator_fits,
        new_job_openings = open %>% group_by(role) %>% mutate(rank = min_rank(-middle)) %>% ungroup() %>%
          arrange(match(role, names(NEW_JOBS)), rank) %>%
          transmute(job = role, rank, team = Code, likely_finish = likely, best_of_half = best50, worst_of_half = worst50, best_80 = best80,
-                   worst_80 = worst80, chance_top10 = r3(top10), chance_bottom10 = r3(bottom10)))
+                   worst_80 = worst80, chance_top10 = r3(top10), chance_bottom10 = r3(bottom10),
+                   three_year_success = success, if_head_coach_stays = if_else(role != "Head Coach", boss, NA)))
 }

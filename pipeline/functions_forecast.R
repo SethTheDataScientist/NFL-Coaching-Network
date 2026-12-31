@@ -133,11 +133,12 @@ PERF_RIDGE <- 100; PERF_FIRST_TEST <- 2016
 SHORTLIST_TOP <- 10            # shortlist: this many by forecast at each job...
 SHORTLIST_RECORD <- 2 / 3      # ...who are also in the top third on record vs expected
 
+# Expects EPA data with the plain success rates swapped in (use_plain_success)
 unit_success <- function(epa) {
   epa %>% ungroup() %>% filter(Type == "Include all plays") %>%
     group_by(year = season, Code = posteam) %>%
-    summarise(so = mean(FinSuccessRate.x), sd = -mean(FinSuccessRate.y),
-              pso = mean(FinPassSuccessRate.x), psd = -mean(FinPassSuccessRate.y), .groups = "drop") %>%
+    summarise(so = mean(FinSuccessRate.x, na.rm = TRUE), sd = -mean(FinSuccessRate.y, na.rm = TRUE),
+              pso = mean(FinPassSuccessRate.x, na.rm = TRUE), psd = -mean(FinPassSuccessRate.y, na.rm = TRUE), .groups = "drop") %>%
     group_by(year) %>% mutate(across(so:psd, ~ as.numeric(scale(.x)))) %>% ungroup()
 }
 

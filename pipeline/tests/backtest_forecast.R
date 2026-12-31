@@ -1,10 +1,11 @@
 # How well do the scores predict what happened next? Run from the project folder. Takes one to two minutes.
 # Writes "Coaching Outputs/forecast_accuracy.csv" and "head_coach_hires_backtest.csv".
 suppressPackageStartupMessages({library(tidyverse); library(readxl)})
-for (f in c("values", "network", "forecast")) source(paste0("pipeline/functions_", f, ".R"))
+for (f in c("values", "network", "forecast", "hiring")) source(paste0("pipeline/functions_", f, ".R"))
 main <- readLines("update_network.R")               # same file paths as the update
 eval(parse(text = main[seq(grep("^SHINY", main), grep("^TEAM_CODES", main))]))
 epa <- readRDS(EPA_FILE); war <- readRDS(WAR_FILE); cwoe <- readRDS(HC_FILE); season <- max(cwoe$season)
+epa <- use_plain_success(epa, load_success(epa, "pipeline/cache/success_rate.rds", refresh = FALSE))
 schedule <- readRDS("pipeline/cache/schedule.rds") %>% filter(season >= 2011); scheme <- readRDS("R analysis Files/Data needed/scheme_df.rds")
 closeness <- read_excel("R analysis Files/Data needed/closeness_mapping_manual.xlsx")
 codes <- read_xlsx(TEAM_CODES) %>% distinct(`Full Name`, Code)
@@ -21,7 +22,7 @@ composite <- map_dfr(FIRST_CUTOFF:(season - 1), function(cutoff) {
               build_role_values(suppressMessages(build_teams_epa_oe(upto(epa), upto(war), upto(scheme)))),
               build_position_values(build_position_group_oe(upto(war))), cutoff) %>%
     score_candidates(closeness) %>%
-    transmute(id = from_coach_id, year = cutoff + 1, composite = CompositeValue, best = MaxValue.x, network = MeanValue.y) })
+    transmute(id = from_coach_id, year = cutoff + 1, composite = CompositeValue, coordinator_score = CoordinatorScore, best = MaxValue.x, network = MeanValue.y) })
 
 # Correlation with a 95% range; whole team-seasons are resampled because staffs share results
 corr <- function(d, x, y, w = rep(1, nrow(d)), cluster = seq_len(nrow(d)), n = 1000) {
@@ -36,8 +37,15 @@ groups <- list("All coaches" = rep(TRUE, nrow(h)), "Head coaches and coordinator
 score_test <- imap_dfr(groups, ~ map_dfr(c("composite", "forecast"), function(m) corr(h[.x, ], m, "z", unit_weight(h)[.x], h$team_year[.x])) %>%
                          mutate(test = paste("Next season's score:", .y), .before = 1))
 new_co <- f$pairs %>% filter(new_lead_job, level == 2) %>% left_join(composite, by = c("id", "year"))
-co_test <- map_dfr(c("composite", "best", "network", "record"), ~ corr(new_co, .x, "z", cluster = paste(new_co$Code, new_co$year))) %>%
+co_test <- map_dfr(c("composite", "coordinator_score", "best", "network", "record"), ~ corr(new_co, .x, "z", cluster = paste(new_co$Code, new_co$year))) %>%
   mutate(test = "New coordinators: first-season score", .before = 1)
+# The same against points scored or allowed (opponent-adjusted), beyond what the team's previous season predicted
+points <- above_expected(list(ratings = team_ratings(readRDS("pipeline/cache/schedule.rds"))), 1)
+new_co <- new_co %>% left_join(points, by = c("year", "Code", "side")) %>% group_by(year) %>%
+  mutate(across(c(composite, coordinator_score, network, record), ~ as.numeric(scale(.x)), .names = "{.col}_z")) %>% ungroup()
+points_test <- map_dfr(c("composite", "coordinator_score", "network", "record"),
+                       ~ corr(new_co, paste0(.x, "_z"), "over", cluster = paste(new_co$Code, new_co$year)) %>% mutate(measure = .x)) %>%
+  mutate(test = "New coordinators: points vs expected", .before = 1)
 
 # Head coach hires: first three seasons, compared with the record of the team they took over
 g <- schedule %>% filter(game_type == "REG", !is.na(result))
@@ -67,7 +75,7 @@ perf_test <- map_dfr(c("composite", "record", "forecast"), ~ corr(p, .x, "perfor
 p <- p %>% group_by(year, role) %>% mutate(same_size = rank <= sum(shortlist)) %>% ungroup()
 cat("Above-average share: shortlist", round(mean(p$performance[p$shortlist] > 0), 3), "| same number from the forecast alone",
     round(mean(p$performance[p$same_size] > 0), 3), "| names", sum(p$shortlist), "\n")
-accuracy <- bind_rows(score_test, perf_test, co_test, hc_test) %>% mutate(across(where(is.numeric), ~ round(.x, 3)))
+accuracy <- bind_rows(score_test, perf_test, co_test, points_test, hc_test) %>% mutate(across(where(is.numeric), ~ round(.x, 3)))
 print(as.data.frame(accuracy))
 cat(nrow(hires), "hires,", nrow(tested), "with an NFL job the season before\n")
 for (m in c("composite", "record")) print(tested %>% mutate(third = ntile(.data[[m]], 3)) %>% group_by(third) %>%
