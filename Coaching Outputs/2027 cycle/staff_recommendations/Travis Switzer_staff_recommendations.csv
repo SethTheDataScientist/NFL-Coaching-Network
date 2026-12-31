@@ -1,24 +1,24 @@
 position_key,coach_id,candidate_name,current_role,current_side,target_position,target_side,degree,years_together,coach_value,connection_score
-Defensive Coordinator_Defense,1175,Chris Hewitt,Specialist Coordinator,Defense,Defensive Coordinator,Defense,1,3,0.6692759295499022,1.3385518590998045
-Defensive Coordinator_Defense,1158,Zach Orr,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,4,0.4315275517321553,1.0788188793303881
-Defensive Coordinator_Defense,1161,Dennis Johnson,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,2,0.46617065798651475,0.6992559869797721
-Defensive Coordinator_Defense,1178,Anthony Weaver,Defensive Coordinator,Defense,Defensive Coordinator,Defense,1,2,0.4383561643835616,0.6575342465753424
-Defensive Coordinator_Defense,1495,Ephraim Banda,Specialist Coordinator,Defense,Defensive Coordinator,Defense,1,1,0.6418786692759295,0.6418786692759295
-Offensive Coordinator_Offense,1182,Keith Williams,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.8439897698209718,1.2659846547314577
-Offensive Coordinator_Offense,1164,Greg Lewis,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.7926063706114858,1.1889095559172287
-Offensive Coordinator_Offense,1080,Danny Breyer,Specialist Coordinator,Offense,Offensive Coordinator,Offense,1,2,0.7436399217221135,1.11545988258317
-Offensive Coordinator_Offense,343,George Warhop,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.6898395721925134,1.03475935828877
-Offensive Coordinator_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,1,0.9618693327133225,0.9618693327133225
-Position Coach - Defense_Defense,1161,Dennis Johnson,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,2,0.46617065798651475,0.6992559869797721
-Position Coach - Defense_Defense,1166,Matt Robinson,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,2,0.4106021855382469,0.6159032783073703
-Position Coach - Defense_Defense,1172,Tyler Santucci,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,1,0.5145315043013253,0.5145315043013253
-Position Coach - Defense_Defense,1714,Mike Smith (OLB coach),Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.9621018367821437,0.48105091839107184
-Position Coach - Defense_Defense,1489,Adam Morris,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.9418739827946989,0.47093699139734946
-Position Coach - Offense_Offense,343,George Warhop,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,2,0.6898395721925134,1.03475935828877
-Position Coach - Offense_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,1,0.9618693327133225,0.9618693327133225
-Position Coach - Offense_Offense,1236,Bobby Johnson,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,1,0.6898395721925134,0.6898395721925134
+Defensive Coordinator_Defense,1175,Chris Hewitt,Specialist Coordinator,Defense,Defensive Coordinator,Defense,1,3,0.6594911937377691,1.3189823874755382
+Defensive Coordinator_Defense,1158,Zach Orr,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,4,0.4318921431892143,1.0797303579730357
+Defensive Coordinator_Defense,1178,Anthony Weaver,Defensive Coordinator,Defense,Defensive Coordinator,Defense,1,2,0.5362035225048924,0.8043052837573387
+Defensive Coordinator_Defense,1495,Ephraim Banda,Specialist Coordinator,Defense,Defensive Coordinator,Defense,1,1,0.6692759295499022,0.6692759295499022
+Defensive Coordinator_Defense,1161,Dennis Johnson,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,2,0.44583914458391444,0.6687587168758716
+Offensive Coordinator_Offense,1182,Keith Williams,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.8730822873082287,1.309623430962343
+Offensive Coordinator_Offense,1164,Greg Lewis,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.8356578335657834,1.253486750348675
+Offensive Coordinator_Offense,343,George Warhop,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.7396559739655973,1.109483960948396
+Offensive Coordinator_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,1,0.9693165969316597,0.9693165969316597
+Offensive Coordinator_Offense,1080,Danny Breyer,Specialist Coordinator,Offense,Offensive Coordinator,Offense,1,2,0.6340508806262231,0.9510763209393346
+Position Coach - Defense_Defense,1161,Dennis Johnson,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,2,0.44583914458391444,0.6687587168758716
+Position Coach - Defense_Defense,1166,Matt Robinson,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,2,0.4107391910739191,0.6161087866108786
+Position Coach - Defense_Defense,1172,Tyler Santucci,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,1,0.5378893537889354,0.5378893537889354
+Position Coach - Defense_Defense,1714,Mike Smith (OLB coach),Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.9688516968851697,0.48442584844258485
+Position Coach - Defense_Defense,1489,Adam Morris,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.9432821943282195,0.47164109716410973
+Position Coach - Offense_Offense,343,George Warhop,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,2,0.7396559739655973,1.109483960948396
+Position Coach - Offense_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,1,0.9693165969316597,0.9693165969316597
+Position Coach - Offense_Offense,1236,Bobby Johnson,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,1,0.7396559739655973,0.7396559739655973
 Position Coach - Offense_Offense,1160,Daniel Stern,Specialist Coach,Offense,Position Coach - Offense,Offense,1,3,NA,0.6
-Position Coach - Offense_Offense,1494,Christian Jones,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,1,0.531271797256452,0.531271797256452
+Position Coach - Offense_Offense,1494,Christian Jones,Position Coach - Offense,Offense,Position Coach - Offense,Offense,1,1,0.5595072059507206,0.5595072059507206
 Specialist Coach_Defense,1157,Brendan Clark,Specialist Coach,Defense,Specialist Coach,Defense,1,2,NA,0.44999999999999996
 Specialist Coach_Defense,9,Dom Capers,Specialist Coach,Defense,Specialist Coach,Defense,1,1,NA,0.3
 Specialist Coach_Defense,583,Chuck Pagano,Specialist Coach,Defense,Specialist Coach,Defense,1,1,NA,0.3
@@ -29,16 +29,16 @@ Specialist Coach_Offense,1156,Adam Schrack,Specialist Coach,Offense,Specialist C
 Specialist Coach_Offense,1165,Ian Kolste,Specialist Coach,Offense,Specialist Coach,Offense,1,2,NA,0.44999999999999996
 Specialist Coach_Offense,684,Greg Roman,Specialist Coach,Offense,Specialist Coach,Offense,1,1,NA,0.3
 Specialist Coach_Offense,2397,Sanders Davis,Specialist Coach,Offense,Specialist Coach,Offense,1,1,NA,0.3
-Specialist Coordinator_Defense,1158,Zach Orr,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,4,0.4315275517321553,1.0788188793303881
-Specialist Coordinator_Defense,1161,Dennis Johnson,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,2,0.46617065798651475,0.6992559869797721
-Specialist Coordinator_Defense,1495,Ephraim Banda,Specialist Coordinator,Defense,Specialist Coordinator,Defense,1,1,0.6418786692759295,0.6418786692759295
-Specialist Coordinator_Defense,1166,Matt Robinson,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,2,0.4106021855382469,0.6159032783073703
-Specialist Coordinator_Defense,1162,Donald D'Alesio,Specialist Coordinator,Defense,Specialist Coordinator,Defense,1,1,0.5166340508806262,0.5166340508806262
-Specialist Coordinator_Offense,1164,Greg Lewis,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,2,0.7926063706114858,1.1889095559172287
-Specialist Coordinator_Offense,1080,Danny Breyer,Specialist Coordinator,Offense,Specialist Coordinator,Offense,1,2,0.7436399217221135,1.11545988258317
-Specialist Coordinator_Offense,343,George Warhop,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,2,0.6898395721925134,1.03475935828877
-Specialist Coordinator_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,1,0.9618693327133225,0.9618693327133225
-Specialist Coordinator_Offense,1236,Bobby Johnson,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,1,0.6898395721925134,0.6898395721925134
+Specialist Coordinator_Defense,1158,Zach Orr,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,4,0.4318921431892143,1.0797303579730357
+Specialist Coordinator_Defense,1495,Ephraim Banda,Specialist Coordinator,Defense,Specialist Coordinator,Defense,1,1,0.6692759295499022,0.6692759295499022
+Specialist Coordinator_Defense,1161,Dennis Johnson,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,2,0.44583914458391444,0.6687587168758716
+Specialist Coordinator_Defense,1166,Matt Robinson,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,2,0.4107391910739191,0.6161087866108786
+Specialist Coordinator_Defense,1172,Tyler Santucci,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,1,0.5378893537889354,0.5378893537889354
+Specialist Coordinator_Offense,1164,Greg Lewis,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,2,0.8356578335657834,1.253486750348675
+Specialist Coordinator_Offense,343,George Warhop,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,2,0.7396559739655973,1.109483960948396
+Specialist Coordinator_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,1,0.9693165969316597,0.9693165969316597
+Specialist Coordinator_Offense,1080,Danny Breyer,Specialist Coordinator,Offense,Specialist Coordinator,Offense,1,2,0.6340508806262231,0.9510763209393346
+Specialist Coordinator_Offense,1236,Bobby Johnson,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,1,0.7396559739655973,0.7396559739655973
 Specialist Coordinator_Special Teams,1174,Chris Horton,Specialist Coordinator,Special Teams,Specialist Coordinator,Special Teams,1,4,NA,0.75
 Specialist Coordinator_Special Teams,1991,Byron Storer,Specialist Coordinator,Special Teams,Specialist Coordinator,Special Teams,1,1,NA,0.3
 Specialist Coordinator_Special Teams,569,Joe DeCamillis,Specialist Coordinator,Special Teams,Specialist Coordinator,Special Teams,2,0,NA,0.15

@@ -34,26 +34,25 @@ split_coordinators <- function(role, sub) {
             TRUE ~ role)
 }
 
+# Value of each coach-season: head coach, coordinator, pass/run specialist, else position group
+# (df needs year, Code, coach, role, sub, pos, side)
+lookup_values <- function(df, hc_values, role_values, position_values) {
+  df %>%
+    transmute(year, Code, coach, role, sub, pos, sob = side) %>%
+    left_join(hc_values %>% transmute(year = season, Code = posteam, coach, role = "Head Coach", v1 = value),
+              by = c("year", "Code", "coach", "role")) %>%
+    left_join(role_values$coordinator %>% rename(year = season, Code = posteam, v2 = value),
+              by = c("year", "Code", "role")) %>%
+    left_join(role_values$specialist %>% rename(year = season, Code = posteam, sob = side, v3 = value),
+              by = c("year", "Code", "role", "sob", "sub")) %>%
+    left_join(position_values %>% rename(year = season, Code = posteam, pos = pos_group, v4 = value),
+              by = c("year", "Code", "pos")) %>%
+    with(coalesce(v1, v2, v3, v4))
+}
+
 # Every pair of coaches on a staff, with both coaches' values that season --------------
 score_pairs <- function(net, closeness_map, team_codes, hc_values, role_values, position_values,
                         season, decay = 0.05, first_season = 2011) {
-  value_of <- function(df, side) {
-    df %>%
-      transmute(year, Code, coach = .data[[paste0("coach.", side)]],
-                role = .data[[if (side == "x") "from_role.x" else "to_role.x"]],
-                sub  = .data[[if (side == "x") "from_role_subcategory" else "to_role_subcategory"]],
-                pos  = .data[[if (side == "x") "from_position_group" else "to_position_group"]],
-                sob  = .data[[if (side == "x") "from_side" else "to_side"]]) %>%
-      left_join(hc_values %>% transmute(year = season, Code = posteam, coach, role = "Head Coach", v1 = value),
-                by = c("year", "Code", "coach", "role")) %>%
-      left_join(role_values$coordinator %>% rename(year = season, Code = posteam, v2 = value),
-                by = c("year", "Code", "role")) %>%
-      left_join(role_values$specialist %>% rename(year = season, Code = posteam, sob = side, v3 = value),
-                by = c("year", "Code", "role", "sob", "sub")) %>%
-      left_join(position_values %>% rename(year = season, Code = posteam, pos = pos_group, v4 = value),
-                by = c("year", "Code", "pos")) %>%
-      with(coalesce(v1, v2, v3, v4))
-  }
   out <- net$costaff %>%
     filter(year >= first_season) %>%
     mutate(from_role = split_coordinators(from_role, from_role_subcategory),
@@ -66,8 +65,12 @@ score_pairs <- function(net, closeness_map, team_codes, hc_values, role_values, 
     left_join(net$nodes %>% rename(coach.x = coach), by = c("from_coach_id" = "coach_id")) %>%
     left_join(net$nodes %>% rename(coach.y = coach), by = c("to_coach_id" = "coach_id")) %>%
     left_join(team_codes, by = c("team" = "Full Name"))
-  out$Value.x <- value_of(out, "x")
-  out$Value.y <- value_of(out, "y")
+  out$Value.x <- out %>% select(year, Code, coach = coach.x, role = from_role.x, sub = from_role_subcategory,
+                                pos = from_position_group, side = from_side) %>%
+    lookup_values(hc_values, role_values, position_values)
+  out$Value.y <- out %>% select(year, Code, coach = coach.y, role = to_role.x, sub = to_role_subcategory,
+                                pos = to_position_group, side = to_side) %>%
+    lookup_values(hc_values, role_values, position_values)
   out %>% mutate(exp_decay = exp(-decay * (season - year)))
 }
 

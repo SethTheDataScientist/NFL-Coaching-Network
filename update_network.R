@@ -27,6 +27,7 @@ root <- dirname(normalizePath(script_path(), winslash = "/"))
 at <- function(...) file.path(root, ...)
 if (!file.exists(at("pipeline/functions_network.R"))) stop("Can't find the project folder; open the project folder first.")
 source(at("pipeline/functions_values.R")); source(at("pipeline/functions_network.R"))
+source(at("pipeline/functions_forecast.R"))
 
 args <- commandArgs(trailingOnly = TRUE)
 step <- function(...) message(format(Sys.time(), "%H:%M:%S  "), ...)
@@ -92,7 +93,8 @@ if (length(gaps)) note("No staff data for ", paste(gaps, collapse = ", "))
 
 # 3. Values and network ------------------------------------------------------------------
 step("Calculating EPA and WAR over expected")
-teams <- build_teams_epa_oe(epa, war, readRDS(at("R analysis Files/Data needed/scheme_df.rds")))
+scheme <- readRDS(at("R analysis Files/Data needed/scheme_df.rds"))
+teams <- build_teams_epa_oe(epa, war, scheme)
 positions <- build_position_group_oe(war)
 hc <- build_hc_values(cwoe, playoff_values(schedule))
 closeness <- read_excel(at("R analysis Files/Data needed/closeness_mapping_manual.xlsx"))
@@ -110,6 +112,9 @@ if (nrow(unscored)) note("Head coaches with no value (name differs from the head
 step("Scoring candidates")
 candidates <- score_candidates(pairs, closeness)
 filtered <- filter_candidates(candidates, season)
+
+step("Forecasting next season (rebuilds every past season; about 40 seconds)")
+forecasts <- forecast_tables(run_forecast(net, codes, epa, war, cwoe, schedule, scheme, season), season)
 
 step("Building the app tables")
 app <- app_tables(net, closeness)
@@ -136,6 +141,7 @@ write_csv(net$costaff, at("Python Scrapers/costaff_df_v3.csv"), na = "")
 iwalk(app, ~ write_csv(.x, at("Network Vis", paste0(.y, ".csv"))))
 write_csv(candidates, file.path(out, "candidates_all.csv"))
 write_csv(filtered, file.path(out, "candidates_filtered.csv"))
+iwalk(forecasts, ~ write_csv(.x, file.path(out, paste0(.y, ".csv")), na = ""))
 write_csv(rank_staffs(staffs), file.path(out, "staff_rankings.csv"))
 iwalk(staffs, ~ write_csv(.x, file.path(out, "staff_recommendations", paste0(.y, "_staff_recommendations.csv"))))
 

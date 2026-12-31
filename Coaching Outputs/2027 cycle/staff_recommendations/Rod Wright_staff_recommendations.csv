@@ -1,24 +1,24 @@
 position_key,coach_id,candidate_name,current_role,current_side,target_position,target_side,degree,years_together,coach_value,connection_score
-Defensive Coordinator_Defense,529,Cory Undlin,Specialist Coordinator,Defense,Defensive Coordinator,Defense,1,4,0.5225048923679061,1.3062622309197653
-Defensive Coordinator_Defense,757,Matt Burke,Defensive Coordinator,Defense,Defensive Coordinator,Defense,1,4,0.32681017612524466,0.8170254403131116
-Defensive Coordinator_Defense,1331,Frank Okam,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,1,0.6317135549872123,0.6317135549872123
-Defensive Coordinator_Defense,593,Billy Davis,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,1,0.5405719600093002,0.5405719600093002
-Defensive Coordinator_Defense,1862,Brian Flores,Defensive Coordinator,Defense,Defensive Coordinator,Defense,2,0,0.9706457925636007,0.48532289628180036
-Offensive Coordinator_Offense,1418,Ben McDaniels,Specialist Coordinator,Offense,Offensive Coordinator,Offense,1,3,0.42857142857142855,0.8571428571428571
-Offensive Coordinator_Offense,1725,Danny Barrett,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.541501976284585,0.8122529644268774
-Offensive Coordinator_Offense,1737,Bobby Slowik,Offensive Coordinator,Offense,Offensive Coordinator,Offense,1,2,0.4246575342465753,0.636986301369863
-Offensive Coordinator_Offense,1726,Nick Caley,Offensive Coordinator,Offense,Offensive Coordinator,Offense,1,2,0.4070450097847358,0.6105675146771037
-Offensive Coordinator_Offense,2258,Klay Kubiak,Offensive Coordinator,Offense,Offensive Coordinator,Offense,2,0,0.9960861056751468,0.4980430528375734
-Position Coach - Defense_Defense,1331,Frank Okam,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,1,0.6317135549872123,0.6317135549872123
-Position Coach - Defense_Defense,593,Billy Davis,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,1,0.5405719600093002,0.5405719600093002
-Position Coach - Defense_Defense,1876,Daniel Bullocks,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.9132759823296908,0.4566379911648454
-Position Coach - Defense_Defense,1020,Nate Ollie,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.8900255754475703,0.44501278772378516
-Position Coach - Defense_Defense,1301,Renaldo Hill,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.7798186468263194,0.3899093234131597
-Position Coach - Offense_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.9618693327133225,0.48093466635666127
-Position Coach - Offense_Offense,759,Rob Grosso,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.9514066496163683,0.47570332480818417
-Position Coach - Offense_Offense,663,Brian Natkin,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.8777028598000465,0.43885142990002324
-Position Coach - Offense_Offense,763,Steve Heiden,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.8777028598000465,0.43885142990002324
-Position Coach - Offense_Offense,1747,Tim Kelly,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.87258777028598,0.43629388514299
+Defensive Coordinator_Defense,529,Cory Undlin,Specialist Coordinator,Defense,Defensive Coordinator,Defense,1,4,0.5244618395303327,1.3111545988258317
+Defensive Coordinator_Defense,757,Matt Burke,Defensive Coordinator,Defense,Defensive Coordinator,Defense,1,4,0.3463796477495108,0.8659491193737769
+Defensive Coordinator_Defense,1331,Frank Okam,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,1,0.6329614132961413,0.6329614132961413
+Defensive Coordinator_Defense,593,Billy Davis,Position Coach - Defense,Defense,Defensive Coordinator,Defense,1,1,0.5409112040911204,0.5409112040911204
+Defensive Coordinator_Defense,1862,Brian Flores,Defensive Coordinator,Defense,Defensive Coordinator,Defense,2,0,0.9275929549902153,0.46379647749510766
+Offensive Coordinator_Offense,1418,Ben McDaniels,Specialist Coordinator,Offense,Offensive Coordinator,Offense,1,3,0.43052837573385516,0.8610567514677103
+Offensive Coordinator_Offense,1725,Danny Barrett,Position Coach - Offense,Offense,Offensive Coordinator,Offense,1,2,0.5376569037656904,0.8064853556485356
+Offensive Coordinator_Offense,1737,Bobby Slowik,Offensive Coordinator,Offense,Offensive Coordinator,Offense,1,2,0.4090019569471624,0.6135029354207436
+Offensive Coordinator_Offense,1726,Nick Caley,Offensive Coordinator,Offense,Offensive Coordinator,Offense,1,2,0.3913894324853229,0.5870841487279843
+Offensive Coordinator_Offense,2259,Leonard Hankerson,Specialist Coordinator,Offense,Offensive Coordinator,Offense,2,0,0.9726027397260274,0.4863013698630137
+Position Coach - Defense_Defense,1331,Frank Okam,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,1,0.6329614132961413,0.6329614132961413
+Position Coach - Defense_Defense,593,Billy Davis,Position Coach - Defense,Defense,Position Coach - Defense,Defense,1,1,0.5409112040911204,0.5409112040911204
+Position Coach - Defense_Defense,1876,Daniel Bullocks,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.9130636913063691,0.45653184565318455
+Position Coach - Defense_Defense,1301,Renaldo Hill,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.8842398884239888,0.4421199442119944
+Position Coach - Defense_Defense,1020,Nate Ollie,Position Coach - Defense,Defense,Position Coach - Defense,Defense,2,0,0.8410041841004184,0.4205020920502092
+Position Coach - Offense_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.9693165969316597,0.48465829846582986
+Position Coach - Offense_Offense,759,Rob Grosso,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.9518828451882845,0.47594142259414224
+Position Coach - Offense_Offense,663,Brian Natkin,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.9119014411901442,0.4559507205950721
+Position Coach - Offense_Offense,763,Steve Heiden,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.9119014411901442,0.4559507205950721
+Position Coach - Offense_Offense,1394,Luke Steckel,Position Coach - Offense,Offense,Position Coach - Offense,Offense,2,0,0.8828451882845189,0.44142259414225943
 Specialist Coach_Defense,583,Chuck Pagano,Specialist Coach,Defense,Specialist Coach,Defense,2,0,NA,0.15
 Specialist Coach_Defense,629,Ronald Booker,Specialist Coach,Defense,Specialist Coach,Defense,2,0,NA,0.15
 Specialist Coach_Defense,1205,Sean Ryan,Specialist Coach,Defense,Specialist Coach,Defense,2,0,NA,0.15
@@ -30,15 +30,15 @@ Specialist Coach_Offense,7,Carl Smith,Specialist Coach,Offense,Specialist Coach,
 Specialist Coach_Offense,349,Ken Zampese,Specialist Coach,Offense,Specialist Coach,Offense,2,0,NA,0.15
 Specialist Coach_Offense,716,Joe Philbin,Specialist Coach,Offense,Specialist Coach,Offense,2,0,NA,0.15
 Specialist Coordinator_Defense,874,Bill Lazor,Specialist Coach,Defense,Specialist Coordinator,Defense,1,4,NA,0.75
-Specialist Coordinator_Defense,1331,Frank Okam,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,1,0.6317135549872123,0.6317135549872123
-Specialist Coordinator_Defense,593,Billy Davis,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,1,0.5405719600093002,0.5405719600093002
-Specialist Coordinator_Defense,1876,Daniel Bullocks,Position Coach - Defense,Defense,Specialist Coordinator,Defense,2,0,0.9132759823296908,0.4566379911648454
-Specialist Coordinator_Defense,1020,Nate Ollie,Position Coach - Defense,Defense,Specialist Coordinator,Defense,2,0,0.8900255754475703,0.44501278772378516
-Specialist Coordinator_Offense,1725,Danny Barrett,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,2,0.541501976284585,0.8122529644268774
-Specialist Coordinator_Offense,2259,Leonard Hankerson,Specialist Coordinator,Offense,Specialist Coordinator,Offense,2,0,0.9921722113502935,0.49608610567514677
-Specialist Coordinator_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Specialist Coordinator,Offense,2,0,0.9618693327133225,0.48093466635666127
-Specialist Coordinator_Offense,759,Rob Grosso,Position Coach - Offense,Offense,Specialist Coordinator,Offense,2,0,0.9514066496163683,0.47570332480818417
-Specialist Coordinator_Offense,2257,Joe Graves,Specialist Coordinator,Offense,Specialist Coordinator,Offense,2,0,0.949119373776908,0.474559686888454
+Specialist Coordinator_Defense,1331,Frank Okam,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,1,0.6329614132961413,0.6329614132961413
+Specialist Coordinator_Defense,593,Billy Davis,Position Coach - Defense,Defense,Specialist Coordinator,Defense,1,1,0.5409112040911204,0.5409112040911204
+Specialist Coordinator_Defense,1876,Daniel Bullocks,Position Coach - Defense,Defense,Specialist Coordinator,Defense,2,0,0.9130636913063691,0.45653184565318455
+Specialist Coordinator_Defense,1301,Renaldo Hill,Position Coach - Defense,Defense,Specialist Coordinator,Defense,2,0,0.8842398884239888,0.4421199442119944
+Specialist Coordinator_Offense,1725,Danny Barrett,Position Coach - Offense,Offense,Specialist Coordinator,Offense,1,2,0.5376569037656904,0.8064853556485356
+Specialist Coordinator_Offense,2259,Leonard Hankerson,Specialist Coordinator,Offense,Specialist Coordinator,Offense,2,0,0.9726027397260274,0.4863013698630137
+Specialist Coordinator_Offense,1311,Duce Staley,Position Coach - Offense,Offense,Specialist Coordinator,Offense,2,0,0.9693165969316597,0.48465829846582986
+Specialist Coordinator_Offense,759,Rob Grosso,Position Coach - Offense,Offense,Specialist Coordinator,Offense,2,0,0.9518828451882845,0.47594142259414224
+Specialist Coordinator_Offense,663,Brian Natkin,Position Coach - Offense,Offense,Specialist Coordinator,Offense,2,0,0.9119014411901442,0.4559507205950721
 Specialist Coordinator_Special Teams,1731,Frank Ross,Specialist Coordinator,Special Teams,Specialist Coordinator,Special Teams,1,2,NA,0.44999999999999996
 Specialist Coordinator_Special Teams,507,Jeff Rodgers,Specialist Coordinator,Special Teams,Specialist Coordinator,Special Teams,2,0,NA,0.15
 Specialist Coordinator_Special Teams,671,Darrin Simmons,Specialist Coordinator,Special Teams,Specialist Coordinator,Special Teams,2,0,NA,0.15

@@ -6,7 +6,7 @@ Run `update_network.R`. In RStudio, open it and click **Source**. From PowerShel
 & "C:\Program Files\R\R-4.5.2\bin\Rscript.exe" update_network.R
 ```
 
-It takes under a minute. Run the Shiny app updater first, because this reads its EPA, WAR and head coach files.
+It takes about a minute. Run the Shiny app updater first, because this reads its EPA, WAR and head coach files.
 The season is the newest one in the head coach data; pass `--season 2026` to choose another.
 
 ## What it does
@@ -20,6 +20,7 @@ The season is the newest one in the head coach data; pass `--season 2026` to cho
 | Output | Where |
 | --- | --- |
 | Candidates, staff rankings, one staff per candidate | `Coaching Outputs/<next year> cycle/` |
+| Next-season forecast and hiring rating | `coach_forecast.csv` and `forecast_history.csv`, same folder |
 | Streamlit app data | `Network Vis/*.csv` |
 | Nodes, edges, co-staff pairs | `Python Scrapers/*_v3.csv` |
 
@@ -44,6 +45,20 @@ Commit and push `Network Vis/` to update the online app.
 
 After changing the first three, run again. Once the regular season is over these changes need `--rescrape`,
 which reads whatever Wikipedia shows that day; editing the saved `nfl_staff_<season>.csv` directly is safer.
+
+## Forecast and hiring rating
+
+`coach_forecast.csv` sits beside the composite score and does not replace it.
+
+- `next_score_same_job`: predicted score next season (0.5 = league average) if the coach keeps the same job.
+  It uses the team's strength plus the coach's record against past expectations.
+- `hiring_rating`: 0-100 rank on the coach's own record, pulled toward average when there is little of it.
+- `chance_above_average_new_job`: chance of an above-average first season as a new head coach or coordinator.
+- `this_season_forecast` and `this_season_actual`: what was predicted a year ago and what happened.
+  `record_vs_expected` adds these gaps up over a career.
+
+`pipeline/tests/backtest_forecast.R` checks both scores against what really happened and writes
+`Coaching Outputs/forecast_accuracy.csv` and `head_coach_hires_backtest.csv`. Rerun it after the Super Bowl.
 
 ## Known differences from the January 2026 version
 
