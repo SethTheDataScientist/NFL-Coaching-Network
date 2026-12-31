@@ -1,0 +1,277 @@
+cycle,group,coach,previous_team,previous_job,coordinator_rank,chance,new_team,score_year1,score_year2,score_year3,wins1,losses1,ties1,wins2,losses2,ties2,wins3,losses3,ties3,job_year1,job_year2,job_year3
+2013,Hired as head coach,Rob Chudzinski,CAR,Offensive Coordinator,3,,CLE,0.52,,,4,12,0,,,,,,,,,
+2013,Hired as head coach,Bruce Arians,IND,Offensive Coordinator,8,,ARI,0.48,0.92,0.89,10,6,0,11,5,0,13,3,0,,,
+2013,Hired as head coach,Sean Payton,NO,Offensive Coordinator,20,,NO,0.61,0.05,0.02,11,5,0,7,9,0,7,9,0,,,
+2013,Hired as head coach,Mike McCoy,DEN,Offensive Coordinator,23,,LAC,0.73,0.02,0.55,9,7,0,9,7,0,4,12,0,,,
+2013,Hired as head coach,Gus Bradley,SEA,Defensive Coordinator,32,,JAX,0.14,0.53,0.08,4,12,0,3,13,0,5,11,0,,,
+2013,Hired as head coach,Andy Reid,PHI,Head Coach,,,KC,0.8,0.34,0.86,11,5,0,9,7,0,11,5,0,,,
+2013,"Top 15 coordinator, not hired",Rod Marinelli,CHI,Defensive Coordinator,1,,,0.02,0.37,0.63,,,,,,,,,,DAL Position Coach - Defense,DAL DC,DAL DC
+2013,"Top 15 coordinator, not hired",Tom Clements,GB,Offensive Coordinator,2,,,0.52,0.95,,,,,,,,,,,GB OC,GB OC,
+2013,"Top 15 coordinator, not hired",Mike Pettine,NYJ,Defensive Coordinator,4,,,0.64,0.24,0.14,,,,,,,,,,BUF DC,CLE HC,CLE HC
+2013,"Top 15 coordinator, not hired",Wade Phillips,HOU,Defensive Coordinator,5,,,0.14,,0.98,,,,,,,,,,HOU DC,,DEN DC
+2013,"Top 15 coordinator, not hired",Greg Roman,SF,Offensive Coordinator,6,,,0.98,0.75,0.8,,,,,,,,,,SF OC,SF OC,BUF OC
+2013,"Top 15 coordinator, not hired",Mike Nolan,ATL,Defensive Coordinator,7,,,0.05,0.05,0.48,,,,,,,,,,ATL DC,ATL DC,LAC Position Coach - Defense
+2013,"Top 15 coordinator, not hired",Dean Pees,BAL,Defensive Coordinator,9,,,0.58,0.44,0.15,,,,,,,,,,BAL DC,BAL DC,BAL DC
+2013,"Top 15 coordinator, not hired",Ray Horton,ARI,Defensive Coordinator,10,,,0.48,,0.27,,,,,,,,,,CLE DC,,TEN DC
+2013,"Top 15 coordinator, not hired",Rocky Seto,SEA,Specialist Coordinator,11,,,0.37,0.65,,,,,,,,,,,SEA spec,SEA spec,
+2013,"Top 15 coordinator, not hired",Cam Cameron,BAL,Offensive Coordinator,12,,,,,,,,,,,,,,,,,
+2013,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,13,,,0.77,0.32,0.86,,,,,,,,,,NO OC,NO OC,NO OC
+2013,"Top 15 coordinator, not hired",Vic Fangio,SF,Defensive Coordinator,14,,,0.73,0.56,0.18,,,,,,,,,,SF DC,SF DC,CHI DC
+2013,"Top 15 coordinator, not hired",Mike Sullivan,TB,Offensive Coordinator,15,,,0.33,,0.24,,,,,,,,,,TB OC,,NYG Position Coach - Offense
+2014,Hired as head coach,Mike Pettine,BUF,Defensive Coordinator,4,,CLE,0.24,0.14,,7,9,0,3,13,0,,,,,,
+2014,Hired as head coach,Mike Zimmer,CIN,Defensive Coordinator,6,,MIN,0.08,0.92,0.24,7,9,0,11,5,0,8,8,0,,,
+2014,Hired as head coach,Ken Whisenhunt,LAC,Offensive Coordinator,7,,TEN,,0.36,,2,14,0,3,13,0,,,,,,
+2014,Hired as head coach,Jay Gruden,CIN,Offensive Coordinator,49,,WAS,0.4,0.7,0.02,4,12,0,9,7,0,8,7,1,,,
+2014,Hired as head coach,Jim Caldwell,BAL,Offensive Coordinator,52,,DET,0.63,0.11,0.4,11,5,0,7,9,0,9,7,0,,,
+2014,Hired as head coach,Bill O'Brien,,,,,HOU,0.56,0.67,0.89,9,7,0,9,7,0,9,7,0,,,
+2014,Hired as head coach,Lovie Smith,,,,,TB,0.44,0.2,,2,14,0,6,10,0,,,,,,
+2014,"Top 15 coordinator, not hired",Greg Roman,SF,Offensive Coordinator,1,,,0.75,0.8,,,,,,,,,,,SF OC,BUF OC,
+2014,"Top 15 coordinator, not hired",Perry Fewell,NYG,Defensive Coordinator,2,,,0.18,0.37,0.08,,,,,,,,,,NYG DC,WAS Position Coach - Defense,WAS Position Coach - Defense
+2014,"Top 15 coordinator, not hired",Dan Quinn,SEA,Defensive Coordinator,3,,,0.85,0.05,0.95,,,,,,,,,,SEA DC,ATL HC,ATL HC
+2014,"Top 15 coordinator, not hired",Tom Clements,GB,Offensive Coordinator,5,,,0.95,,,,,,,,,,,,GB OC,,
+2014,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,8,,,0.32,0.86,0.76,,,,,,,,,,NO OC,NO OC,NO OC
+2014,"Top 15 coordinator, not hired",Vic Fangio,SF,Defensive Coordinator,9,,,0.56,0.18,0.11,,,,,,,,,,SF DC,CHI DC,CHI DC
+2014,"Top 15 coordinator, not hired",Billy Davis,PHI,Defensive Coordinator,10,,,0.47,0.34,,,,,,,,,,,PHI DC,PHI DC,
+2014,"Top 15 coordinator, not hired",Aaron Kromer,CHI,Offensive Coordinator,11,,,0.15,0.11,0.45,,,,,,,,,,CHI OC,BUF Position Coach - Offense,BUF Position Coach - Offense
+2014,"Top 15 coordinator, not hired",Dean Pees,BAL,Defensive Coordinator,12,,,0.44,0.15,0.8,,,,,,,,,,BAL DC,BAL DC,BAL DC
+2014,"Top 15 coordinator, not hired",Ray Horton,CLE,Defensive Coordinator,13,,,,0.27,0.05,,,,,,,,,,,TEN DC,CLE DC
+2014,"Top 15 coordinator, not hired",Tim Walton,LA,Defensive Coordinator,14,,,,0.47,0.82,,,,,,,,,,,NYG Position Coach - Defense,NYG Position Coach - Defense
+2014,"Top 15 coordinator, not hired",Pep Hamilton,IND,Offensive Coordinator,15,,,0.48,,,,,,,,,,,,IND OC,,
+2015,Hired as head coach,Dan Quinn,SEA,Defensive Coordinator,3,,ATL,0.05,0.95,0.86,8,8,0,11,5,0,10,6,0,,,
+2015,Hired as head coach,Gary Kubiak,BAL,Offensive Coordinator,5,,DEN,0.98,0.44,,12,4,0,9,7,0,,,,,,
+2015,Hired as head coach,Jack Del Rio,DEN,Defensive Coordinator,22,,LV,0.17,0.66,0.11,7,9,0,12,4,0,6,10,0,,,
+2015,Hired as head coach,Todd Bowles,ARI,Defensive Coordinator,23,,NYJ,0.58,0.5,0.61,10,6,0,5,11,0,5,11,0,,,
+2015,Hired as head coach,Rex Ryan,NYJ,Head Coach,,,BUF,0.52,,,8,8,0,7,8,0,,,,,,
+2015,Hired as head coach,John Fox,DEN,Head Coach,,,CHI,0.27,0.11,0.27,6,10,0,3,13,0,5,11,0,,,
+2015,Hired as head coach,Jim Tomsula,SF,Position Coach - Defense,,,SF,0.48,,,5,11,0,,,,,,,,,
+2015,"Top 15 coordinator, not hired",Greg Roman,SF,Offensive Coordinator,1,,,0.8,,,,,,,,,,,,BUF OC,,
+2015,"Top 15 coordinator, not hired",Tom Clements,GB,Offensive Coordinator,2,,,,,,,,,,,,,,,,,
+2015,"Top 15 coordinator, not hired",Josh McDaniels,NE,Offensive Coordinator,4,,,0.73,0.89,0.98,,,,,,,,,,NE OC,NE OC,NE OC
+2015,"Top 15 coordinator, not hired",Doug Pederson,KC,Offensive Coordinator,6,,,0.98,0.73,0.98,,,,,,,,,,KC OC,PHI HC,PHI HC
+2015,"Top 15 coordinator, not hired",Teryl Austin,DET,Defensive Coordinator,7,,,0.24,0.02,0.86,,,,,,,,,,DET DC,DET DC,DET DC
+2015,"Top 15 coordinator, not hired",Darrell Bevell,SEA,Offensive Coordinator,8,,,0.77,0.6,0.11,,,,,,,,,,SEA OC,SEA OC,SEA OC
+2015,"Top 15 coordinator, not hired",Bill Lazor,MIA,Offensive Coordinator,9,,,,0.45,0.42,,,,,,,,,,,CIN Position Coach - Offense,CIN Position Coach - Offense
+2015,"Top 15 coordinator, not hired",Vic Fangio,SF,Defensive Coordinator,10,,,0.18,0.11,0.67,,,,,,,,,,CHI DC,CHI DC,CHI DC
+2015,"Top 15 coordinator, not hired",Adam Gase,DEN,Offensive Coordinator,11,,,0.52,0.63,0.45,,,,,,,,,,CHI OC,MIA HC,MIA HC
+2015,"Top 15 coordinator, not hired",Romeo Crennel,HOU,Defensive Coordinator,12,,,0.89,0.95,,,,,,,,,,,HOU DC,HOU DC,
+2015,"Top 15 coordinator, not hired",Perry Fewell,NYG,Defensive Coordinator,13,,,0.37,0.08,0.95,,,,,,,,,,WAS Position Coach - Defense,WAS Position Coach - Defense,JAX Position Coach - Defense
+2015,"Top 15 coordinator, not hired",Rod Marinelli,DAL,Defensive Coordinator,14,,,0.63,0.33,0.45,,,,,,,,,,DAL DC,DAL DC,DAL DC
+2015,"Top 15 coordinator, not hired",Jim O'Neil,CLE,Defensive Coordinator,15,,,0.05,0.27,,,,,,,,,,,CLE DC,SF DC,
+2016,Hired as head coach,Doug Pederson,KC,Offensive Coordinator,2,,PHI,0.73,0.98,0.8,7,9,0,13,3,0,9,7,0,,,
+2016,Hired as head coach,Ben McAdoo,NYG,Offensive Coordinator,14,,NYG,0.76,0.2,,11,5,0,2,10,0,,,,,,
+2016,Hired as head coach,Adam Gase,CHI,Offensive Coordinator,15,,MIA,0.63,0.45,0.64,10,6,0,6,10,0,7,9,0,,,
+2016,Hired as head coach,Hue Jackson,CIN,Offensive Coordinator,17,,CLE,0.21,0.23,0.3,1,15,0,0,16,0,2,5,1,,,
+2016,Hired as head coach,Dirk Koetter,TB,Offensive Coordinator,51,,TB,0.34,0.14,0.14,9,7,0,5,11,0,5,11,0,,,
+2016,Hired as head coach,Chip Kelly,PHI,Head Coach,,,SF,0.53,,,2,14,0,,,,,,,,,
+2016,Hired as head coach,Mike Mularkey,TEN,Position Coach - Offense,,,TEN,0.31,0.89,,9,7,0,9,7,0,,,,,,
+2016,"Top 15 coordinator, not hired",Greg Roman,BUF,Offensive Coordinator,1,,,,,,,,,,,,,,,,,
+2016,"Top 15 coordinator, not hired",Wade Phillips,DEN,Defensive Coordinator,3,,,0.89,0.58,0.65,,,,,,,,,,DEN DC,LA DC,LA DC
+2016,"Top 15 coordinator, not hired",Josh McDaniels,NE,Offensive Coordinator,4,,,0.89,0.98,0.92,,,,,,,,,,NE OC,NE OC,NE OC
+2016,"Top 15 coordinator, not hired",Edgar Bennett,GB,Offensive Coordinator,5,,,0.95,0.64,0.27,,,,,,,,,,GB OC,GB OC,LV Position Coach - Offense
+2016,"Top 15 coordinator, not hired",Romeo Crennel,HOU,Defensive Coordinator,6,,,0.95,,0.42,,,,,,,,,,HOU DC,,HOU DC
+2016,"Top 15 coordinator, not hired",Sean McDermott,CAR,Defensive Coordinator,7,,,0.77,0.64,0.48,,,,,,,,,,CAR DC,BUF HC,BUF HC
+2016,"Top 15 coordinator, not hired",Kacy Rodgers,NYJ,Defensive Coordinator,8,,,0.61,0.39,0.12,,,,,,,,,,NYJ DC,NYJ DC,NYJ DC
+2016,"Top 15 coordinator, not hired",Darrell Bevell,SEA,Offensive Coordinator,9,,,0.6,0.11,,,,,,,,,,,SEA OC,SEA OC,
+2016,"Top 15 coordinator, not hired",Kris Richard,SEA,Defensive Coordinator,10,,,0.55,0.48,0.78,,,,,,,,,,SEA DC,SEA DC,DAL spec
+2016,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,11,,,0.76,0.89,0.66,,,,,,,,,,NO OC,NO OC,NO OC
+2016,"Top 15 coordinator, not hired",Harold Goodwin,ARI,Offensive Coordinator,12,,,0.27,0.39,,,,,,,,,,,ARI OC,ARI OC,
+2016,"Top 15 coordinator, not hired",James Bettcher,ARI,Defensive Coordinator,13,,,0.83,0.95,0.15,,,,,,,,,,ARI DC,ARI DC,NYG DC
+2017,Hired as head coach,Sean McDermott,CAR,Defensive Coordinator,5,0.54,BUF,0.64,0.48,0.86,9,7,0,6,10,0,10,6,0,,,
+2017,Hired as head coach,Sean McVay,WAS,Offensive Coordinator,12,0.5,LA,0.83,0.77,0.36,11,5,0,13,3,0,9,7,0,,,
+2017,Hired as head coach,Kyle Shanahan,ATL,Offensive Coordinator,28,0.47,SF,0.48,0.2,0.95,6,10,0,4,12,0,13,3,0,,,
+2017,Hired as head coach,Vance Joseph,MIA,Defensive Coordinator,52,0.42,DEN,0.42,0.36,,5,11,0,6,10,0,,,,,,
+2017,Hired as head coach,Anthony Lynn,BUF,Position Coach - Offense,,0.46,LAC,0.02,0.52,0.2,9,7,0,12,4,0,5,11,0,,,
+2017,"Top 15 coordinator, not hired",Edgar Bennett,GB,Offensive Coordinator,1,0.58,,0.64,0.27,0.09,,,,,,,,,,GB OC,LV Position Coach - Offense,LV Position Coach - Offense
+2017,"Top 15 coordinator, not hired",Romeo Crennel,HOU,Defensive Coordinator,2,0.58,,,0.42,0.39,,,,,,,,,,,HOU DC,HOU DC
+2017,"Top 15 coordinator, not hired",Josh McDaniels,NE,Offensive Coordinator,3,0.57,,0.98,0.92,0.3,,,,,,,,,,NE OC,NE OC,NE OC
+2017,"Top 15 coordinator, not hired",Wade Phillips,DEN,Defensive Coordinator,4,0.57,,0.58,0.65,0.77,,,,,,,,,,LA DC,LA DC,LA DC
+2017,"Top 15 coordinator, not hired",James Bettcher,ARI,Defensive Coordinator,6,0.53,,0.95,0.15,0.02,,,,,,,,,,ARI DC,NYG DC,NYG DC
+2017,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,7,0.53,,0.89,0.66,0.73,,,,,,,,,,NO OC,NO OC,NO OC
+2017,"Top 15 coordinator, not hired",Kacy Rodgers,NYJ,Defensive Coordinator,8,0.52,,0.39,0.12,0.95,,,,,,,,,,NYJ DC,NYJ DC,TB Position Coach - Defense
+2017,"Top 15 coordinator, not hired",Darrell Bevell,SEA,Offensive Coordinator,9,0.52,,0.11,,0.45,,,,,,,,,,SEA OC,,DET OC
+2017,"Top 15 coordinator, not hired",Kris Richard,SEA,Defensive Coordinator,10,0.51,,0.48,0.78,0.23,,,,,,,,,,SEA DC,DAL spec,DAL spec
+2017,"Top 15 coordinator, not hired",George Edwards,MIN,Defensive Coordinator,11,0.5,,0.92,0.78,0.7,,,,,,,,,,MIN DC,MIN DC,MIN DC
+2017,"Top 15 coordinator, not hired",Ken Whisenhunt,LAC,Offensive Coordinator,13,0.5,,0.92,0.47,,,,,,,,,,,LAC OC,LAC OC,
+2017,"Top 15 coordinator, not hired",Bob Sutton,KC,Defensive Coordinator,14,0.49,,0.14,0.28,,,,,,,,,,,KC DC,KC DC,
+2017,"Top 15 coordinator, not hired",Curtis Modkins,SF,Offensive Coordinator,15,0.49,,0.85,0.76,0.24,,,,,,,,,,CHI Position Coach - Offense,DEN Position Coach - Offense,DEN Position Coach - Offense
+2018,Hired as head coach,Matt Nagy,KC,Offensive Coordinator,9,0.52,CHI,0.89,0.52,0.64,12,4,0,8,8,0,8,8,0,,,
+2018,Hired as head coach,Steve Wilks,CAR,Defensive Coordinator,10,0.52,ARI,0.42,,,3,13,0,,,,,,,,,
+2018,Hired as head coach,Frank Reich,PHI,Offensive Coordinator,18,0.47,IND,0.55,0.64,0.7,10,6,0,7,9,0,11,5,0,,,
+2018,Hired as head coach,Pat Shurmur,MIN,Offensive Coordinator,43,0.43,NYG,0.27,0.02,,5,11,0,4,12,0,,,,,,
+2018,Hired as head coach,Mike Vrabel,HOU,Defensive Coordinator,63,0.36,TEN,0.39,0.89,0.61,9,7,0,9,7,0,11,5,0,,,
+2018,Hired as head coach,Matt Patricia,NE,Defensive Coordinator,64,0.36,DET,0.17,0.48,0.02,6,10,0,3,12,1,4,7,0,,,
+2018,"Top 15 coordinator, not hired",Josh McDaniels,NE,Offensive Coordinator,1,0.61,,0.92,0.3,0.39,,,,,,,,,,NE OC,NE OC,NE OC
+2018,"Top 15 coordinator, not hired",James Bettcher,ARI,Defensive Coordinator,2,0.58,,0.15,0.02,,,,,,,,,,,NYG DC,NYG DC,
+2018,"Top 15 coordinator, not hired",Edgar Bennett,GB,Offensive Coordinator,3,0.56,,0.27,0.09,0.48,,,,,,,,,,LV Position Coach - Offense,LV Position Coach - Offense,LV Position Coach - Offense
+2018,"Top 15 coordinator, not hired",Todd Wash,JAX,Defensive Coordinator,4,0.55,,0.75,0.11,0.12,,,,,,,,,,JAX DC,JAX DC,JAX DC
+2018,"Top 15 coordinator, not hired",Wade Phillips,LA,Defensive Coordinator,5,0.55,,0.65,0.77,,,,,,,,,,,LA DC,LA DC,
+2018,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,6,0.55,,0.66,0.73,0.61,,,,,,,,,,NO OC,NO OC,NO OC
+2018,"Top 15 coordinator, not hired",George Edwards,MIN,Defensive Coordinator,7,0.54,,0.78,0.7,,,,,,,,,,,MIN DC,MIN DC,
+2018,"Top 15 coordinator, not hired",Ken Whisenhunt,LAC,Offensive Coordinator,8,0.53,,0.47,,,,,,,,,,,,LAC OC,,
+2018,"Top 15 coordinator, not hired",Matt LaFleur,LA,Offensive Coordinator,11,0.51,,0.4,0.92,0.77,,,,,,,,,,TEN OC,GB HC,GB HC
+2018,"Top 15 coordinator, not hired",Todd Haley,PIT,Offensive Coordinator,12,0.5,,0.24,,,,,,,,,,,,CLE OC,,
+2018,"Top 15 coordinator, not hired",Jim Schwartz,PHI,Defensive Coordinator,13,0.5,,0.38,0.42,0.26,,,,,,,,,,PHI DC,PHI DC,PHI DC
+2018,"Top 15 coordinator, not hired",Kris Richard,SEA,Defensive Coordinator,14,0.5,,0.78,0.23,,,,,,,,,,,DAL spec,DAL spec,
+2018,"Top 15 coordinator, not hired",Kacy Rodgers,NYJ,Defensive Coordinator,15,0.48,,0.12,0.95,0.72,,,,,,,,,,NYJ DC,TB Position Coach - Defense,TB Position Coach - Defense
+2019,Hired as head coach,Vic Fangio,CHI,Defensive Coordinator,19,0.5,DEN,0.58,0.2,0.53,7,9,0,5,11,0,7,10,0,,,
+2019,Hired as head coach,Matt LaFleur,TEN,Offensive Coordinator,20,0.5,GB,0.92,0.77,0.76,13,3,0,13,3,0,13,4,0,,,
+2019,Hired as head coach,Zac Taylor,LA,Position Coach - Offense,,0.49,CIN,0.39,0.48,0.95,2,14,0,4,11,1,10,7,0,,,
+2019,Hired as head coach,Freddie Kitchens,,,,0.44,CLE,0.33,,,6,10,0,,,,,,,,,
+2019,Hired as head coach,Brian Flores,NE,Position Coach - Defense,,0.49,MIA,0.05,0.36,0.15,5,11,0,10,6,0,9,8,0,,,
+2019,Hired as head coach,Adam Gase,MIA,Head Coach,,0.49,NYJ,0.23,0.52,,7,9,0,2,14,0,,,,,,
+2019,Hired as head coach,Bruce Arians,,,,0.46,TB,0.17,0.98,0.27,7,9,0,11,5,0,13,4,0,,,
+2019,"Top 15 coordinator, not hired",Josh McDaniels,NE,Offensive Coordinator,1,0.65,,0.3,0.39,0.58,,,,,,,,,,NE OC,NE OC,NE OC
+2019,"Top 15 coordinator, not hired",Eric Bieniemy,KC,Offensive Coordinator,2,0.61,,0.98,0.92,0.98,,,,,,,,,,KC OC,KC OC,KC OC
+2019,"Top 15 coordinator, not hired",Todd Wash,JAX,Defensive Coordinator,3,0.57,,0.11,0.12,0.45,,,,,,,,,,JAX DC,JAX DC,DET Position Coach - Defense
+2019,"Top 15 coordinator, not hired",George Edwards,MIN,Defensive Coordinator,4,0.56,,0.7,,,,,,,,,,,,MIN DC,,
+2019,"Top 15 coordinator, not hired",Wade Phillips,LA,Defensive Coordinator,5,0.56,,0.77,,,,,,,,,,,,LA DC,,
+2019,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,6,0.56,,0.73,0.61,0.05,,,,,,,,,,NO OC,NO OC,NO OC
+2019,"Top 15 coordinator, not hired",Mark Helfrich,CHI,Offensive Coordinator,7,0.56,,0.11,,,,,,,,,,,,CHI OC,,
+2019,"Top 15 coordinator, not hired",Don Martindale,BAL,Defensive Coordinator,8,0.55,,0.73,0.88,0.11,,,,,,,,,,BAL DC,BAL DC,BAL DC
+2019,"Top 15 coordinator, not hired",Romeo Crennel,HOU,Defensive Coordinator,9,0.55,,0.39,,,,,,,,,,,,HOU DC,,
+2019,"Top 15 coordinator, not hired",Randy Fichtner,PIT,Offensive Coordinator,10,0.54,,0.05,0.27,,,,,,,,,,,PIT OC,PIT OC,
+2019,"Top 15 coordinator, not hired",James Bettcher,NYG,Defensive Coordinator,11,0.53,,0.02,,,,,,,,,,,,NYG DC,,
+2019,"Top 15 coordinator, not hired",Ken Whisenhunt,LAC,Offensive Coordinator,12,0.52,,,,,,,,,,,,,,,,
+2019,"Top 15 coordinator, not hired",Al Holcomb,ARI,Defensive Coordinator,13,0.52,,0.06,0.29,0.64,,,,,,,,,,CLE spec,CAR spec,CAR spec
+2019,"Top 15 coordinator, not hired",Kris Richard,DAL,Specialist Coordinator,14,0.52,,0.23,,0.85,,,,,,,,,,DAL spec,,NO Position Coach - Defense
+2019,"Top 15 coordinator, not hired",James Campen,GB,Specialist Coordinator,15,0.52,,0.55,0.27,0.17,,,,,,,,,,CLE Position Coach - Offense,LAC Position Coach - Offense,HOU Position Coach - Offense
+2020,Hired as head coach,Kevin Stefanski,MIN,Offensive Coordinator,52,0.42,CLE,0.73,0.73,0.35,11,5,0,8,9,0,7,10,0,,,
+2020,Hired as head coach,Matt Rhule,,,,0.46,CAR,0.45,0.69,,5,11,0,5,12,0,1,4,0,,,
+2020,Hired as head coach,Mike McCarthy,,,,0.43,DAL,0.14,0.37,0.78,6,10,0,12,5,0,12,5,0,,,
+2020,Hired as head coach,Ron Rivera,CAR,Head Coach,,0.53,WAS,0.67,0.34,0.55,7,9,0,7,10,0,8,8,1,,,
+2020,"Top 15 coordinator, not hired",Eric Bieniemy,KC,Offensive Coordinator,1,0.69,,0.92,0.98,0.98,,,,,,,,,,KC OC,KC OC,KC OC
+2020,"Top 15 coordinator, not hired",Greg Roman,BAL,Offensive Coordinator,2,0.64,,0.77,0.39,0.61,,,,,,,,,,BAL OC,BAL OC,BAL OC
+2020,"Top 15 coordinator, not hired",Josh McDaniels,NE,Offensive Coordinator,3,0.61,,0.39,0.58,0.42,,,,,,,,,,NE OC,NE OC,LV HC
+2020,"Top 15 coordinator, not hired",Wade Phillips,LA,Defensive Coordinator,4,0.57,,,,,,,,,,,,,,,,
+2020,"Top 15 coordinator, not hired",Tom Clements,ARI,Specialist Coordinator,5,0.57,,0.25,,0.35,,,,,,,,,,ARI spec,,GB Position Coach - Offense
+2020,"Top 15 coordinator, not hired",George Edwards,MIN,Defensive Coordinator,6,0.57,,,,,,,,,,,,,,,,
+2020,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,7,0.57,,0.61,0.05,0.2,,,,,,,,,,NO OC,NO OC,NO OC
+2020,"Top 15 coordinator, not hired",Don Martindale,BAL,Defensive Coordinator,8,0.56,,0.88,0.11,0.15,,,,,,,,,,BAL DC,BAL DC,NYG DC
+2020,"Top 15 coordinator, not hired",Greg Schiano,NE,Defensive Coordinator,9,0.55,,,,,,,,,,,,,,,,
+2020,"Top 15 coordinator, not hired",Mike McDaniel,SF,Specialist Coordinator,10,0.53,,0.48,0.64,0.65,,,,,,,,,,SF spec,SF OC,MIA HC
+2020,"Top 15 coordinator, not hired",Ed Donatell,DEN,Defensive Coordinator,11,0.53,,0.71,0.48,0.18,,,,,,,,,,DEN DC,DEN DC,MIN DC
+2020,"Top 15 coordinator, not hired",Romeo Crennel,HOU,Defensive Coordinator,12,0.51,,,,,,,,,,,,,,,,
+2020,"Top 15 coordinator, not hired",Arthur Smith,TEN,Offensive Coordinator,13,0.51,,0.8,0.02,0.15,,,,,,,,,,TEN OC,ATL HC,ATL HC
+2020,"Top 15 coordinator, not hired",Robert Saleh,SF,Defensive Coordinator,14,0.51,,0.81,0.21,0.68,,,,,,,,,,SF DC,NYJ HC,NYJ HC
+2020,"Top 15 coordinator, not hired",Mike LaFleur,SF,Specialist Coordinator,15,0.51,,0.65,0.55,0.11,,,,,,,,,,SF spec,NYJ OC,NYJ OC
+2021,Hired as head coach,Brandon Staley,LA,Defensive Coordinator,2,0.68,LAC,0.08,0.62,0.3,9,8,0,10,7,0,5,9,0,,,
+2021,Hired as head coach,Robert Saleh,SF,Defensive Coordinator,8,0.55,NYJ,0.21,0.68,0.48,4,13,0,7,10,0,7,10,0,,,
+2021,Hired as head coach,Arthur Smith,TEN,Offensive Coordinator,9,0.55,ATL,0.02,0.15,0.45,7,10,0,7,10,0,7,10,0,,,
+2021,Hired as head coach,Nick Sirianni,IND,Offensive Coordinator,21,0.5,PHI,0.47,0.92,0.7,9,8,0,14,3,0,11,6,0,,,
+2021,Hired as head coach,David Culley,BAL,Specialist Coordinator,55,0.4,HOU,0.4,,,4,13,0,,,,,,,,,
+2021,Hired as head coach,Dan Campbell,NO,Position Coach - Offense,,0.41,DET,0.6,0.38,0.86,3,13,1,9,8,0,12,5,0,,,
+2021,"Top 15 coordinator, not hired",Eric Bieniemy,KC,Offensive Coordinator,1,0.75,,0.98,0.98,0.33,,,,,,,,,,KC OC,KC OC,WAS OC
+2021,"Top 15 coordinator, not hired",Greg Roman,BAL,Offensive Coordinator,3,0.67,,0.39,0.61,,,,,,,,,,,BAL OC,BAL OC,
+2021,"Top 15 coordinator, not hired",Don Martindale,BAL,Defensive Coordinator,4,0.62,,0.11,0.15,0.82,,,,,,,,,,BAL DC,NYG DC,NYG DC
+2021,"Top 15 coordinator, not hired",Josh McDaniels,NE,Offensive Coordinator,5,0.59,,0.58,0.42,0.2,,,,,,,,,,NE OC,LV HC,LV HC
+2021,"Top 15 coordinator, not hired",Gary Kubiak,MIN,Offensive Coordinator,6,0.58,,,,,,,,,,,,,,,,
+2021,"Top 15 coordinator, not hired","Pete Carmichael, Jr.",NO,Offensive Coordinator,7,0.57,,0.05,0.2,0.52,,,,,,,,,,NO OC,NO OC,NO OC
+2021,"Top 15 coordinator, not hired",Ed Donatell,DEN,Defensive Coordinator,10,0.55,,0.48,0.18,,,,,,,,,,,DEN DC,MIN DC,
+2021,"Top 15 coordinator, not hired",Keith Butler,PIT,Defensive Coordinator,11,0.54,,0.77,,,,,,,,,,,,PIT DC,,
+2021,"Top 15 coordinator, not hired",Luke Getsy,GB,Specialist Coordinator,12,0.54,,0.77,0.52,0.42,,,,,,,,,,GB spec,CHI OC,CHI OC
+2021,"Top 15 coordinator, not hired",Todd Bowles,TB,Defensive Coordinator,13,0.53,,0.3,0.18,0.83,,,,,,,,,,TB DC,TB HC,TB HC
+2021,"Top 15 coordinator, not hired",Mike Kafka,KC,Specialist Coordinator,14,0.53,,0.95,0.95,0.11,,,,,,,,,,KC spec,NYG OC,NYG OC
+2021,"Top 15 coordinator, not hired",Mike LaFleur,SF,Specialist Coordinator,15,0.52,,0.55,0.11,0.8,,,,,,,,,,NYJ OC,NYJ OC,LA OC
+2022,Hired as head coach,Josh McDaniels,NE,Offensive Coordinator,6,0.54,LV,0.42,0.2,,6,11,0,3,5,0,,,,,,
+2022,Hired as head coach,Nathaniel Hackett,GB,Offensive Coordinator,7,0.54,DEN,0.58,,,4,11,0,,,,,,,,,
+2022,Hired as head coach,Brian Daboll,BUF,Offensive Coordinator,14,0.51,NYG,0.75,0.58,0.48,9,7,1,6,11,0,3,14,0,,,
+2022,Hired as head coach,Dennis Allen,NO,Defensive Coordinator,15,0.51,NO,0.08,0.08,0.42,7,10,0,9,8,0,5,12,0,,,
+2022,Hired as head coach,Mike McDaniel,SF,Offensive Coordinator,19,0.5,MIA,0.65,0.11,0.14,9,8,0,11,6,0,8,9,0,,,
+2022,Hired as head coach,Todd Bowles,TB,Defensive Coordinator,29,0.47,TB,0.18,0.83,0.61,8,9,0,9,8,0,10,7,0,,,
+2022,Hired as head coach,Matt Eberflus,IND,Defensive Coordinator,39,0.45,CHI,0.45,0.55,0.23,3,14,0,7,10,0,5,12,0,,,
+2022,Hired as head coach,Lovie Smith,HOU,Defensive Coordinator,87,0.34,HOU,0.22,,,3,13,1,,,,,,,,,
+2022,Hired as head coach,Kevin O'Connell,LA,Offensive Coordinator,91,0.32,MIN,0.52,0.36,0.73,13,4,0,7,10,0,14,3,0,,,
+2022,Hired as head coach,Doug Pederson,,,,0.56,JAX,0.95,0.02,0.3,9,8,0,9,8,0,4,13,0,,,
+2022,"Top 15 coordinator, not hired",Eric Bieniemy,KC,Offensive Coordinator,1,0.72,,0.98,0.33,,,,,,,,,,,KC OC,WAS OC,
+2022,"Top 15 coordinator, not hired",Adam Stenavich,GB,Specialist Coordinator,2,0.57,,0.3,0.98,0.86,,,,,,,,,,GB OC,GB OC,GB OC
+2022,"Top 15 coordinator, not hired",Greg Roman,BAL,Offensive Coordinator,3,0.57,,0.61,,0.27,,,,,,,,,,BAL OC,,LAC OC
+2022,"Top 15 coordinator, not hired",Mike Kafka,KC,Specialist Coordinator,4,0.57,,0.95,0.11,0.33,,,,,,,,,,NYG OC,NYG OC,NYG OC
+2022,"Top 15 coordinator, not hired",Leslie Frazier,BUF,Defensive Coordinator,5,0.56,,0.47,,,,,,,,,,,,BUF DC,,
+2022,"Top 15 coordinator, not hired",Josh Boyer,MIA,Defensive Coordinator,8,0.53,,0.56,,,,,,,,,,,,MIA DC,,
+2022,"Top 15 coordinator, not hired",Luke Getsy,GB,Specialist Coordinator,9,0.53,,0.52,0.42,0.05,,,,,,,,,,CHI OC,CHI OC,LV OC
+2022,"Top 15 coordinator, not hired",Keith Butler,PIT,Defensive Coordinator,10,0.53,,,,,,,,,,,,,,,,
+2022,"Top 15 coordinator, not hired",Ejiro Evero,LA,Specialist Coordinator,11,0.52,,0.69,0.48,0.05,,,,,,,,,,DEN DC,CAR DC,CAR DC
+2022,"Top 15 coordinator, not hired",Harold Goodwin,TB,Specialist Coordinator,12,0.51,,0.06,0.32,0.96,,,,,,,,,,TB spec,TB spec,CAR spec
+2022,"Top 15 coordinator, not hired",DeMeco Ryans,SF,Defensive Coordinator,13,0.51,,0.63,0.64,0.83,,,,,,,,,,SF DC,HOU HC,HOU HC
+2023,Hired as head coach,Shane Steichen,PHI,Offensive Coordinator,8,0.52,IND,0.17,0.52,0.55,9,8,0,8,9,0,8,9,0,,,
+2023,Hired as head coach,DeMeco Ryans,SF,Defensive Coordinator,16,0.49,HOU,0.64,0.83,0.92,10,7,0,10,7,0,12,5,0,,,
+2023,Hired as head coach,Jonathan Gannon,PHI,Defensive Coordinator,36,0.44,ARI,0.23,0.45,0.2,4,13,0,8,9,0,3,14,0,,,
+2023,Hired as head coach,Frank Reich,IND,Offensive Coordinator,70,0.4,CAR,0.14,,,1,10,0,,,,,,,,,
+2023,Hired as head coach,Sean Payton,,,,0.41,DEN,0.39,0.64,0.95,8,9,0,10,7,0,14,3,0,,,
+2023,"Top 15 coordinator, not hired",Eric Bieniemy,KC,Offensive Coordinator,1,0.75,,0.33,,0.52,,,,,,,,,,WAS OC,,CHI Position Coach - Offense
+2023,"Top 15 coordinator, not hired",Mike Kafka,NYG,Offensive Coordinator,2,0.62,,0.11,0.33,,,,,,,,,,,NYG OC,NYG OC,
+2023,"Top 15 coordinator, not hired",Ryan Nielsen,NO,Defensive Coordinator,3,0.57,,0.55,0.02,,,,,,,,,,,ATL DC,JAX DC,
+2023,"Top 15 coordinator, not hired",Greg Roman,BAL,Offensive Coordinator,4,0.55,,,0.27,0.31,,,,,,,,,,,LAC OC,LAC OC
+2023,"Top 15 coordinator, not hired",Tanner Engstrand,DET,Specialist Coordinator,5,0.53,,0.76,0.76,0.08,,,,,,,,,,DET spec,DET spec,NYJ OC
+2023,"Top 15 coordinator, not hired",Leslie Frazier,BUF,Defensive Coordinator,6,0.53,,,,,,,,,,,,,,,,
+2023,"Top 15 coordinator, not hired",Kris Richard,NO,Defensive Coordinator,7,0.52,,,0.33,,,,,,,,,,,,JAX Position Coach - Defense,
+2023,"Top 15 coordinator, not hired",Ejiro Evero,DEN,Defensive Coordinator,9,0.52,,0.48,0.05,0.5,,,,,,,,,,CAR DC,CAR DC,CAR DC
+2023,"Top 15 coordinator, not hired",Josh Boyer,MIA,Defensive Coordinator,10,0.51,,,,,,,,,,,,,,,,
+2023,"Top 15 coordinator, not hired",Jeff Howard,CLE,Specialist Coordinator,11,0.5,,0.3,0.84,0.92,,,,,,,,,,LAC Position Coach - Defense,SEA Position Coach - Defense,SEA Position Coach - Defense
+2023,"Top 15 coordinator, not hired",Adam Stenavich,GB,Offensive Coordinator,12,0.5,,0.98,0.86,0.92,,,,,,,,,,GB OC,GB OC,GB OC
+2023,"Top 15 coordinator, not hired",Luke Getsy,CHI,Offensive Coordinator,13,0.5,,0.42,0.05,,,,,,,,,,,CHI OC,LV OC,
+2023,"Top 15 coordinator, not hired",Ken Dorsey,BUF,Offensive Coordinator,14,0.5,,0.92,0.02,0.79,,,,,,,,,,BUF OC,CLE OC,DAL Specialist Coach
+2023,"Top 15 coordinator, not hired",Jerry Gray,GB,Specialist Coordinator,15,0.49,,,,,,,,,,,,,,,,
+2024,Hired as head coach,Mike Macdonald,BAL,Defensive Coordinator,7,0.5,SEA,0.08,0.98,0.83,10,7,0,14,3,0,10,5,0,,,
+2024,Hired as head coach,Dave Canales,TB,Offensive Coordinator,18,0.46,CAR,0.27,0.73,0.23,5,12,0,8,9,0,9,6,0,,,
+2024,Hired as head coach,Raheem Morris,LA,Defensive Coordinator,40,0.42,ATL,0.2,0.52,,8,9,0,8,9,0,,,,,,
+2024,Hired as head coach,Dan Quinn,DAL,Defensive Coordinator,48,0.41,WAS,0.86,0.27,0.58,12,5,0,5,12,0,7,7,1,,,
+2024,Hired as head coach,Brian Callahan,CIN,Offensive Coordinator,75,0.39,TEN,0.36,0.36,,3,14,0,3,14,0,,,,,,
+2024,Hired as head coach,Jim Harbaugh,,,,0.45,LAC,0.58,0.61,0.3,11,6,0,11,6,0,3,12,0,,,
+2024,Hired as head coach,Jerod Mayo,NE,Position Coach - Defense,,0.41,NE,0.33,,,4,13,0,,,,,,,,,
+2024,"Top 15 coordinator, not hired",Eric Bieniemy,WAS,Offensive Coordinator,1,0.64,,,0.52,0.73,,,,,,,,,,,CHI Position Coach - Offense,KC OC
+2024,"Top 15 coordinator, not hired",Adam Stenavich,GB,Offensive Coordinator,2,0.56,,0.86,0.92,0.64,,,,,,,,,,GB OC,GB OC,GB OC
+2024,"Top 15 coordinator, not hired",Ken Dorsey,BUF,Offensive Coordinator,3,0.52,,0.02,0.79,0.69,,,,,,,,,,CLE OC,DAL Specialist Coach,DAL Specialist Coach
+2024,"Top 15 coordinator, not hired",Tanner Engstrand,DET,Specialist Coordinator,4,0.52,,0.76,0.08,0.2,,,,,,,,,,DET spec,NYJ OC,ATL spec
+2024,"Top 15 coordinator, not hired",Ryan Nielsen,ATL,Defensive Coordinator,5,0.51,,0.02,,0.39,,,,,,,,,,JAX DC,,MIN spec
+2024,"Top 15 coordinator, not hired",Ben Johnson,DET,Offensive Coordinator,6,0.5,,0.89,0.86,0.98,,,,,,,,,,DET OC,CHI HC,CHI HC
+2024,"Top 15 coordinator, not hired",Jeff Blasko,DAL,Specialist Coordinator,8,0.5,,0.13,0.46,0.26,,,,,,,,,,DAL spec,NYJ Position Coach - Offense,CLE spec
+2024,"Top 15 coordinator, not hired",Mike Kafka,NYG,Offensive Coordinator,9,0.49,,0.33,,0.67,,,,,,,,,,NYG OC,,DET spec
+2024,"Top 15 coordinator, not hired",Bobby Slowik,HOU,Offensive Coordinator,10,0.49,,0.42,0.23,0.39,,,,,,,,,,HOU OC,MIA spec,MIA OC
+2024,"Top 15 coordinator, not hired",Frank Smith,MIA,Offensive Coordinator,11,0.48,,0.11,0.34,,,,,,,,,,,MIA OC,MIA OC,
+2024,"Top 15 coordinator, not hired",Chris Foerster,SF,Specialist Coordinator,12,0.48,,0.29,0.92,0.85,,,,,,,,,,SF spec,SF Position Coach - Offense,SF Position Coach - Offense
+2024,"Top 15 coordinator, not hired",Ejiro Evero,CAR,Defensive Coordinator,13,0.47,,0.05,0.5,0.47,,,,,,,,,,CAR DC,CAR DC,CAR DC
+2024,"Top 15 coordinator, not hired",Jeff Stoutland,PHI,Specialist Coordinator,14,0.47,,0.79,0.63,,,,,,,,,,,PHI spec,PHI spec,
+2024,"Top 15 coordinator, not hired",Aubrey Pleasant,LA,Specialist Coordinator,15,0.47,,0.63,0.69,,,,,,,,,,,LA spec,LA spec,
+2025,Hired as head coach,Ben Johnson,DET,Offensive Coordinator,2,0.49,CHI,0.86,0.98,,11,6,0,12,3,0,,,,,,
+2025,Hired as head coach,Kellen Moore,PHI,Offensive Coordinator,32,0.43,NO,0.05,0.11,,6,11,0,5,10,0,,,,,,
+2025,Hired as head coach,Brian Schottenheimer,DAL,Offensive Coordinator,46,0.42,DAL,0.02,0.14,,7,9,1,5,10,0,,,,,,
+2025,Hired as head coach,Liam Coen,TB,Offensive Coordinator,47,0.42,JAX,0.7,0.8,,13,4,0,11,4,0,,,,,,
+2025,Hired as head coach,Aaron Glenn,DET,Defensive Coordinator,74,0.39,NYJ,0.17,0.05,,3,14,0,6,9,0,,,,,,
+2025,Hired as head coach,Pete Carroll,,,,0.39,LV,0.33,,,3,14,0,,,,,,,,,
+2025,Hired as head coach,Mike Vrabel,,,,0.39,NE,0.89,0.67,,14,3,0,8,7,0,,,,,,
+2025,"Top 15 coordinator, not hired",Adam Stenavich,GB,Offensive Coordinator,1,0.52,,0.92,0.64,,,,,,,,,,,GB OC,GB OC,
+2025,"Top 15 coordinator, not hired",Tanner Engstrand,DET,Specialist Coordinator,3,0.49,,0.08,0.2,,,,,,,,,,,NYJ OC,ATL spec,
+2025,"Top 15 coordinator, not hired",Todd Monken,BAL,Offensive Coordinator,4,0.48,,0.79,0.73,,,,,,,,,,,BAL OC,CLE HC,
+2025,"Top 15 coordinator, not hired",Chris Hewitt,BAL,Specialist Coordinator,5,0.48,,0.22,0.54,,,,,,,,,,,IND spec,IND spec,
+2025,"Top 15 coordinator, not hired",Jason Vrable,GB,Specialist Coordinator,6,0.47,,,0.8,,,,,,,,,,,,GB spec,
+2025,"Top 15 coordinator, not hired",Kacy Rodgers,TB,Specialist Coordinator,7,0.47,,0.06,0.54,,,,,,,,,,,DET spec,DET spec,
+2025,"Top 15 coordinator, not hired",Jesse Minter,LAC,Defensive Coordinator,8,0.46,,0.67,0.17,,,,,,,,,,,LAC DC,BAL HC,
+2025,"Top 15 coordinator, not hired",Aden Durde,SEA,Defensive Coordinator,9,0.46,,0.98,0.82,,,,,,,,,,,SEA DC,SEA DC,
+2025,"Top 15 coordinator, not hired",Justin Rascati,CIN,Specialist Coordinator,10,0.46,,0.15,0.85,,,,,,,,,,,CIN spec,CIN spec,
+2025,"Top 15 coordinator, not hired",Jeff Stoutland,PHI,Specialist Coordinator,11,0.46,,0.63,,,,,,,,,,,,PHI spec,,
+2025,"Top 15 coordinator, not hired",Joe Brady,BUF,Offensive Coordinator,12,0.46,,0.98,0.95,,,,,,,,,,,BUF OC,BUF HC,
+2025,"Top 15 coordinator, not hired",Bobby Babich,BUF,Defensive Coordinator,13,0.46,,0.47,0.46,,,,,,,,,,,BUF DC,GB spec,
+2025,"Top 15 coordinator, not hired",Mike Caldwell,LV,Specialist Coordinator,14,0.46,,0.55,0.63,,,,,,,,,,,TB Position Coach - Defense,TB Position Coach - Defense,
+2025,"Top 15 coordinator, not hired",Josh Grizzard,TB,Specialist Coordinator,15,0.46,,0.85,0.15,,,,,,,,,,,TB OC,PHI spec,
+2026,Hired as head coach,Joe Brady,BUF,Offensive Coordinator,3,0.52,BUF,0.95,,,13,2,0,,,,,,,,,
+2026,Hired as head coach,Todd Monken,BAL,Offensive Coordinator,5,0.5,CLE,0.73,,,8,7,0,,,,,,,,,
+2026,Hired as head coach,Jesse Minter,LAC,Defensive Coordinator,12,0.47,BAL,0.17,,,5,9,1,,,,,,,,,
+2026,Hired as head coach,Mike LaFleur,LA,Offensive Coordinator,13,0.46,ARI,0.08,,,4,11,0,,,,,,,,,
+2026,Hired as head coach,Klint Kubiak,SEA,Offensive Coordinator,51,0.41,LV,0.52,,,6,9,0,,,,,,,,,
+2026,Hired as head coach,Robert Saleh,SF,Defensive Coordinator,58,0.41,TEN,0.02,,,3,12,0,,,,,,,,,
+2026,Hired as head coach,Jeff Hafley,GB,Defensive Coordinator,97,0.37,MIA,0.2,,,1,14,0,,,,,,,,,
+2026,Hired as head coach,Kevin Stefanski,CLE,Head Coach,,0.36,ATL,0.48,,,4,11,0,,,,,,,,,
+2026,Hired as head coach,John Harbaugh,BAL,Head Coach,,0.48,NYG,0.36,,,8,6,1,,,,,,,,,
+2026,Hired as head coach,Mike McCarthy,,,,0.39,PIT,0.42,,,8,6,1,,,,,,,,,
+2026,"Top 15 coordinator, not hired",Adam Stenavich,GB,Offensive Coordinator,1,0.54,,0.64,,,,,,,,,,,,GB OC,,
+2026,"Top 15 coordinator, not hired",Aden Durde,SEA,Defensive Coordinator,2,0.53,,0.82,,,,,,,,,,,,SEA DC,,
+2026,"Top 15 coordinator, not hired",Travis Switzer,BAL,Specialist Coordinator,4,0.5,,0.48,,,,,,,,,,,,CLE OC,,
+2026,"Top 15 coordinator, not hired",Brian Flores,MIN,Defensive Coordinator,6,0.49,,0.95,,,,,,,,,,,,MIN DC,,
+2026,"Top 15 coordinator, not hired",Josh Grizzard,TB,Offensive Coordinator,7,0.49,,0.15,,,,,,,,,,,,PHI spec,,
+2026,"Top 15 coordinator, not hired",Brian Fleury,SF,Specialist Coordinator,8,0.47,,0.52,,,,,,,,,,,,SEA OC,,
+2026,"Top 15 coordinator, not hired",Daronte Jones,MIN,Specialist Coordinator,9,0.47,,0.73,,,,,,,,,,,,WAS DC,,
+2026,"Top 15 coordinator, not hired",Brian Johnson,WAS,Specialist Coordinator,10,0.47,,,,,,,,,,,,,,,,
+2026,"Top 15 coordinator, not hired",Klayton Adams,DAL,Offensive Coordinator,11,0.47,,0.92,,,,,,,,,,,,DAL OC,,
+2026,"Top 15 coordinator, not hired",Jeff Stoutland,PHI,Specialist Coordinator,14,0.46,,,,,,,,,,,,,,,,
+2026,"Top 15 coordinator, not hired",Jim Bob Cooter,IND,Offensive Coordinator,15,0.46,,0.11,,,,,,,,,,,,IND OC,,

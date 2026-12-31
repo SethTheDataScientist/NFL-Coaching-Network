@@ -5,7 +5,7 @@ for (f in c("values", "network", "forecast")) source(paste0("pipeline/functions_
 main <- readLines("update_network.R")               # same file paths as the update
 eval(parse(text = main[seq(grep("^SHINY", main), grep("^TEAM_CODES", main))]))
 epa <- readRDS(EPA_FILE); war <- readRDS(WAR_FILE); cwoe <- readRDS(HC_FILE); season <- max(cwoe$season)
-schedule <- readRDS("pipeline/cache/schedule.rds"); scheme <- readRDS("R analysis Files/Data needed/scheme_df.rds")
+schedule <- readRDS("pipeline/cache/schedule.rds") %>% filter(season >= 2011); scheme <- readRDS("R analysis Files/Data needed/scheme_df.rds")
 closeness <- read_excel("R analysis Files/Data needed/closeness_mapping_manual.xlsx")
 codes <- read_xlsx(TEAM_CODES) %>% distinct(`Full Name`, Code)
 staff <- c("Python Scrapers/nfl_staff_updated_OC.csv", list.files("Python Scrapers/staff_by_season", "^nfl_staff_\\d{4}\\.csv$", full.names = TRUE)) %>%
@@ -58,7 +58,16 @@ tested <- hires %>% mutate(key = plain(coach)) %>% inner_join(known, by = c("sea
 tested$gain <- resid(lm(point_diff ~ before, tested))
 hc_test <- map_dfr(c("wins", "gain"), function(y) map_dfr(c("composite", "best", "network", "record"), ~ corr(tested, .x, y)) %>%
                      mutate(test = paste("New head coaches, first 3 seasons:", if (y == "wins") "win rate" else "point margin vs team before"), .before = 1))
-accuracy <- bind_rows(score_test, co_test, hc_test) %>% mutate(across(where(is.numeric), ~ round(.x, 3)))
+# How well the unit played: performance forecast, and whether the shortlist picks better than the
+# same number of names taken from the top of the forecast
+performance <- run_performance(f, epa, cwoe, schedule, season)
+p <- performance$history %>% left_join(composite, by = c("id", "year"))
+perf_test <- map_dfr(c("composite", "record", "forecast"), ~ corr(p, .x, "performance", cluster = paste(p$Code, p$year))) %>%
+  mutate(test = "Next season's unit performance: head coaches and coordinators", .before = 1)
+p <- p %>% group_by(year, role) %>% mutate(same_size = rank <= sum(shortlist)) %>% ungroup()
+cat("Above-average share: shortlist", round(mean(p$performance[p$shortlist] > 0), 3), "| same number from the forecast alone",
+    round(mean(p$performance[p$same_size] > 0), 3), "| names", sum(p$shortlist), "\n")
+accuracy <- bind_rows(score_test, perf_test, co_test, hc_test) %>% mutate(across(where(is.numeric), ~ round(.x, 3)))
 print(as.data.frame(accuracy))
 cat(nrow(hires), "hires,", nrow(tested), "with an NFL job the season before\n")
 for (m in c("composite", "record")) print(tested %>% mutate(third = ntile(.data[[m]], 3)) %>% group_by(third) %>%

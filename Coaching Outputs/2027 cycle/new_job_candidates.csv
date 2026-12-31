@@ -1,0 +1,181 @@
+job,rank,tier,Name,last_team,last_season,last_job,title,seasons,seasons_head_coach,seasons_oc,seasons_dc
+Head Coach,1,1,"Pete Carmichael, Jr.",BUF,2026,OC,Offensive coordinator,27,0,16,0
+Head Coach,2,1,Klay Kubiak,SF,2026,OC,Offensive coordinator,6,0,2,0
+Head Coach,3,1,Grant Udinski,JAX,2026,OC,Offensive coordinator,4,0,2,0
+Head Coach,4,1,Aden Durde,SEA,2026,DC,Defensive coordinator,8,0,0,3
+Head Coach,5,1,Sean McDermott,BUF,2025,Head coach,,27,9,0,8
+Head Coach,6,1,Steve Spagnuolo,KC,2026,DC,Defensive coordinator,27,3,0,14
+Head Coach,7,1,Eric Bieniemy,KC,2026,OC,Offensive coordinator,18,0,7,0
+Head Coach,8,1,Anthony Campanile,JAX,2026,DC,Defensive coordinator,7,0,0,2
+Head Coach,9,1,Klayton Adams,DAL,2026,OC,Offensive coordinator,7,0,2,0
+Head Coach,10,1,Dan Pitcher,CIN,2026,OC,Offensive coordinator,11,0,3,0
+Head Coach,11,1,Dennis Allen,CHI,2026,DC,Defensive coordinator,25,6,0,10
+Head Coach,12,1,Brian Flores,MIN,2026,DC,Defensive coordinator,18,3,0,4
+Head Coach,13,1,Raheem Morris,SF,2026,DC,Defensive coordinator,24,5,0,5
+Head Coach,14,1,Press Taylor,CHI,2026,OC,Offensive coordinator,14,0,4,0
+Head Coach,15,1,Brian Fleury,SEA,2026,OC,Offensive coordinator,9,0,1,0
+Head Coach,16,1,Drew Petzing,DET,2026,OC,Offensive coordinator,12,0,4,0
+Head Coach,17,1,Josh McDaniels,NE,2026,OC,Offensive coordinator,22,4,16,0
+Head Coach,18,1,Jim Leonhard,BUF,2026,DC,Defensive coordinator,3,0,0,1
+Head Coach,19,1,Frank Reich,NYJ,2026,OC,Offensive coordinator,16,5,6,0
+Head Coach,20,1,Mike Tomlin,PIT,2025,Head coach,,25,19,0,1
+Head Coach,21,2,Brad Idzik,CAR,2026,OC,Offensive coordinator,8,0,3,0
+Head Coach,22,2,Nathan Scheelhaase,LA,2026,OC,Offensive coordinator,3,0,1,0
+Head Coach,23,2,Adam Stenavich,GB,2026,OC,Offensive coordinator,10,0,5,0
+Head Coach,24,2,Chris Shula,LA,2026,DC,Defensive coordinator,12,0,0,3
+Head Coach,25,2,Davis Webb,DEN,2026,OC,Offensive coordinator,4,0,1,0
+Head Coach,26,2,Matt Nagy,NYG,2026,OC,Offensive coordinator,19,4,6,0
+Head Coach,27,2,Pete Carroll,LV,2025,Head coach,,30,18,0,6
+Head Coach,28,2,Nick Caley,HOU,2026,OC,Offensive coordinator,11,0,2,0
+Head Coach,29,2,Matt Burke,HOU,2026,DC,Defensive coordinator,17,0,0,6
+Head Coach,30,2,Jim Schwartz,CLE,2025,DC,,26,5,0,14
+Head Coach,31,2,Declan Doyle,BAL,2026,OC,Offensive coordinator,4,0,2,0
+Head Coach,32,2,Andrew Janocko,LV,2026,OC,Offensive coordinator,12,0,1,0
+Head Coach,33,2,Doug Nussmeier,NO,2026,OC,Offensive coordinator,11,0,2,0
+Head Coach,34,2,Zac Robinson,TB,2026,OC,Offensive coordinator,8,0,3,0
+Head Coach,35,2,David Blough,WAS,2026,OC,Offensive coordinator,3,0,1,0
+Head Coach,36,2,Travis Switzer,CLE,2026,OC,Offensive coordinator,5,0,1,0
+Head Coach,37,2,Patrick Graham,PIT,2026,DC,Defensive coordinator,18,0,0,8
+Head Coach,38,2,Kelvin Sheppard,DET,2026,DC,Defensive coordinator,6,0,0,2
+Head Coach,39,2,Andy Reid,KC,2026,Head coach,Head coach,35,28,0,0
+Head Coach,40,2,Mike Rutenberg,CLE,2026,DC,Defensive coordinator,14,0,0,1
+Head Coach,41,3,Kyle Shanahan,SF,2026,Head coach,Head coach,23,10,9,0
+Head Coach,42,3,Doug Pederson,JAX,2024,Head coach,,15,8,3,0
+Head Coach,43,3,Bill Belichick,NE,2023,Head coach,,39,29,0,5
+Head Coach,44,3,Zak Kuhr,NE,2026,DC,Defensive coordinator,7,0,0,1
+Head Coach,45,3,Wes Phillips,MIN,2026,OC,Offensive coordinator,16,0,5,0
+Head Coach,46,3,Kliff Kingsbury,WAS,2025,OC,,6,4,2,0
+Head Coach,47,3,Mike Zimmer,DAL,2024,DC,,20,8,0,11
+Head Coach,48,3,Jonathan Gannon,GB,2026,DC,Defensive coordinator,16,3,0,3
+Head Coach,49,3,Vance Joseph,DEN,2026,DC,Defensive coordinator,20,2,0,9
+Head Coach,50,3,Daronte Jones,WAS,2026,DC,Defensive coordinator,10,0,0,1
+Head Coach,51,3,Terrell Williams,NE,2025,DC,,15,0,0,1
+Head Coach,52,3,Mike McDaniel,LAC,2026,OC,Offensive coordinator,19,4,2,0
+Head Coach,53,3,Brian Duker,NYJ,2026,DC,Defensive coordinator,6,0,0,1
+Head Coach,54,3,Jim Bob Cooter,IND,2026,OC,Offensive coordinator,16,0,8,0
+Head Coach,55,3,Al Golden,CIN,2026,DC,Defensive coordinator,8,0,0,2
+Head Coach,56,3,Dan Campbell,DET,2026,Head coach,Head coach,17,7,0,0
+Head Coach,57,3,Brian Daboll,TEN,2026,OC,Offensive coordinator,25,4,9,0
+Head Coach,58,3,Vic Fangio,PHI,2026,DC,Defensive coordinator,37,3,0,23
+Head Coach,59,3,Mike McCoy,TEN,2025,Head coach,,23,5,6,0
+Head Coach,60,3,Brian Angelichio,PIT,2026,OC,Offensive coordinator,15,0,1,0
+Offensive Coordinator,1,1,Mike Kafka,DET,2026,Pass game coordinator,Passing game coordinator,9,1,3,0
+Offensive Coordinator,2,1,Shane Waldron,JAX,2026,Pass game coordinator,Assistant head coach/Pass game coordinator,12,0,4,0
+Offensive Coordinator,3,1,John Morton,DEN,2026,Pass game coordinator,Offensive pass game coordinator,19,0,2,0
+Offensive Coordinator,4,1,Ken Dorsey,DAL,2026,Pass game coordinator,Pass game specialist,13,0,3,0
+Offensive Coordinator,5,1,Thomas Brown,NE,2026,Pass game coordinator,Tight ends/passing game coordinator,7,1,1,0
+Offensive Coordinator,6,1,Marcus Brady,BAL,2026,Pass game coordinator,Pass game coordinator,8,0,1,0
+Offensive Coordinator,7,1,Brian Callahan,NYG,2026,Pass game coordinator,Quarterbacks/pass game coordinator,15,2,5,0
+Offensive Coordinator,8,1,Ken Zampese,TB,2026,Pass game coordinator,Senior offensive assistant/pass game specialist,25,0,2,0
+Offensive Coordinator,9,1,Mick Lombardi,SF,2026,QB coach,Quarterbacks,13,0,2,0
+Offensive Coordinator,10,1,Nick Holz,LV,2026,Pass game coordinator,Offensive pass game coordinator,12,0,2,0
+Offensive Coordinator,11,1,Tanner Engstrand,ATL,2026,Pass game coordinator,Passing game coordinator,6,0,1,0
+Offensive Coordinator,12,1,Josh Grizzard,PHI,2026,Pass game coordinator,Pass game coordinator,9,0,1,0
+Offensive Coordinator,13,1,Marc Lubick,BUF,2026,Pass game coordinator,Pass game specialist/game management,15,0,0,0
+Offensive Coordinator,14,1,John Van Dam,JAX,2026,Pass game coordinator,Pass game specialist,7,0,0,0
+Offensive Coordinator,15,1,Leonard Hankerson,SF,2026,Pass game coordinator,Passing game coordinator/wide receivers,6,0,0,0
+Offensive Coordinator,16,1,Kevin Patullo,MIA,2026,Pass game coordinator,Passing game coordinator,15,0,1,0
+Offensive Coordinator,17,1,Adam Gase,LAC,2026,Pass game coordinator,Passing game specialist,16,5,3,0
+Offensive Coordinator,18,1,David Shaw,DET,2026,Pass game coordinator,Pass game specialist,11,0,0,0
+Offensive Coordinator,19,1,Justin Rascati,CIN,2026,Pass game coordinator,Passing game coordinator,8,0,0,0
+Offensive Coordinator,20,1,Luke Getsy,GB,2026,QB coach,Quarterbacks/assistant head coach – offense,11,0,3,0
+Offensive Coordinator,21,2,Mike Sullivan,LV,2026,QB coach,Quarterbacks,19,0,4,0
+Offensive Coordinator,22,2,Dave Ragone,LA,2026,QB coach,Associate coordinator/quarterbacks,15,0,3,0
+Offensive Coordinator,23,2,Mike Bercovici,CAR,2026,Pass game coordinator,Pass game coordinator,4,0,0,0
+Offensive Coordinator,24,2,Bill Musgrave,NYJ,2026,QB coach,Quarterbacks,24,0,10,0
+Offensive Coordinator,25,2,Daniel Stern,SEA,2026,Pass game coordinator,Pass game strategist,4,0,0,0
+Offensive Coordinator,26,2,Rob Boras,BUF,2026,Run game coordinator,Run game coordinator/tight ends,22,0,2,0
+Offensive Coordinator,27,2,Mike LaFleur,ARI,2026,Head coach,Head coach,10,1,5,0
+Offensive Coordinator,28,2,Joe Bleymaier,KC,2026,Pass game coordinator,Pass game coordinator,9,0,0,0
+Offensive Coordinator,29,2,Jason Vrable,GB,2026,Pass game coordinator,Passing game coordinator,13,0,0,0
+Offensive Coordinator,30,2,Seth Ryan,NYJ,2026,Pass game coordinator,Pass game coordinator,7,0,0,0
+Offensive Coordinator,31,2,Bobby Slowik,MIA,2026,OC,Offensive coordinator,11,0,3,0
+Offensive Coordinator,32,2,Connor Lewis,GB,2026,Pass game coordinator,Pass game specialist/game management,6,0,0,0
+Offensive Coordinator,33,2,Kyle Shurmur,BUF,2026,QB coach,Assistant quarterbacks,5,0,0,0
+Offensive Coordinator,34,2,Jake Peetz,SEA,2026,Pass game coordinator,Passing game coordinator/quarterbacks,12,0,0,0
+Offensive Coordinator,35,2,Mike McDaniel,LAC,2026,OC,Offensive coordinator,19,4,2,0
+Offensive Coordinator,36,2,Alex Van Pelt,ATL,2026,QB coach,Quarterbacks,20,0,6,0
+Offensive Coordinator,37,2,Nathaniel Hackett,ARI,2026,OC,Offensive coordinator,17,1,10,0
+Offensive Coordinator,38,2,Josh McDaniels,NE,2026,OC,Offensive coordinator,22,4,16,0
+Offensive Coordinator,39,2,Mark Brunell,DET,2026,QB coach,Quarterbacks,6,0,0,0
+Offensive Coordinator,40,2,Arthur Smith,PIT,2025,OC,,14,3,4,0
+Offensive Coordinator,41,3,David Raih,WAS,2026,Pass game coordinator,Offensive pass game coordinator,8,0,0,0
+Offensive Coordinator,42,3,Harold Goodwin,CAR,2026,Run game coordinator,Assistant head coach/run game coordinator,21,0,5,0
+Offensive Coordinator,43,3,J. T. Barrett,CHI,2026,QB coach,Quarterbacks,5,0,0,0
+Offensive Coordinator,44,3,Alex Tanney,IND,2026,Pass game coordinator,Passing game coordinator,5,0,0,0
+Offensive Coordinator,45,3,Jacob Webster,SF,2026,QB coach,Offensive assistant/quarterbacks,3,0,0,0
+Offensive Coordinator,46,3,Kliff Kingsbury,WAS,2025,OC,,6,4,2,0
+Offensive Coordinator,47,3,Shane Day,LAC,2026,OC,Interim offensive coordinator/passing game coordinator/quarterbacks,17,0,1,0
+Offensive Coordinator,48,3,Ben McDaniels,HOU,2026,Pass game coordinator,Wide receivers/offensive passing game coordinator,11,0,0,0
+Offensive Coordinator,49,3,Steve Shimko,DAL,2026,QB coach,Quarterbacks,5,0,0,0
+Offensive Coordinator,50,3,Travis Switzer,CLE,2026,OC,Offensive coordinator,5,0,1,0
+Offensive Coordinator,51,3,T. J. Yates,TB,2026,Pass game coordinator,Pass game coordinator,7,0,0,0
+Offensive Coordinator,52,3,Frank Smith,MIA,2025,OC,,16,0,4,0
+Offensive Coordinator,53,3,Nick Sirianni,PHI,2026,Head coach,Head coach,18,6,3,0
+Offensive Coordinator,54,3,Brad Kragthorpe,CIN,2026,QB coach,Quarterbacks,8,0,0,0
+Offensive Coordinator,55,3,Parks Frazier,PHI,2026,QB coach,Quarterbacks,5,0,1,0
+Offensive Coordinator,56,3,Wes Phillips,MIN,2026,OC,Offensive coordinator,16,0,5,0
+Offensive Coordinator,57,3,Jordan Salkin,CIN,2026,QB coach,Assistant quarterbacks,3,0,0,0
+Offensive Coordinator,58,3,Brian Daboll,TEN,2026,OC,Offensive coordinator,25,4,9,0
+Offensive Coordinator,59,3,Bo Hardegree,BUF,2026,QB coach,Quarterbacks,12,0,0,0
+Offensive Coordinator,60,3,Sean Mannion,PHI,2026,OC,Offensive coordinator,3,0,1,0
+Defensive Coordinator,1,1,Teryl Austin,ARI,2026,DC,Defensive coordinator,21,0,0,9
+Defensive Coordinator,2,1,Ryan Nielsen,MIN,2026,Run game coordinator,Defensive running game coordinator,10,0,0,3
+Defensive Coordinator,3,1,Cory Undlin,HOU,2026,Pass game coordinator,Defensive passing game coordinator,22,0,0,1
+Defensive Coordinator,4,1,Sean McDermott,BUF,2025,Head coach,,27,9,0,8
+Defensive Coordinator,5,1,Jeff Hafley,MIA,2026,Head coach,Head coach,10,1,0,2
+Defensive Coordinator,6,1,Vic Fangio,PHI,2026,DC,Defensive coordinator,37,3,0,23
+Defensive Coordinator,7,1,Jerry Gray,SF,2026,Pass game coordinator,Defensive pass game coordinator,22,0,0,6
+Defensive Coordinator,8,1,George Edwards,TB,2026,Pass game coordinator,Pass game coordinator,24,0,0,8
+Defensive Coordinator,9,1,Bobby Babich,GB,2026,Pass game coordinator,Secondary/pass game coordinator,14,0,0,2
+Defensive Coordinator,10,1,Jimmy Lake,LA,2026,Pass game coordinator,Defensive backs/pass game coordinator,8,0,0,1
+Defensive Coordinator,11,1,Gerald Alexander,MIN,2026,Pass game coordinator,Defensive passing game coordinator/defensive backs,7,0,0,0
+Defensive Coordinator,12,1,Jason Tarver,CLE,2026,Run game coordinator,Linebackers/run game coordinator,22,0,0,3
+Defensive Coordinator,13,1,Brandon Staley,NO,2026,DC,Defensive coordinator,9,3,0,3
+Defensive Coordinator,14,1,Jim Schwartz,CLE,2025,DC,,26,5,0,14
+Defensive Coordinator,15,1,Karl Scott,SEA,2026,Pass game coordinator,Passing game coordinator/defensive backs,6,0,0,0
+Defensive Coordinator,16,1,Mike Tomlin,PIT,2025,Head coach,,25,19,0,1
+Defensive Coordinator,17,1,Jeff Ulbrich,ATL,2026,DC,Defensive coordinator,11,1,0,5
+Defensive Coordinator,18,1,Christian Parker,DAL,2026,DC,Defensive coordinator,7,0,0,1
+Defensive Coordinator,19,1,Chris Partridge,SEA,2026,Run game coordinator,Defensive run game coordinator,3,0,0,0
+Defensive Coordinator,20,1,Gus Bradley,TEN,2026,DC,Defensive coordinator,20,4,0,13
+Defensive Coordinator,21,2,Zach Orr,SEA,2026,LB coach,Inside linebackers,6,0,0,2
+Defensive Coordinator,22,2,Nick Rallis,ARI,2026,DC,Defensive coordinator,9,0,0,4
+Defensive Coordinator,23,2,Pete Carroll,LV,2025,Head coach,,30,18,0,6
+Defensive Coordinator,24,2,Jesse Minter,BAL,2026,Head coach,Head coach,6,1,0,2
+Defensive Coordinator,25,2,Kacy Rodgers,DET,2026,Run game coordinator,Run game coordinator/defensive line,21,0,0,4
+Defensive Coordinator,26,2,Matt Eberflus,DAL,2025,DC,,17,3,0,5
+Defensive Coordinator,27,2,DeMarcus Covington,GB,2026,Run game coordinator,Outside linebackers/run game coordinator/assistant head coach – defense,8,0,0,1
+Defensive Coordinator,28,2,Brendan Daly,KC,2026,LB coach,Linebackers,21,0,0,0
+Defensive Coordinator,29,2,Terrell Williams,NE,2025,DC,,15,0,0,1
+Defensive Coordinator,30,2,Jason Simmons,PIT,2026,Pass game coordinator,Defensive pass game coordinator/defensive backs,9,0,0,0
+Defensive Coordinator,31,2,Mathieu Araujo,JAX,2026,Pass game coordinator,Defensive pass game coordinator,5,0,0,0
+Defensive Coordinator,32,2,Johnny Holland,SF,2026,Run game coordinator,Defensive run game coordinator,25,0,0,0
+Defensive Coordinator,33,2,Rob Leonard,LV,2026,DC,Defensive coordinator,14,0,0,1
+Defensive Coordinator,34,2,Giff Smith,LA,2026,Run game coordinator,Defensive line/run game coordinator,15,0,0,0
+Defensive Coordinator,35,2,Joe Barry,MIA,2026,Run game coordinator,Run game coordinator/Senior defensive assistant,25,0,0,7
+Defensive Coordinator,36,2,Thad Bogardus,MIN,2026,LB coach,Outside linebackers,11,0,0,0
+Defensive Coordinator,37,2,Bill Belichick,NE,2023,Head coach,,39,29,0,5
+Defensive Coordinator,38,2,Billy Davis,HOU,2026,LB coach,Linebackers,26,0,0,7
+Defensive Coordinator,39,2,Robert Saleh,TEN,2026,Head coach,Head coach,22,5,0,5
+Defensive Coordinator,40,2,Steve Wilks,SF,2023,DC,,16,2,0,3
+Defensive Coordinator,41,3,Vance Joseph,DEN,2026,DC,Defensive coordinator,20,2,0,9
+Defensive Coordinator,42,3,Al Harris,CHI,2026,Pass game coordinator,Defensive backs/passing game coordinator,15,0,0,0
+Defensive Coordinator,43,3,Mike Siravo,MIN,2026,LB coach,Senior defensive assistant/inside linebackers,7,0,0,0
+Defensive Coordinator,44,3,Anthony Weaver,BAL,2026,DC,Defensive coordinator,15,0,0,4
+Defensive Coordinator,45,3,Ephraim Banda,CLE,2026,Pass game coordinator,Defensive passing game coordinator,4,0,0,0
+Defensive Coordinator,46,3,Rod Wright,HOU,2026,Run game coordinator,Defensive line/defensive run game coordinator,4,0,0,0
+Defensive Coordinator,47,3,Robert Livingston,DEN,2026,Pass game coordinator,Defensive pass game coordinator,10,0,0,0
+Defensive Coordinator,48,3,Deshea Townsend,DET,2026,Pass game coordinator,Passing game coordinator/defensive backs,11,0,0,0
+Defensive Coordinator,49,3,Lou Anarumo,IND,2026,DC,Defensive coordinator,14,0,0,8
+Defensive Coordinator,50,3,Mike Zimmer,DAL,2024,DC,,20,8,0,11
+Defensive Coordinator,51,3,Matt House,KC,2026,LB coach,Outside linebackers,9,0,0,0
+Defensive Coordinator,52,3,Joe Whitt Jr.,PIT,2026,DB coach,Assistant head coach/secondary,18,0,0,2
+Defensive Coordinator,53,3,Joe Woods,LV,2026,Pass game coordinator,Defensive pass game coordinator/defensive backs,23,0,0,7
+Defensive Coordinator,54,3,Joe Cullen,KC,2026,Line coach,Defensive line,19,0,0,1
+Defensive Coordinator,55,3,Chris Hewitt,IND,2026,Pass game coordinator,Pass game coordinator/secondary,13,0,0,0
+Defensive Coordinator,56,3,Richard Smith,CHI,2026,LB coach,Linebackers,35,0,0,6
+Defensive Coordinator,57,3,Larry Foote,TB,2026,Run game coordinator,Run game coordinator/outside linebackers,12,0,0,0
+Defensive Coordinator,58,3,Sean Duggan,MIA,2026,DC,Defensive coordinator,3,0,0,1
+Defensive Coordinator,59,3,Donald D'Alesio,NYG,2026,Pass game coordinator,Secondary/pass game coordinator,6,0,0,0
+Defensive Coordinator,60,3,John Pagano,WAS,2026,LB coach,Outside linebackers,25,0,0,5

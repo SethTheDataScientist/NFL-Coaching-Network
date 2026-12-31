@@ -57,7 +57,30 @@ which reads whatever Wikipedia shows that day; editing the saved `nfl_staff_<sea
 - `this_season_forecast` and `this_season_actual`: what was predicted a year ago and what happened.
   `record_vs_expected` adds these gaps up over a career.
 
-`pipeline/tests/backtest_forecast.R` checks both scores against what really happened and writes
+`performance_forecast.csv` predicts how well the unit itself will play next season if the coach keeps the job
+(EPA and success rate for coordinators, point margin for head coaches; `performance_history.csv` has past seasons).
+
+- `rank_at_job` and `chance_above_average`: use these as tiers. The order within the top five means nothing.
+- It mostly measures the situation, not the coach, so it does not say who would do well somewhere else.
+- `shortlist`: top 10 at the job who are also in the top third on `record_vs_expected`. In past seasons these did
+  no better than the same number of names from the forecast alone (about 75% above average each).
+
+## Candidates for new jobs
+
+- `new_job_candidates.csv`: the 60 likeliest hires for head coach, OC and DC, ordered by how likely they are to be
+  hired, not by how well they would do. It includes coaches out of the NFL for up to six years. In past
+  cycles 12-17% of tier 1 (ranks 1-20) got the job, 8-10% of tier 2 (21-40) and 3-9% of tier 3 (41-60).
+- `coordinator_fits.csv`: the likeliest OC and DC hires for each current head coach if that job opens, and for the 15
+  likeliest new head coaches. More than half of coordinators have worked with their head coach before, so
+  use this instead of the league-wide list whenever the head coach is known.
+- `new_job_openings.csv`: the range of finishes (1-32) to expect at every team. Half of past hires landed inside
+  best/worst_of_half and about 84% inside best/worst_80. The range is the same for every candidate, because nothing
+  known about a coach beforehand made it more accurate.
+
+`pipeline/tests/backtest_hiring.R` replays past cycles and writes `Coaching Outputs/hiring_accuracy.csv` and
+`hiring_class_review.csv`. Rerun it after the Super Bowl; it takes about a minute.
+
+`pipeline/tests/backtest_forecast.R` checks the scores against what really happened and writes
 `Coaching Outputs/forecast_accuracy.csv` and `head_coach_hires_backtest.csv`. Rerun it after the Super Bowl.
 
 ## Known differences from the January 2026 version

@@ -27,7 +27,7 @@ root <- dirname(normalizePath(script_path(), winslash = "/"))
 at <- function(...) file.path(root, ...)
 if (!file.exists(at("pipeline/functions_network.R"))) stop("Can't find the project folder; open the project folder first.")
 source(at("pipeline/functions_values.R")); source(at("pipeline/functions_network.R"))
-source(at("pipeline/functions_forecast.R"))
+source(at("pipeline/functions_forecast.R")); source(at("pipeline/functions_hiring.R"))
 
 args <- commandArgs(trailingOnly = TRUE)
 step <- function(...) message(format(Sys.time(), "%H:%M:%S  "), ...)
@@ -47,10 +47,10 @@ step("Downloading the schedule and playoff results")
 schedule_copy <- at("pipeline/cache/schedule.rds")
 sources <- list(
   function() readRDS(gzcon(url("https://github.com/nflverse/nflverse-data/releases/download/schedules/games.rds", "rb"))),
-  function() { nflreadr::clear_cache(); nflreadr::load_schedules(2011:season) })
+  function() { nflreadr::clear_cache(); nflreadr::load_schedules(1999:season) })
 schedule <- NULL
 for (get in rep(sources, 2)) {
-  schedule <- tryCatch(suppressWarnings(as_tibble(get())) %>% filter(season >= 2011, season <= !!season), error = function(e) NULL)
+  schedule <- tryCatch(suppressWarnings(as_tibble(get())) %>% filter(season <= !!season), error = function(e) NULL)
   if (season %in% schedule$season) break
   schedule <- NULL; Sys.sleep(2)
 }
@@ -61,6 +61,8 @@ if (!is.null(schedule)) {
   if (!season %in% schedule$season) stop("Could not download the nflverse schedule. Nothing was changed; try again in a few minutes.")
   note("Schedule download failed; used the copy from ", format(file.mtime(schedule_copy), "%b %d"), ". Rerun later if games were played since.")
 }
+games <- schedule                             # every season since 1999, for the hiring history
+schedule <- filter(schedule, season >= 2011)
 now <- filter(schedule, season == !!season)
 regular_done <- !anyNA(now$result[now$game_type == "REG"])
 season_done <- any(now$game_type == "SB" & !is.na(now$result))
@@ -114,7 +116,14 @@ candidates <- score_candidates(pairs, closeness)
 filtered <- filter_candidates(candidates, season)
 
 step("Forecasting next season (rebuilds every past season; about 40 seconds)")
-forecasts <- forecast_tables(run_forecast(net, codes, epa, war, cwoe, schedule, scheme, season), season)
+forecast <- run_forecast(net, codes, epa, war, cwoe, schedule, scheme, season)
+performance <- run_performance(forecast, epa, cwoe, schedule, season)
+forecasts <- c(forecast_tables(forecast, season), performance_tables(performance, season))
+
+step("Ranking candidates for head coach, OC and DC jobs")
+hiring <- hiring_data(staff, codes, games, season)
+openings <- run_openings(forecast, performance, epa, cwoe, schedule, season)
+forecasts <- c(forecasts, hiring_tables(hiring, run_hiring(hiring, openings)))
 
 step("Building the app tables")
 app <- app_tables(net, closeness)

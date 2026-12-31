@@ -4,6 +4,8 @@
 #                  expectations. Everyone is compared with what their situation predicted, so credit
 #                  does not depend on having a good team or a senior title.
 #  Hiring rating = the coach's own record only, pulled toward average when there is little of it.
+#  Performance   = how well the unit itself will play (EPA and success rate; point margin for head
+#                  coaches), for head coaches and coordinators who keep their job. Mostly the situation.
 #
 # Every season is rebuilt from data available at the time, so the past forecasts are honest tests.
 # Scores are ranks within a season and job, on a normal scale (0 = league average).
@@ -121,7 +123,85 @@ run_forecast <- function(net, codes, epa, war, cwoe, schedule, scheme, season) {
   # Hiring rating, calibrated on everyone who started a new head coach or coordinator job
   hire <- lm(z ~ record, data = filter(pairs, new_lead_job))
   nxt$new_job <- predict(hire, nxt)
-  list(pairs = pairs, history = history, nxt = nxt, hire = hire)
+  units <- map_dfr(cutoffs, ~ as_of[[as.character(.x)]] %>% filter(year == .x, level <= 2) %>% distinct(year, Code, role, .keep_all = TRUE)) %>%
+    select(year, Code, role, z)
+  list(pairs = pairs, history = history, nxt = nxt, hire = hire, units = units)
+}
+
+# Performance forecast for head coaches and coordinators --------------------------------
+PERF_RIDGE <- 100; PERF_FIRST_TEST <- 2016
+SHORTLIST_TOP <- 10            # shortlist: this many by forecast at each job...
+SHORTLIST_RECORD <- 2 / 3      # ...who are also in the top third on record vs expected
+
+unit_success <- function(epa) {
+  epa %>% ungroup() %>% filter(Type == "Include all plays") %>%
+    group_by(year = season, Code = posteam) %>%
+    summarise(so = mean(FinSuccessRate.x), sd = -mean(FinSuccessRate.y),
+              pso = mean(FinPassSuccessRate.x), psd = -mean(FinPassSuccessRate.y), .groups = "drop") %>%
+    group_by(year) %>% mutate(across(so:psd, ~ as.numeric(scale(.x)))) %>% ungroup()
+}
+
+run_performance <- function(f, epa, cwoe, schedule, season) {
+  side <- function(role, off, def, both) case_when(role == "Offensive Coordinator" ~ off, role == "Defensive Coordinator" ~ def, TRUE ~ both)
+  success <- unit_success(epa)
+  add_success <- function(d) d %>% left_join(success %>% mutate(year = year + 1), by = c("year", "Code")) %>%
+    mutate(success = coalesce(side(role, so, sd, (so + sd) / 2), 0), pass_success = coalesce(side(role, pso, psd, (pso + psd) / 2), 0)) %>%
+    select(-(so:psd))
+  result <- team_strength(epa, cwoe, schedule) %>% select(year = season, Code = posteam, off_now = off, def_now = def, diff_now = diff) %>%
+    left_join(success, by = c("year", "Code"))
+  leads <- f$pairs %>% filter(level <= 2) %>% add_success() %>% left_join(result, by = c("year", "Code")) %>%
+    mutate(performance = side(role, (off_now + so) / 2, (def_now + sd) / 2, diff_now)) %>%
+    group_by(year, role) %>% mutate(performance = as.numeric(scale(performance))) %>% ungroup()
+  used <- apply(model_matrix(leads) != 0, 2, any)
+  X <- function(d) {
+    s <- as.matrix(d[c("success", "pass_success")])
+    cbind(model_matrix(d)[, used], s, s * (d$role == "Offensive Coordinator"), s * (d$role == "Defensive Coordinator"))
+  }
+  fit <- function(d) fit_ridge(X(d), d$performance, rep(1, nrow(d)), PERF_RIDGE)
+  flag <- function(d) d %>% group_by(year, role) %>%
+    mutate(rank = min_rank(-forecast), strong_record = percent_rank(vs_expected) >= SHORTLIST_RECORD,
+           shortlist = rank <= SHORTLIST_TOP & strong_record) %>% ungroup()
+  history <- map_dfr(seq(PERF_FIRST_TEST, season), function(y) {
+    test <- filter(leads, year == y); test$forecast <- predict_ridge(fit(filter(leads, year < y)), X(test)); test })
+  nxt <- f$nxt %>% filter(level <= 2) %>% add_success()
+  nxt$forecast <- predict_ridge(fit(leads), X(nxt))
+  list(history = flag(history), nxt = flag(nxt), spread = sd(history$performance - history$forecast),
+       leads = leads, add_success = add_success, matrix = X)
+}
+
+# How good each head coach, OC and DC opening was before every season since 2015, and next season:
+# the performance forecast without anything about the coach. Each year uses earlier seasons only.
+OPENINGS_FROM <- 2015
+run_openings <- function(f, p, epa, cwoe, schedule, season) {
+  strength <- team_strength(epa, cwoe, schedule)
+  X <- function(d) { m <- p$matrix(d); m[, colnames(m) != "vs_expected"] }
+  success <- unit_success(epa)
+  results <- strength %>% rename(year = season, Code = posteam) %>% left_join(success, by = c("year", "Code")) %>%
+    transmute(year, Code, `Head Coach` = diff, `Offensive Coordinator` = off + so, `Defensive Coordinator` = def + sd) %>%
+    pivot_longer(-(year:Code), names_to = "role", values_to = "performance") %>%
+    group_by(year, role) %>% mutate(performance = as.numeric(scale(performance)), finish = rank(-performance, ties.method = "min")) %>% ungroup()
+  map_dfr(OPENINGS_FROM:(season + 1), function(y) {
+    train <- filter(p$leads, year < y)
+    d <- tidyr::crossing(Code = strength$posteam[strength$season == y - 1],
+                         tibble(role = c("Head Coach", "Offensive Coordinator", "Defensive Coordinator"),
+                                side = c("Both", "Offense", "Defense"), level = c(1, 2, 2))) %>%
+      left_join(f$units %>% filter(year == y - 1) %>% select(Code, role, prior = z), by = c("Code", "role")) %>%
+      mutate(unit = role, year = y, vs_expected = 0) %>% add_context(strength) %>% p$add_success()
+    d$situation <- predict_ridge(fit_ridge(X(train), train$performance, rep(1, nrow(train)), PERF_RIDGE), X(d)); d }) %>%
+    left_join(results, by = c("year", "Code", "role")) %>% select(year, Code, role, situation, performance, finish)
+}
+
+performance_tables <- function(p, season) {
+  chance <- function(z) round(pnorm(z / p$spread), 3)
+  this <- p$history %>% filter(year == season) %>% select(id, was = forecast, performance)
+  list(
+    performance_forecast = p$nxt %>% left_join(this, by = "id") %>% arrange(level, desc(role), rank) %>%
+      transmute(Name = coach, team, job = role, rank_at_job = rank, chance_above_average = chance(forecast),
+                shortlist, strong_record, record_vs_expected = round(vs_expected, 3),
+                this_season_chance_was = chance(was), this_season_performance = round(pnorm(performance), 3)),
+    performance_history = p$history %>% arrange(year, level, desc(role), rank) %>%
+      transmute(season = year, Name = coach, team, job = role, rank_at_job = rank, chance_above_average = chance(forecast),
+                shortlist, performance = round(pnorm(performance), 3)))
 }
 
 forecast_tables <- function(f, season) {

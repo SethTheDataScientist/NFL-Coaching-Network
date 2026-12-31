@@ -1,0 +1,282 @@
+cycle,job,coach,team,previous_job,league_list_rank,team_list_rank,worked_with_head_coach,opening_rank,likely_finish,best_of_half,worst_of_half,finish_year1,finish_year2,finish_year3
+2026,Head Coach,Joe Brady,BUF,OC,2,,,6,14,7,21,3,,
+2026,Head Coach,Mike McCarthy,PIT,Out of the NFL,10,,,15,18,10,25,15,,
+2026,Head Coach,Jesse Minter,BAL,DC,9,,,19,19,12,26,24,,
+2026,Head Coach,Kevin Stefanski,ATL,Head coach,162,,,20,20,12,26,27,,
+2026,Head Coach,Mike LaFleur,ARI,OC,6,,,24,22,14,28,32,,
+2026,Head Coach,John Harbaugh,NYG,Head coach,67,,,25,22,14,28,21,,
+2026,Head Coach,Jeff Hafley,MIA,DC,41,,,28,23,16,29,31,,
+2026,Head Coach,Todd Monken,CLE,OC,7,,,29,24,17,29,19,,
+2026,Head Coach,Klint Kubiak,LV,OC,5,,,30,24,17,29,25,,
+2026,Head Coach,Robert Saleh,TEN,DC,44,,,31,25,18,30,29,,
+2026,Offensive Coordinator,Nathan Scheelhaase,LA,Pass game coordinator,16,2,TRUE,1,6,2,13,7,,
+2026,Offensive Coordinator,"Pete Carmichael, Jr.",BUF,Other assistant,206,68,TRUE,3,11,5,19,1,,
+2026,Offensive Coordinator,Brian Fleury,SEA,Run game coordinator,150,216,FALSE,6,13,6,21,16,,
+2026,Offensive Coordinator,Drew Petzing,DET,OC,78,41,FALSE,10,14,7,22,6,,
+2026,Offensive Coordinator,Press Taylor,CHI,Pass game coordinator,3,1,TRUE,11,14,7,22,8,,
+2026,Offensive Coordinator,Davis Webb,DEN,Pass game coordinator,26,2,TRUE,12,15,8,23,12,,
+2026,Offensive Coordinator,Eric Bieniemy,KC,RB coach,152,30,TRUE,13,16,9,24,5,,
+2026,Offensive Coordinator,Zac Robinson,TB,OC,83,48,FALSE,15,17,9,24,24,,
+2026,Offensive Coordinator,Declan Doyle,BAL,OC,129,68,FALSE,16,17,10,24,18,,
+2026,Offensive Coordinator,Sean Mannion,PHI,QB coach,90,136,FALSE,17,17,10,25,31,,
+2026,Offensive Coordinator,Brian Angelichio,PIT,Pass game coordinator,34,3,TRUE,18,18,10,25,26,,
+2026,Offensive Coordinator,Tommy Rees,ATL,OC,70,7,TRUE,20,19,11,26,29,,
+2026,Offensive Coordinator,Mike McDaniel,LAC,Head coach,76,54,FALSE,21,19,11,26,28,,
+2026,Offensive Coordinator,David Blough,WAS,QB coach,102,2,TRUE,23,20,13,27,15,,
+2026,Offensive Coordinator,Nathaniel Hackett,ARI,Out of the NFL,37,30,FALSE,24,21,13,27,30,,
+2026,Offensive Coordinator,Matt Nagy,NYG,OC,57,66,FALSE,25,21,13,27,17,,
+2026,Offensive Coordinator,Bobby Slowik,MIA,Pass game coordinator,,,,26,22,15,28,32,,
+2026,Offensive Coordinator,Brian Daboll,TEN,Head coach,106,102,FALSE,29,27,21,31,25,,
+2026,Offensive Coordinator,Andrew Janocko,LV,QB coach,49,2,TRUE,30,28,21,31,21,,
+2026,Offensive Coordinator,Travis Switzer,CLE,Run game coordinator,155,5,TRUE,31,28,22,31,22,,
+2026,Offensive Coordinator,Frank Reich,NYJ,Out of the NFL,95,70,FALSE,32,28,22,31,14,,
+2026,Defensive Coordinator,Zak Kuhr,NE,LB coach,61,1,TRUE,5,13,6,21,9,,
+2026,Defensive Coordinator,Chris O'Leary,LAC,Out of the NFL,326,62,TRUE,10,16,8,23,17,,
+2026,Defensive Coordinator,Jim Leonhard,BUF,Pass game coordinator,55,85,FALSE,12,17,10,25,27,,
+2026,Defensive Coordinator,Mike Rutenberg,CLE,Pass game coordinator,117,171,FALSE,14,18,10,25,14,,
+2026,Defensive Coordinator,Anthony Weaver,BAL,DC,31,36,FALSE,15,18,10,25,21,,
+2026,Defensive Coordinator,Raheem Morris,SF,Head coach,59,10,TRUE,16,18,10,25,6,,
+2026,Defensive Coordinator,Rob Leonard,LV,Run game coordinator,101,77,FALSE,19,19,11,26,31,,
+2026,Defensive Coordinator,Jonathan Gannon,GB,Head coach,11,36,FALSE,21,19,11,26,13,,
+2026,Defensive Coordinator,Patrick Graham,PIT,DC,50,9,TRUE,22,19,11,26,8,,
+2026,Defensive Coordinator,Dennard Wilson,NYG,DC,22,17,TRUE,26,21,13,27,19,,
+2026,Defensive Coordinator,Gus Bradley,TEN,Out of the NFL,12,3,TRUE,27,21,13,27,30,,
+2026,Defensive Coordinator,Sean Duggan,MIA,LB coach,122,6,TRUE,28,21,13,27,26,,
+2026,Defensive Coordinator,Daronte Jones,WAS,Pass game coordinator,82,124,FALSE,30,23,15,29,28,,
+2026,Defensive Coordinator,Brian Duker,NYJ,Pass game coordinator,185,20,TRUE,31,23,16,29,22,,
+2026,Defensive Coordinator,Christian Parker,DAL,Pass game coordinator,37,120,FALSE,32,24,16,29,32,,
+2025,Head Coach,Aaron Glenn,NYJ,DC,35,,,19,19,12,26,32,17,
+2025,Head Coach,Kellen Moore,NO,OC,4,,,22,22,14,28,24,23,
+2025,Head Coach,Brian Schottenheimer,DAL,OC,43,,,24,23,15,28,20,19,
+2025,Head Coach,Ben Johnson,CHI,OC,1,,,25,23,15,28,15,6,
+2025,Head Coach,Liam Coen,JAX,OC,12,,,26,23,16,29,4,1,
+2025,Head Coach,Mike Vrabel,NE,Out of the NFL,28,,,27,24,17,29,3,22,
+2025,Head Coach,Pete Carroll,LV,Out of the NFL,17,,,29,25,17,29,30,,
+2025,Offensive Coordinator,John Morton,DET,Pass game coordinator,2,7,TRUE,3,10,5,18,16,,
+2025,Offensive Coordinator,Josh Grizzard,TB,Pass game coordinator,11,1,TRUE,5,11,5,19,8,,
+2025,Offensive Coordinator,Klint Kubiak,SEA,OC,68,37,FALSE,11,15,8,23,12,,
+2025,Offensive Coordinator,Kevin Patullo,PHI,Pass game coordinator,12,1,TRUE,12,15,8,23,20,,
+2025,Offensive Coordinator,Klay Kubiak,SF,Pass game coordinator,32,1,TRUE,16,17,9,24,4,3,
+2025,Offensive Coordinator,Tanner Engstrand,NYJ,Pass game coordinator,8,1,TRUE,17,18,10,25,31,,
+2025,Offensive Coordinator,Nick Caley,HOU,Pass game coordinator,26,93,FALSE,18,18,11,25,21,11,
+2025,Offensive Coordinator,Grant Udinski,JAX,QB coach,94,142,FALSE,22,21,14,27,9,9,
+2025,Offensive Coordinator,Doug Nussmeier,NO,QB coach,54,1,TRUE,24,24,16,29,27,19,
+2025,Offensive Coordinator,Josh McDaniels,NE,Out of the NFL,27,22,FALSE,25,24,17,29,7,20,
+2025,Offensive Coordinator,Declan Doyle,CHI,TE coach,209,292,FALSE,26,24,17,29,10,,
+2025,Offensive Coordinator,Klayton Adams,DAL,Line coach,384,506,FALSE,28,24,17,29,6,4,
+2025,Offensive Coordinator,Tim Kelly,NYG,TE coach,159,4,TRUE,30,26,19,30,22,,
+2025,Offensive Coordinator,Tommy Rees,CLE,Pass game coordinator,90,2,TRUE,32,28,22,31,32,,
+2025,Defensive Coordinator,Kelvin Sheppard,DET,LB coach,148,2,TRUE,2,10,5,18,11,24,
+2025,Defensive Coordinator,Robert Saleh,SF,Head coach,131,11,TRUE,12,16,9,24,29,,
+2025,Defensive Coordinator,Dennis Allen,CHI,Head coach,98,94,FALSE,14,17,10,24,23,4,
+2025,Defensive Coordinator,Matt Eberflus,DAL,Head coach,84,78,FALSE,19,19,11,25,32,,
+2025,Defensive Coordinator,Brandon Staley,NO,Out of the NFL,9,2,TRUE,22,19,12,26,10,29,
+2025,Defensive Coordinator,Lou Anarumo,IND,DC,42,58,FALSE,26,20,13,27,24,16,
+2025,Defensive Coordinator,Jeff Ulbrich,ATL,Head coach,73,8,TRUE,27,20,13,27,14,10,
+2025,Defensive Coordinator,Terrell Williams,NE,Run game coordinator,116,7,TRUE,28,22,14,28,12,,
+2025,Defensive Coordinator,Al Golden,CIN,Out of the NFL,370,105,TRUE,29,22,14,28,30,25,
+2025,Defensive Coordinator,Anthony Campanile,JAX,Run game coordinator,140,182,FALSE,32,24,17,29,13,1,
+2024,Head Coach,Jim Harbaugh,LAC,No NFL history,,,,20,21,13,27,8,14,30
+2024,Head Coach,Mike Macdonald,SEA,DC,2,,,22,21,13,27,15,1,4
+2024,Head Coach,Antonio Pierce,LV,LB coach,419,,,23,21,14,27,27,,
+2024,Head Coach,Raheem Morris,ATL,DC,40,,,24,22,15,28,19,21,
+2024,Head Coach,Brian Callahan,TEN,OC,34,,,26,23,15,28,30,31,
+2024,Head Coach,Jerod Mayo,NE,LB coach,438,,,29,24,17,29,28,,
+2024,Head Coach,Dan Quinn,WAS,DC,1,,,31,25,18,30,10,27,18
+2024,Head Coach,Dave Canales,CAR,OC,26,,,32,27,20,30,32,23,11
+2024,Offensive Coordinator,Joe Brady,BUF,QB coach,10,1,TRUE,2,9,4,17,3,3,
+2024,Offensive Coordinator,Kellen Moore,PHI,OC,69,31,FALSE,10,14,7,21,13,,
+2024,Offensive Coordinator,Ryan Grubb,SEA,No NFL history,,,,11,14,8,22,15,,
+2024,Offensive Coordinator,Dan Pitcher,CIN,QB coach,59,2,TRUE,12,16,9,23,1,14,2
+2024,Offensive Coordinator,Klint Kubiak,NO,Pass game coordinator,2,22,FALSE,14,18,10,25,27,,
+2024,Offensive Coordinator,Liam Coen,TB,Out of the NFL,100,53,FALSE,16,18,11,25,6,,
+2024,Offensive Coordinator,Greg Roman,LAC,Out of the NFL,53,2,TRUE,17,19,11,25,17,24,
+2024,Offensive Coordinator,Arthur Smith,PIT,Head coach,70,56,FALSE,20,20,13,27,23,17,
+2024,Offensive Coordinator,Nick Holz,TEN,Pass game coordinator,19,91,FALSE,21,20,13,27,31,29,
+2024,Offensive Coordinator,Luke Getsy,LV,OC,95,46,FALSE,23,21,14,27,29,,
+2024,Offensive Coordinator,Zac Robinson,ATL,Pass game coordinator,17,1,TRUE,24,22,14,28,5,18,
+2024,Offensive Coordinator,Shane Waldron,CHI,OC,85,50,FALSE,25,22,15,28,30,,
+2024,Offensive Coordinator,Ken Dorsey,CLE,OC,136,110,FALSE,26,23,15,28,32,,
+2024,Offensive Coordinator,Kliff Kingsbury,WAS,Out of the NFL,146,159,FALSE,28,25,18,30,9,19,
+2024,Offensive Coordinator,Alex Van Pelt,NE,OC,121,82,FALSE,29,26,20,30,26,,
+2024,Offensive Coordinator,Brad Idzik,CAR,WR coach,242,15,TRUE,32,27,21,31,25,23,10
+2024,Defensive Coordinator,Zach Orr,BAL,LB coach,93,3,TRUE,1,7,3,14,5,15,
+2024,Defensive Coordinator,Nick Sorensen,SF,Pass game coordinator,32,3,TRUE,2,9,4,16,16,,
+2024,Defensive Coordinator,Mike Zimmer,DAL,Out of the NFL,14,27,FALSE,6,13,7,21,11,,
+2024,Defensive Coordinator,Ryan Nielsen,JAX,DC,43,37,FALSE,9,15,8,22,32,,
+2024,Defensive Coordinator,Anthony Weaver,MIA,Line coach,94,45,TRUE,11,16,9,23,13,27,
+2024,Defensive Coordinator,Eric Washington,CHI,Line coach,67,135,FALSE,13,17,9,24,10,,
+2024,Defensive Coordinator,Bobby Babich,BUF,LB coach,35,1,TRUE,15,17,9,24,14,19,
+2024,Defensive Coordinator,DeMarcus Covington,NE,Line coach,152,4,TRUE,18,18,11,25,28,,
+2024,Defensive Coordinator,Chris Shula,LA,LB coach,85,1,TRUE,19,18,11,25,21,8,12
+2024,Defensive Coordinator,Shane Bowen,NYG,DC,60,51,FALSE,20,19,12,26,25,,
+2024,Defensive Coordinator,Jeff Hafley,GB,Out of the NFL,443,452,FALSE,23,20,12,26,7,22,
+2024,Defensive Coordinator,Jimmy Lake,ATL,No NFL history,,,,24,20,12,26,30,,
+2024,Defensive Coordinator,Vic Fangio,PHI,DC,15,52,FALSE,25,21,13,27,1,6,23
+2024,Defensive Coordinator,Jesse Minter,LAC,Out of the NFL,357,363,FALSE,28,22,15,28,8,7,
+2024,Defensive Coordinator,Dennard Wilson,TEN,DB coach,103,178,FALSE,29,23,15,28,17,18,
+2024,Defensive Coordinator,Aden Durde,SEA,Line coach,213,255,FALSE,30,24,17,29,12,1,3
+2024,Defensive Coordinator,Joe Whitt Jr.,WAS,Pass game coordinator,62,5,TRUE,32,26,19,30,23,31,
+2023,Head Coach,Sean Payton,DEN,Out of the NFL,8,,,21,21,14,27,25,7,7
+2023,Head Coach,Frank Reich,CAR,OC,32,,,26,22,15,28,31,,
+2023,Head Coach,Shane Steichen,IND,OC,7,,,28,23,15,28,19,21,10
+2023,Head Coach,Jonathan Gannon,ARI,DC,21,,,30,25,17,29,28,14,29
+2023,Head Coach,DeMeco Ryans,HOU,DC,6,,,31,25,19,30,12,16,6
+2023,Offensive Coordinator,Matt Nagy,KC,QB coach,4,1,TRUE,1,5,2,10,4,4,13
+2023,Offensive Coordinator,Brian Johnson,PHI,QB coach,48,2,TRUE,4,12,6,20,9,,
+2023,Offensive Coordinator,Brian Schottenheimer,DAL,Out of the NFL,143,32,TRUE,6,15,8,22,13,24,
+2023,Offensive Coordinator,Kellen Moore,LAC,OC,186,152,FALSE,8,16,9,23,16,,
+2023,Offensive Coordinator,Todd Monken,BAL,Out of the NFL,141,114,FALSE,13,17,10,24,10,2,11
+2023,Offensive Coordinator,Dave Canales,TB,QB coach,35,119,FALSE,16,18,11,25,17,,
+2023,Offensive Coordinator,Bill O'Brien,NE,Out of the NFL,82,12,TRUE,22,21,14,27,29,,
+2023,Offensive Coordinator,Tim Kelly,TEN,Pass game coordinator,6,1,TRUE,23,21,14,27,19,,
+2023,Offensive Coordinator,Joe Lombardi,DEN,OC,104,5,TRUE,24,23,16,28,23,21,15
+2023,Offensive Coordinator,Drew Petzing,ARI,QB coach,59,10,TRUE,26,25,17,29,27,11,25
+2023,Offensive Coordinator,Mike LaFleur,LA,OC,77,57,FALSE,27,25,18,29,7,8,1
+2023,Offensive Coordinator,Eric Bieniemy,WAS,OC,178,161,FALSE,28,25,18,29,24,,
+2023,Offensive Coordinator,Thomas Brown,CAR,TE coach,223,312,FALSE,29,25,18,30,31,,
+2023,Offensive Coordinator,Jim Bob Cooter,IND,Pass game coordinator,3,15,FALSE,30,26,19,30,12,22,5
+2023,Offensive Coordinator,Nathaniel Hackett,NYJ,Head coach,38,9,TRUE,31,26,20,30,32,16,
+2023,Offensive Coordinator,Bobby Slowik,HOU,Pass game coordinator,,,,32,27,21,31,15,19,
+2023,Defensive Coordinator,Sean Desai,PHI,Out of the NFL,21,30,FALSE,1,8,3,15,27,,
+2023,Defensive Coordinator,Steve Wilks,SF,Head coach,107,76,FALSE,3,8,3,15,7,,
+2023,Defensive Coordinator,Joe Woods,NO,DC,54,27,TRUE,6,12,6,20,8,20,
+2023,Defensive Coordinator,Derrick Ansley,LAC,DB coach,215,6,TRUE,13,17,9,24,26,,
+2023,Defensive Coordinator,Vic Fangio,MIA,Out of the NFL,1,23,FALSE,14,17,10,24,17,,
+2023,Defensive Coordinator,Ejiro Evero,CAR,DC,68,45,FALSE,15,18,10,25,22,29,17
+2023,Defensive Coordinator,Brian Flores,MIN,LB coach,20,85,FALSE,18,19,11,25,16,2,3
+2023,Defensive Coordinator,Jim Schwartz,CLE,Other assistant,99,136,FALSE,19,19,11,26,1,9,4
+2023,Defensive Coordinator,Vance Joseph,DEN,DC,3,18,FALSE,20,19,11,26,21,3,5
+2023,Defensive Coordinator,Matt Burke,HOU,Line coach,204,223,FALSE,28,23,16,28,18,4,2
+2023,Defensive Coordinator,Nick Rallis,ARI,LB coach,130,11,TRUE,29,23,16,29,31,22,20
+2023,Defensive Coordinator,Ryan Nielsen,ATL,DC,116,58,FALSE,31,24,17,29,23,,
+2022,Head Coach,Todd Bowles,TB,DC,48,,,5,11,5,19,25,13,6
+2022,Head Coach,Josh McDaniels,LV,OC,7,,,12,17,9,24,22,16,
+2022,Head Coach,Kevin O'Connell,MIN,OC,50,,,16,18,10,25,15,17,9
+2022,Head Coach,Nathaniel Hackett,DEN,OC,16,,,17,19,11,26,27,,
+2022,Head Coach,Dennis Allen,NO,DC,62,,,19,19,12,26,17,7,22
+2022,Head Coach,Mike McDaniel,MIA,OC,21,,,20,19,12,26,14,5,17
+2022,Head Coach,Matt Eberflus,CHI,DC,25,,,27,24,17,29,31,19,22
+2022,Head Coach,Brian Daboll,NYG,OC,13,,,29,25,18,30,16,30,29
+2022,Head Coach,Doug Pederson,JAX,Out of the NFL,19,,,30,25,18,30,7,14,25
+2022,Head Coach,Lovie Smith,HOU,DC,64,,,31,26,19,30,30,,
+2022,Offensive Coordinator,Adam Stenavich,GB,Run game coordinator,139,3,TRUE,3,10,4,17,19,3,10
+2022,Offensive Coordinator,Ken Dorsey,BUF,Pass game coordinator,17,1,TRUE,4,11,5,19,2,1,
+2022,Offensive Coordinator,Liam Coen,LA,Out of the NFL,296,78,TRUE,6,12,6,20,28,,
+2022,Offensive Coordinator,Wes Phillips,MIN,Pass game coordinator,12,1,TRUE,12,16,9,23,17,14,14
+2022,Offensive Coordinator,Mick Lombardi,LV,WR coach,198,22,TRUE,15,17,9,24,16,26,
+2022,Offensive Coordinator,Frank Reich,IND,Head coach,106,,,16,18,10,25,30,,
+2022,Offensive Coordinator,Frank Smith,MIA,Run game coordinator,109,176,FALSE,19,20,12,27,18,11,20
+2022,Offensive Coordinator,Justin Outten,DEN,TE coach,174,12,TRUE,23,21,14,27,25,,
+2022,Offensive Coordinator,Ben Johnson,DET,TE coach,172,2,TRUE,25,24,17,29,11,6,7
+2022,Offensive Coordinator,Luke Getsy,CHI,Pass game coordinator,14,71,FALSE,26,25,18,29,23,25,
+2022,Offensive Coordinator,Press Taylor,JAX,Other assistant,369,87,TRUE,28,26,19,30,13,18,18
+2022,Offensive Coordinator,Ben McAdoo,CAR,Out of the NFL,107,,,29,27,20,30,31,,
+2022,Offensive Coordinator,Mike Kafka,NYG,Pass game coordinator,15,57,FALSE,30,27,20,30,10,30,28
+2022,Offensive Coordinator,Pep Hamilton,HOU,Pass game coordinator,3,1,TRUE,32,28,21,31,32,,
+2022,Defensive Coordinator,Ryan Nielsen,NO,Line coach,176,6,TRUE,4,10,5,18,4,,
+2022,Defensive Coordinator,Kris Richard,NO,DB coach,19,2,TRUE,4,10,5,18,4,,
+2022,Defensive Coordinator,Teryl Austin,PIT,DB coach,43,2,TRUE,9,14,7,21,19,5,15
+2022,Defensive Coordinator,Ejiro Evero,DEN,Pass game coordinator,37,10,TRUE,15,16,9,23,17,,
+2022,Defensive Coordinator,Gus Bradley,IND,DC,24,,,18,16,9,24,16,28,26
+2022,Defensive Coordinator,Ed Donatell,MIN,DC,144,95,FALSE,19,16,9,24,25,,
+2022,Defensive Coordinator,Alan Williams,CHI,DB coach,54,4,TRUE,20,18,10,25,32,11,
+2022,Defensive Coordinator,Patrick Graham,LV,DC,60,10,TRUE,21,18,11,25,30,13,18
+2022,Defensive Coordinator,Clint Hurtt,SEA,Line coach,213,4,TRUE,23,20,13,27,24,32,
+2022,Defensive Coordinator,Don Martindale,NYG,DC,44,55,FALSE,25,21,14,27,28,10,
+2022,Defensive Coordinator,Mike Macdonald,BAL,Out of the NFL,217,19,TRUE,26,22,14,28,13,2,
+2022,Defensive Coordinator,Mike Caldwell,JAX,LB coach,77,6,TRUE,29,24,17,29,18,6,
+2021,Head Coach,Arthur Smith,ATL,OC,17,,,14,17,10,24,28,20,23
+2021,Head Coach,Brandon Staley,LAC,DC,9,,,15,18,10,25,16,11,23
+2021,Head Coach,David Culley,HOU,Pass game coordinator,122,,,18,19,11,26,30,,
+2021,Head Coach,Nick Sirianni,PHI,OC,23,,,29,23,15,28,13,3,15
+2021,Head Coach,Dan Campbell,DET,TE coach,856,,,30,24,17,29,27,9,8
+2021,Head Coach,Robert Saleh,NYJ,DC,73,,,31,25,18,29,31,18,27
+2021,Head Coach,Urban Meyer,JAX,No NFL history,,,,32,26,19,30,32,,
+2021,Offensive Coordinator,Shane Waldron,SEA,Pass game coordinator,43,117,FALSE,5,13,6,20,8,15,5
+2021,Offensive Coordinator,Todd Downing,TEN,TE coach,73,2,TRUE,7,14,7,22,16,22,
+2021,Offensive Coordinator,Marcus Brady,IND,QB coach,52,2,TRUE,10,16,9,23,18,,
+2021,Offensive Coordinator,Klint Kubiak,MIN,QB coach,30,1,TRUE,11,16,9,24,15,,
+2021,Offensive Coordinator,Joe Lombardi,LAC,QB coach,5,32,FALSE,14,18,11,25,4,14,
+2021,Offensive Coordinator,Dave Ragone,ATL,Pass game coordinator,38,6,TRUE,15,18,11,25,22,7,21
+2021,Offensive Coordinator,Eric Studesville,MIA,RB coach,335,11,TRUE,18,20,13,27,21,,
+2021,Offensive Coordinator,George Godsey,MIA,TE coach,113,3,TRUE,18,20,13,27,21,,
+2021,Offensive Coordinator,Matt Canada,PIT,QB coach,85,1,TRUE,21,21,13,27,30,5,20
+2021,Offensive Coordinator,Anthony Lynn,DET,Head coach,105,114,FALSE,23,21,14,27,26,,
+2021,Offensive Coordinator,Mike McDaniel,SF,Run game coordinator,236,9,TRUE,25,23,16,28,9,,
+2021,Offensive Coordinator,Shane Steichen,PHI,OC,69,8,TRUE,27,24,17,29,19,4,
+2021,Offensive Coordinator,Mike LaFleur,NYJ,Pass game coordinator,37,1,TRUE,32,28,22,31,25,29,
+2021,Defensive Coordinator,Raheem Morris,LA,DC,38,9,TRUE,1,7,3,14,1,23,19
+2021,Defensive Coordinator,Joe Barry,GB,LB coach,17,8,TRUE,6,12,6,19,19,21,25
+2021,Defensive Coordinator,DeMeco Ryans,SF,LB coach,100,3,TRUE,8,13,7,21,8,3,
+2021,Defensive Coordinator,Sean Desai,CHI,DB coach,110,3,TRUE,10,14,8,22,14,,
+2021,Defensive Coordinator,Renaldo Hill,LAC,DB coach,186,40,TRUE,16,16,9,23,28,20,
+2021,Defensive Coordinator,Dean Pees,ATL,Out of the NFL,6,1,TRUE,18,17,9,24,31,31,
+2021,Defensive Coordinator,Shane Bowen,TEN,LB coach,116,1,TRUE,21,19,11,26,11,15,29
+2021,Defensive Coordinator,Jonathan Gannon,PHI,DB coach,92,19,TRUE,22,20,12,26,25,2,
+2021,Defensive Coordinator,Jeff Ulbrich,NYJ,Out of the NFL,274,247,FALSE,23,20,13,27,32,9,3
+2021,Defensive Coordinator,Dan Quinn,DAL,Head coach,72,75,FALSE,28,22,15,28,4,5,12
+2021,Defensive Coordinator,Gus Bradley,LV,DC,36,,,29,23,16,29,18,,
+2021,Defensive Coordinator,Lovie Smith,HOU,Out of the NFL,130,98,FALSE,30,25,17,29,30,,
+2021,Defensive Coordinator,Joe Cullen,JAX,Line coach,163,204,FALSE,31,25,18,30,29,,
+2021,Defensive Coordinator,Aaron Glenn,DET,DB coach,135,8,TRUE,32,25,18,30,26,29,14
+2020,Head Coach,Mike McCarthy,DAL,Out of the NFL,6,,,10,14,7,22,25,2,5
+2020,Head Coach,Kevin Stefanski,CLE,OC,22,,,20,19,12,26,16,20,18
+2020,Head Coach,Matt Rhule,CAR,No NFL history,,,,30,24,17,29,23,26,
+2020,Head Coach,Joe Judge,NYG,WR coach,734,,,31,25,18,30,24,29,
+2020,Head Coach,Ron Rivera,WAS,Head coach,100,,,32,26,19,30,14,25,21
+2020,Offensive Coordinator,Gary Kubiak,MIN,Out of the NFL,64,69,FALSE,12,16,9,24,8,,
+2020,Offensive Coordinator,Kevin O'Connell,LA,OC,31,27,FALSE,15,17,10,24,18,6,
+2020,Offensive Coordinator,Alex Van Pelt,CLE,QB coach,7,46,FALSE,18,20,12,27,9,20,12
+2020,Offensive Coordinator,Chan Gailey,MIA,Out of the NFL,79,62,FALSE,21,20,13,27,20,,
+2020,Offensive Coordinator,Bill Lazor,CHI,Out of the NFL,58,60,FALSE,24,22,15,28,29,28,
+2020,Offensive Coordinator,Jason Garrett,NYG,Head coach,128,105,FALSE,25,23,15,28,27,31,
+2020,Offensive Coordinator,Jay Gruden,JAX,Head coach,18,24,FALSE,26,24,16,29,31,,
+2020,Offensive Coordinator,Pat Shurmur,DEN,Head coach,30,46,FALSE,28,24,16,29,32,23,
+2020,Offensive Coordinator,Joe Brady,CAR,Out of the NFL,254,149,FALSE,31,26,20,30,16,29,
+2020,Offensive Coordinator,Scott Turner,WAS,QB coach,27,2,TRUE,32,27,20,30,28,14,26
+2020,Defensive Coordinator,Brandon Staley,LA,LB coach,54,83,FALSE,6,12,6,19,1,,
+2020,Defensive Coordinator,Andre Patterson,MIN,Line coach,157,4,TRUE,9,13,6,21,25,20,
+2020,Defensive Coordinator,Adam Zimmer,MIN,LB coach,41,2,TRUE,9,13,6,21,25,20,
+2020,Defensive Coordinator,Mike Nolan,DAL,LB coach,7,5,TRUE,13,14,7,22,27,,
+2020,Defensive Coordinator,Phil Snow,CAR,No NFL history,,,,20,18,10,25,21,9,
+2020,Defensive Coordinator,Anthony Weaver,HOU,Line coach,254,8,TRUE,22,19,11,25,32,,
+2020,Defensive Coordinator,Joe Woods,CLE,Pass game coordinator,33,2,TRUE,23,19,12,26,17,7,22
+2020,Defensive Coordinator,Cory Undlin,DET,DB coach,109,146,FALSE,28,22,14,28,31,,
+2020,Defensive Coordinator,Jack Del Rio,WAS,Out of the NFL,24,30,FALSE,29,22,15,28,11,24,6
+2020,Defensive Coordinator,Josh Boyer,MIA,Pass game coordinator,106,2,TRUE,31,23,16,29,13,10,14
+2020,Defensive Coordinator,Patrick Graham,NYG,DC,8,12,FALSE,32,24,17,29,23,22,
+2019,Head Coach,Freddie Kitchens,CLE,Out of the NFL,363,,,15,17,9,24,22,,
+2019,Head Coach,Matt LaFleur,GB,OC,23,,,16,18,10,25,9,3,10
+2019,Head Coach,Bruce Arians,TB,Out of the NFL,16,,,21,19,11,26,13,4,4
+2019,Head Coach,Zac Taylor,CIN,QB coach,154,,,22,19,11,26,30,28,8
+2019,Head Coach,Vic Fangio,DEN,DC,14,,,24,20,12,26,21,29,17
+2019,Head Coach,Adam Gase,NYJ,Head coach,130,,,30,22,14,28,25,32,
+2019,Head Coach,Brian Flores,MIA,LB coach,685,,,31,23,16,29,32,11,21
+2019,Head Coach,Kliff Kingsbury,ARI,No NFL history,,,,32,25,17,30,23,13,9
+2019,Offensive Coordinator,Nathaniel Hackett,GB,OC,29,41,FALSE,8,15,8,23,17,2,2
+2019,Offensive Coordinator,Dirk Koetter,ATL,Head coach,61,61,FALSE,11,16,9,24,18,19,
+2019,Offensive Coordinator,Tim Kelly,HOU,TE coach,323,8,TRUE,12,17,9,24,8,10,32
+2019,Offensive Coordinator,Kellen Moore,DAL,QB coach,104,1,TRUE,13,17,10,25,6,17,7
+2019,Offensive Coordinator,Kevin Stefanski,MIN,QB coach,42,1,TRUE,16,19,11,26,23,,
+2019,Offensive Coordinator,Darrell Bevell,DET,Out of the NFL,51,52,FALSE,17,19,11,26,16,,
+2019,Offensive Coordinator,Byron Leftwich,TB,QB coach,102,10,TRUE,18,19,11,26,21,6,3
+2019,Offensive Coordinator,Todd Monken,CLE,OC,81,60,FALSE,19,19,11,26,22,,
+2019,Offensive Coordinator,Arthur Smith,TEN,TE coach,407,10,TRUE,20,20,12,26,4,7,
+2019,Offensive Coordinator,Greg Roman,BAL,Out of the NFL,90,18,TRUE,21,20,12,27,7,22,11
+2019,Offensive Coordinator,Rich Scangarello,DEN,QB coach,63,118,FALSE,22,21,13,27,28,,
+2019,Offensive Coordinator,Brian Callahan,CIN,QB coach,33,83,FALSE,24,22,14,28,26,24,13
+2019,Offensive Coordinator,Kevin O'Connell,WAS,Pass game coordinator,72,1,TRUE,27,23,16,29,32,,
+2019,Offensive Coordinator,Dowell Loggains,NYJ,OC,57,4,TRUE,28,24,17,29,31,30,
+2019,Offensive Coordinator,Chad O'Shea,MIA,WR coach,131,8,TRUE,29,25,17,30,19,,
+2019,Offensive Coordinator,John DeFilippo,JAX,Out of the NFL,115,123,FALSE,30,25,18,30,30,,
+2019,Defensive Coordinator,Chuck Pagano,CHI,Out of the NFL,10,20,FALSE,1,8,3,16,2,8,
+2019,Defensive Coordinator,Greg Schiano,NE,Out of the NFL,256,156,FALSE,3,11,5,19,1,,
+2019,Defensive Coordinator,Steve Spagnuolo,KC,Out of the NFL,11,3,TRUE,10,14,7,22,19,19,21
+2019,Defensive Coordinator,Steve Wilks,CLE,Head coach,14,26,FALSE,13,15,8,23,23,,
+2019,Defensive Coordinator,Vance Joseph,ARI,Head coach,116,72,FALSE,22,19,11,26,31,22,6
+2019,Defensive Coordinator,Todd Bowles,TB,Head coach,70,7,TRUE,23,19,11,26,9,5,16
+2019,Defensive Coordinator,Ed Donatell,DEN,DB coach,19,2,TRUE,26,20,12,27,7,7,13
+2019,Defensive Coordinator,Gregg Williams,NYJ,DC,30,35,FALSE,27,20,12,27,8,,
+2019,Defensive Coordinator,Lou Anarumo,CIN,DB coach,168,26,TRUE,28,20,13,27,27,26,12
+2019,Defensive Coordinator,Patrick Graham,MIA,Run game coordinator,1,1,TRUE,32,25,17,29,28,,
